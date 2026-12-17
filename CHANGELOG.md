@@ -1,338 +1,1082 @@
-# v1.8.17
+# Lotus Client · Versionsverlauf
 
-- Per-profile library locks skip automatic and bulk updates, including grouped modules. Manual updates prompt the user to unlock first.
+[Deutsch](CHANGELOG.md) · [English](docs/en/CHANGELOG.md) · [Français](docs/fr/CHANGELOG.md) · [Español](docs/es/CHANGELOG.md) · [Italiano](docs/it/CHANGELOG.md) · [Português](docs/pt/CHANGELOG.md) · [Polski](docs/pl/CHANGELOG.md) · [Русский](docs/ru/CHANGELOG.md)
 
-# v1.8.16
+[Bekannte Probleme](KNOWN_ISSUES.md)
 
-- Recognize the official Auctionator Wago project (6124 / rN4k3xGD) and offer its stable versions page after failed downloads. Include provider identity and official page in fallback diagnostics. Automatic Wago downloads still require authorized API access.
+## 1.8.17
 
-- Bound disposable API response cache to 180 entries and an estimated 8 MiB serialized size; skip oversized entries and evict expired responses on writes.
-- Bound Studio item, spell, achievement and icon caches; release closed news article state.
-- Reduce native CurseForge file metadata cache to 1500 entries. No new polling or UI strings.
+### Update-Sperre pro Spielprofil
 
-- Keep searchable dropdown fields fixed above independently scrolling options in shared dropdown and category menus.
+- Das Schloss neben dem Auswahlkästchen schützt das Addon und seine Module. Die Sperre bleibt nach einem Neustart erhalten.
+- Automatische und gesammelte Updates überspringen gesperrte Addons ohne Meldung. Bei einem Einzelupdate erklärt ein Dialog, wie du die Sperre aufhebst.
+- Änderungen und bekannte Probleme sind jetzt in allen acht App-Sprachen verfügbar.
 
-- Remove the portal map waypoint panel and its local state; preserve map navigation and existing saved data.
+## 1.8.16
 
-- Rename the calendar category “WoW events” to “Upcoming events” in all eight app languages.
-- Wowhead: preserve the selected feed language in article links and full-text requests, including WebView2.
-- Keep explicit English feed fallback separate from localized article requests.
-- Invalidate news and article cache keys.
-- Add localized release notes and URL normalization regression test.
-- Provider-side translations and Windows runtime behavior remain unverified.
+### Lokalisierung
 
-# v1.8.15
+- Kalenderkategorie „WoW-Events“ in „Bevorstehende Termine“ umbenannt.
+- Wowhead-Artikellinks und Volltextabruf an die Sprache des Nachrichtenfeeds angepasst.
 
-- Remove calendar category heading backdrops in all interaction states and use the shared square selection checkbox on the right, including partial selection.
+### Lotus Connect
 
-- Remove calendar category heading borders while preserving keyboard focus. Restore normal month navigation button sizing and distribute controls across the full calendar width.
+- Alternative Downloadquellen aus verlinkten Projektseiten ergänzt.
+- Speicher für API-Antworten, Symbole und Gegenstandsdaten begrenzt.
 
-- Align calendar completion action icons and labels with fixed 16px icons and 6px spacing, including disabled buttons.
-- Compact calendar month navigation: reduce button dimensions, toolbar padding and gaps; remove unused toolbar width.
+## 1.8.15
 
-- Allow each calendar category to collapse independently using its localized heading and count; retain sorting and event selection.
-- Hide expired calendar events from all list sections and calendar day counts without deleting stored events; retain ongoing multi-day and recurring events.
+### Lokalisierung
 
-- Classify multi-day calendar events by their end date; separate past events and sort them chronologically by default.
-- Store temporary addon download archives on the installation drive; use bounded session memory for API cache and remove legacy API cache database.
-- WebView2 profile and transactional extraction remain unchanged to preserve settings and atomic installation.
+- Nachrichtensprachen und Artikel-Fehlerdiagnose verbessert.
+- Kategorie-Dropdown korrigiert.
+- Sprachabhängiger Nachrichtenabruf verbessert.
+- Erfolgspunkte aus Charakterkopf entfernt.
+- Kalenderduplikate zusammengeführt.
 
-- Accept localized Wowhead feeds even when links are canonical; request supported locales and invalidate news caches.
-- Localize Blizzard feed endpoints and article requests; improve rendered article diagnostics and selectors.
-- Native WebView2 result extraction and Windows runtime verification remain pending.
+## 1.8.14
 
-- Add calendar card hover states, a dedicated today section and three date sorting modes. Sort recurring events by next occurrence and localize all new controls.
+### Lokalisierung
 
-- Align completed and active calendar cards in one scrollable list with consistent padding and spacing.
+- Übersetzungen und Sprach-Fallbacks verbessert.
 
-- Category dropdown layout and UI labels corrected.
-- News session cache keyed by language; German-only Goldgoblin excluded outside German.
-- Duplicate calendar events merged; original game-language event text retained.
-- Achievement points removed from character header.
+## 1.8.13
 
-## 1.8.14 – Localization update
-- Add seven-language translations for common news, settings, download and release UI keys.
-- Preserve existing translations when locale overrides are empty; fall back to English before the source key.
-- Localize release dialog headings and add the in-app release entry.
-- Remaining untranslated dynamic and historical strings require further review.
+### Event-Kalender
 
-## 1.8.13 – On-demand Wowhead reader
-- Fall back to a temporary hidden WebView for rendered Wowhead article content.
-- Restrict navigation, bound extraction time and concurrency, and close the reader after extraction.
-- Invalidate previous article cache entries; preserve the existing article UI.
+- Ausgewählte Termine gesammelt erledigen, wieder öffnen oder löschen.
+- Erledigte Termine separat unter dem Kalender; Löschbestätigung und einheitliche Auswahl.
 
-## 1.8.13 – Conservative CPU optimization
-- Batch Armory icon rendering only when new icons arrive.
-- Coalesce tag layout and native WebView bounds updates; skip unchanged bounds.
-- Throttle map layout observer and skip hidden document work.
-- Stabilize grid measurements against fractional pixel changes.
-- Preserve automatic addon updates, download progress and existing animations.
+### Warcraft Logs
 
-## 1.8.13 – Default news sources
-- Enable all supported news sources on every app launch; keep source filters only for the current session.
+- Suchleiste oberhalb der Charakter- und Gildenumschaltung; Zauberfilter im Lotus-Design.
 
-## 1.8.13 – News source cleanup
-- Removed MMO-Champion from news filters and backend feeds.
+### Bugfixes
 
-## 1.8.13 – News extraction hotfix
-- Editorial image candidates include structured data and responsive/lazy images.
-- Wowhead short article extraction and trailing numeric ID fallback; preview responses no longer cached.
+- TypeScript-Typisierung der Zauber-Timeline korrigiert.
 
-## 1.8.13 – On-demand synchronization
-- Remove periodic Companion polling; retain Studio entry and manual reload.
-- Fetch news once at startup and on explicit news refresh; reuse session results when switching tabs or filters.
+## 1.8.12
 
-## 1.8.13 – Background CPU optimization
-- Limit Companion polling to visible Studio and supported profiles, at two-minute intervals.
-- Prevent overlapping news refreshes and skip hidden-window refreshes.
-- Cache editorial news and CurseForge icon requests.
+### Lotus Studio
 
-## 1.8.13 – Download manager icon lookup
-- Resolve missing or broken addon icons by CurseForge project ID in active, queued and completed downloads; use thumbnail fallback and share lookups.
+- Event-Kalender
+- Favoriten
+- Warcraft Logs
+- Mythic+
 
-## 1.8.13 – News source toggle and discovery
-- Toggle all sources on/off, preserve empty selection, fetch enabled sources only. Correct Blizzard article paths and WoW landing pages; extract editorial publication dates including MMO-Champion visible dates and JSON-LD.
+## 1.8.11
 
-## 1.8.13 – Editorial news repair
-- Editorial page discovery for Blizzard, Warcraft Tavern and MMO-Champion; reject forum links, extract article metadata and images, filter non-WoW entries.
+### Lotus Companion
 
-## 1.8.13 – News toolbar polish
-- Unified sticky news filters and source controls in one surface with a subtle divider, compact source pills and aligned icon buttons.
+- Inventar, Bank und Währungen werden auch bei geschlossenem WoW aus lokalen Spielständen synchronisiert.
 
-## 1.8.13 – Calendar metadata polish
-- Date and time share one row below the title, with separate calendar and clock icons; identical times appear once. Descriptions follow below and expand on click, including completed events.
+## 1.8.10
 
-## 1.8.13 – Calendar layout hotfix
-- Calendar dates and times now appear beneath event titles, with compact aligned actions. Identical times are displayed once.
-
-## 1.8.13 – Calendar organization
-
-- Completed events use selection checkboxes instead of reopen buttons.
-- Simplified calendar toolbar and localized event labels.
-- Separate personal and WoW events; ongoing and upcoming events precede past events.
-- Select all includes both open and completed filtered events.
-
-## 1.8.13 – News expansion
-
-- Unified sticky search and source controls.
-- Added Blizzard News, Warcraft Tavern and MMO-Champion RSS adapters; official news prioritized and cross-source title duplicates filtered.
-- Live feed availability not verified.
-
-## 1.8.13 – News source cleanup
-
-- Removed Buffed from news filters and native feed requests; obsolete saved source selections are migrated.
-
-## 1.8.13 – Download icon hotfix
-
-- Addon icons retained in manual and automatic update queues and installation history using existing project metadata.
-
-## 1.8.13 – Calendar selection hotfix
-
-- Completed events show only the selection checkbox in selection mode and only the reopen button otherwise. Native duplicate checkbox hidden.
-
-# Lotus Client 1.8.13 – Calendar & Logs Hotfix
-
-## Event-Kalender
-- Mehrfachauswahl: offene Termine gesammelt als erledigt markieren und erledigte Termine gesammelt wieder öffnen.
-- Erledigte Termine separat und ausgegraut unter dem Kalender; Auswahl auch dort möglich.
-- Löschaktion als Mülltonnen-Icon mit Bestätigung; während der Auswahl deaktiviert statt ausgeblendet.
-- Lokale Speicherung des Erledigt-Status; Auswahlaktionen in acht App-Sprachen.
-
-## Warcraft Logs
-- Suchleiste oberhalb der Umschaltung zwischen Charakteren und Gilden.
-- Zauber-Timeline mit thematisiertem Dropdown und Scrollbar.
-- TypeScript-Typisierung der Timeline korrigiert (TS2345).
-
-## Installation und Prüfstatus
-- Vollständiger Source Code auf Basis des letzten 1.8.12-Kalender-Hotfixes; Versionsnummer in Frontend, Tauri und Cargo aktualisiert.
-- Für diese Hotfixes kein zusätzliches Gateway- oder Companion-Update vorgesehen. Frühere Anforderungen aus 1.8.12 bleiben bestehen.
-- Vollständiger Build nicht geprüft: Offline-Abhängigkeitsinstallation scheitert an fehlendem npm-Cache (yallist). Windows-Laufzeittest ausstehend.
-
-## 1.8.12 – Calendar bulk completion
-- Complete or reopen selected events, including completed-list selection and localized bulk actions.
-
-## 1.8.12 – Warcraft Logs UI hotfix
-- Search toolbar above character/guild switch in both views.
-- Spell timeline dropdown uses dialog-compatible themed controls and scrollbar.
-
-# Lotus Client 1.8.12 – Studio & UI Update
-
-## Änderungen
-- Zauber-Timeline: Originalicons, lokalisierte Namen, Dropdown für tatsächlich verwendete Zauber, automatisches Laden und einheitliche Lotus-Farben statt Klassenfarben.
-- Warcraft Logs: getrennte Aktionen für Log und Timeline; öffentliche Gildenlogs und globales Datumsformat.
-- Mythic+: Score Calculator vorerst aus dem UI entfernt; Gruppenmitglieder im Item-Hoverstil.
-- Event-Kalender: Companion-Import, Beschreibungen, Start-/Enddaten soweit verfügbar, lokale Speicherung, Wiederholungen und Sammelauswahl; Datum über den großen Kalender.
-- Talentrechner: Retail und Forever mit vereinheitlichten Kachelgrößen, kompakter Navigation und überarbeiteten Tooltips.
-- Studio: eigene Charaktere und Favoriten, Companion-Einstieg und erneutes Einlesen der Spieldaten.
-- UI: einheitlichere Suchleisten, Menüabstände, Datumsauswahl und Ruf-Fortschrittsbalken; News-Quellenfilter.
-
-## Hinweise
-- Boss-only DPS-Perzentil, native Archon/Loorgs-Integration und Uploader-Steuerung sind nicht als fertig verifiziert.
-- Companion für die erweiterten Kalenderdaten aktualisieren. Fehlende API-Daten werden nicht erfunden.
-- Vollständiger Windows-Build und Live-API-Tests stehen aus.
-
-# Lotus Client 1.8.11
-
-- Automatischer Import lokaler Companion-Daten für alle erkannten Profile beim Start und bei Fensterfokus.
-- Aktualisierung alle 30 Sekunden bei sichtbarem Client, ohne Spielprozessabfragen.
-- Gespeicherte Charakterdaten bleiben bei fehlenden oder älteren Snapshots erhalten.
-- Zeitstempel je Inventar-, Bank-, Ruf- und Währungsansicht.
-- Keine Live-Daten bei geschlossenem WoW; Bankbesuch und Speichern durch WoW weiterhin erforderlich.
-
-# Lotus Client 1.8.10 – Sammelrelease seit 1.8.8
+### Performance
 
 - Speicherplatzprüfung, Wiederherstellung und Fehlerprotokoll verbessert.
+
+### Design
+
 - Kompakte Seitennavigation und einheitlicher Gear-Stil für Items, Bank, Inventar, Währungen, Raid und Mythic+. Gold ist nicht anklickbar.
+
+### Arsenal
+
 - Zentraler ItemResolver mit Wowhead-Tooltips, Icons, Qualitätsfarben und Blizzard-Fallback; Trinket-Tooltips erweitert.
+
+### Warcraft Logs
+
 - Raid-Schwierigkeit in der oberen Leiste; Dauer und Datum zum besten Parse; Kampfverlauf scrollt mit der Seite.
 - Mythic+-Gruppenkarten vereinfacht, Dialoghöhe dynamisch; Charaktersuche in Mythic+ und Warcraft Logs per Enter.
 
-## Known Issues / Prüfstatus
-- Itemvarianten und Bonus-IDs sind nicht vollständig aufgelöst; Gegenstandsstufen, Farben, Icons und Tooltips können weiterhin abweichen.
-- Raid-Bestparse, Seitennavigation und Speicherplatz-Wiederherstellung sind im Windows-Client noch nicht abschließend getestet.
-- WowUp und Wago benötigen konfigurierte Download-URLs; keine automatische API-Auflösung vorhanden.
-- Gateway-Update für die seit 1.8.8 erweiterten Media-Abfragen erforderlich, sofern noch nicht installiert.
-- Kein Windows-Build oder Live-API-Test für dieses Release.
+## 1.8.9
 
-# v1.8.9
+### Performance
 
-- Windows-Speicherplatzprüfung vor Download und Entpacken; OS 112 mit Pfad und Byte-Angaben bei Vorabprüfung.
-- Manifest atomar schreiben und Addon-Ordner bei Manifestfehler zurückrollen.
-- Keine alternativen Downloadangebote bei erkanntem Speicherplatzmangel.
-- Seiteneingabe zeigt aktuellen Wert statt Platzhalter, bestätigt per Enter oder Fokusverlust und begrenzt Seitenzahlen.
-- Identische unmittelbar aufeinanderfolgende Logeinträge innerhalb derselben Sekunde unterdrücken.
+- Nicht genügend Speicherplatz
+- Installation fehlgeschlagen
 
-# Lotus Client 1.8.8 – Sammelrelease seit 1.8.6
+### Design
 
-## Performance
+- Inventar und Bank mit überarbeiteter Seitennavigation und direkter Seiteneingabe.
+
+## 1.8.8
+
+### Performance
+
 - Weniger Blur- und Hintergrundeffekte; API-Lesecache mit gebündelten Anfragen und Ablaufzeiten.
 - Regelmäßige Spielprozessabfragen entfernt; notwendige Sicherheitsprüfungen bleiben erhalten.
 
-## Addon-Updates
+### Addon-Updates
+
 - Automatische Updates verwenden stabile Releases und erkennen Versionsnamen mit Profilzusatz.
 
-## Design und Bedienung
+### Design und Bedienung
+
 - Suchfelder mit einheitlicher einzelner Umrandung.
 - News-Kacheln und Charakterlisten zeigen den Greifcursor erst beim tatsächlichen Ziehen.
 - Inventar und Bank mit überarbeiteter Seitennavigation und direkter Seiteneingabe.
 
-## Arsenal und Companion
+### Arsenal und Companion
+
 - Erfolgskarten zeigen Erfolgspunkte; vorhandene Erfolgsnamen aus der API werden wiederverwendet.
 - Gold und alle Währungen in gleich großen, responsiven Kacheln.
 - Währungen öffnen Wowhead mit externem Linksymbol und Item-Hoverstil; Namenssuche als Fallback.
 
-## Warcraft Logs
+### Warcraft Logs
+
 - Schwierigkeitsfilter und Kampfbezeichnungen überarbeitet; Gateway-Update erforderlich.
 
-## Hinweise
-- Kein vollständiger Vergleich mit dem ursprünglichen 1.8.6-Quellcode möglich.
-- Windows-Build und Live-Tests stehen aus.
+## 1.8.7
 
-# Cache-first update (1.8.7)
+### Performance
 
-- Persistent IndexedDB cache for read-only API commands; request coalescing, TTLs and bounded storage.
-- No speculative next search page. Explicit Arsenal refresh invalidates character cache.
-- Achievement names already supplied by API are reused.
-- Installations, update scans, health checks and downloads remain uncached.
+- Aufwendige Blur-Effekte und fixierte Hintergrunddarstellung reduziert.
 
-# v1.8.7 – Performance & Stability
+### Addon-Updates
 
-- Reduced backdrop blur and fixed background repaint costs.
-- Stable CurseForge releases only for automatic updates; improved installed version matching.
-- Warcraft Logs difficulty filter and fight labels. Gateway redeployment required.
+- Nur stabile Releases für automatische Updates; Versionsnamen mit Profilzusatz werden erkannt.
 
-# Lotus Client 1.8.6
+### Warcraft Logs
 
-## Design
+- Normal, Heroisch und Mythisch als serverseitiger Filter und Anzeige.
+
+## 1.8.6
+
+### Design
+
 - Inventar und Bank verwenden denselben Hover- und Fokusstil wie die Ausrüstung.
-- Item-Tooltips und Wowhead-Verlinkungen bleiben erhalten.
 
-## Lotus Connect
+### Lotus Connect
+
 - API-Einstellungen-Button aus Entdecken entfernt; Lotus Connect bleibt unverändert.
 
-# Lotus Client 1.8.5
+## 1.8.5
 
-## Design
+### Design
+
 - Kompakte, einheitliche Menüs, Dialoge, Suchfelder und Auswahlzustände; Light Mode und Theme-Farben überarbeitet.
 
-## Arsenal
+### Arsenal
+
 - Favoriten mit Fraktionsfilter, Drag-and-drop, Region, Realm beziehungsweise Ruleset und aktiver Spezialisierung.
 - Transmog-Daten in Tooltips, direkte Wowhead-Links für Items und Erfolge; keine eingebetteten Itemseiten.
 
-## Talentrechner
+### Talentrechner
+
 - Klassenicons, kompakte Build-Statistiken und vertikale Talent-Reihenfolge mit angepasster Scrollleiste.
 
-## Lotus Studio
+### Lotus Studio
+
 - Offenes Layout, gemeinsame Werkzeugleisten und überarbeitete Realm-Auswahl; Event-Kalender entfernt.
 
-## Lotus Companion
+### Lotus Companion
+
 - Eigene Charaktere mit gespeicherter Sortierung, Fraktionsfilter, Region und Realm oder Ruleset; kompakte Charakteransicht.
 
-## Bibliothek
+### Bibliothek
+
 - Sammelupdates, Addon-Zählung und Spielstatus-Anzeige überarbeitet.
 
-## Weitere Details
-- Charakterporträts, vollständige Namen, Berufsfortschritt, Rufstufen und farbige Inventar- und Bank-Tooltips.
-- Talentübersetzungen ohne Hover vorgesehen; Rang-Tooltips und Talentpunktverteilung für Retail und Forever.
-- Battle.net OAuth aus der Charakteransicht entfernt; Spielstart und Prozessstatus überarbeitet.
-- Optionales Azeroth-Theme und einheitliche Popup-Schließen-Buttons.
+## 1.8.4
 
-## Bekannte Einschränkungen
-Siehe Known Issues in der App. Windows- und Live-Tests stehen aus.
+### Design
 
-- Einzelne Addon-Downloads können trotz gültiger URL oder alternativer Quellen scheitern; manuelle Installation bleibt möglich.
-- Booty Bay Broker ist eine Webintegration; native Forever- und Classic-Marktdaten sind nicht verfügbar.
-- Companion-Daten sind Momentaufnahmen; Bankdaten erfordern einen Bankbesuch. Fehlende Icons können weiterhin als Platzhalter erscheinen.
-- Externe Spieldaten können unvollständig oder nicht übersetzt sein; Warcraft Logs und Mythic+ hängen von der API-Verfügbarkeit ab.
-- Forever-Talentplanung: kein verifizierter Ingame-Importcode; Retail-Importcodes und Layout benötigen weiterhin Live-Tests.
-- WOWMAP.GG: Die rechte Spalte kann abhängig von der externen Seitenstruktur weiterhin Platz beanspruchen; der responsive Fix ist noch nicht live bestätigt.
-- Für Classic (MoP) und Classic Era sind derzeit keine Karten hinterlegt.
-- Battle.net-Spielstart für Anniversary und Forever ist nicht abschließend verifiziert.
+- Light Mode: kontrastreiche Text-, Suchfeld-, Link- und Statusfarben.
+- Gemeinsamer Addon-Dialogstil für alle App-Pop-ups mit einheitlichen Headern, Scrollbars und Schließen-Buttons.
+- Einheitliches Designsystem für Pop-ups, Menüs, Buttons und Studio; Klickanimationen und Pillenform korrigiert.
+- Neues optionales Azeroth-Theme im Stil des WoW-Interfaces.
 
-- Realm-, Ruleset-, Spec- und Transmog-Daten hängen von den verfügbaren API-Antworten ab.
-- Wowhead-Bezugsquellen werden wegen Abrufbeschränkungen nicht nativ angezeigt.
+### Lotus Companion
 
-## Historie
-Die integrierte Versionshistorie enthält weiterhin die früheren Releases.
+- Mehrere eigene Charaktere lokal speichern, wechseln und löschen; vollständige Namen, Porträts und Rassen-Icons.
+- Kompaktes Inventar und Bank mit Icons und WoW-Tooltips; Gold, Silber, Kupfer und Rufstufen mit Fortschritt.
 
-## Warcraft Logs dashboard (1.8.6)
-Native encounter history, percentile chart, raid selection and summary metrics. Gateway update required. Live API schema and report enrichment not verified.
+### Arsenal
 
-### 1.8.9 – Item resolver / pager follow-up
-- Shared Wowhead item data resolver and sanitized tooltip renderer for equipment, inventory/bank and log trinkets; existing local tooltip remains fallback.
-- Edition-specific lookup and bounded successful-result cache; no Retail icon fallback for Forever.
-- Pager current and total numbers share explicit typography and symmetric layout.
+- Kompakter Profilkopf, automatische Arsenal-Zuordnung, Erfolgssuche und Berufsfortschritt.
 
-### Roadmap follow-up
-- Score route maximum key level and excluded dungeons; explicit unreachable target state.
-- Armory empty socket list (based on returned equipment data).
-- Companion durability snapshot and desktop parser support; no readiness UI yet.
+### Talentrechner
 
-### 1.8.12 – Raid integration follow-up
-- Public guild report search in Logs, backed by Warcraft Logs GraphQL.
-- On-demand cast timeline for individual public fights; partial pages explicitly marked.
-- Retail gear: possible missing enchants when an explicit empty enchantment array is supplied.
-- New UI strings translated into all supported languages.
-- Gateway deployment required. Live API and full desktop build not tested.
+- Retail und Forever: native Talentbäume, Rang-Tooltips, Wahlknoten, Voraussetzungen und Build-Statistiken mit Talent-Icons.
+- Talentübersetzungen werden ohne Hover geladen; freie Planung und Speicher-/Ladeaktionen entfernt.
 
-### Calendar UI Hotfix
-- Kalender-Sammellöschung optisch an Addon-Aktionen angepasst.
-- Erledigte Termine kompakt formatiert; eigener Lotus-Scrollbar.
+### Lotus Studio
 
-### News session and extraction hotfix
-- Retain session results across tab changes; separate HTTPS image validation from article link validation.
-- Extend editorial image and Wowhead article extraction; retry canonical English URL.
+- Event-Kalender vereinfacht; Battle.net OAuth aus der Charakteransicht entfernt; Mythic+ und Warcraft Logs bleiben separate Bereiche.
 
-### Calendar category selection
-- Added independent select/deselect controls for each visible calendar category, including collapsed groups and mixed selection state. Existing localized selection labels and bulk actions are reused.
+### Bibliothek
 
-## 1.8.16 – authenticated downloads
-- Stream authorized CurseForge downloads through Lotus Connect with server-side CDN authentication.
-- Authenticate direct CDN downloads when a personal key is configured; reject redirects to avoid credential leakage.
-- Existing provider fallbacks and archive validation remain active.
-- Deploy the updated gateway before using the shared-key client.
+- Addon-Zählung an die Bibliotheksliste angepasst; aktive und gesamte Addons statt lokal und verwaltet.
 
-### Universal source discovery (1.8.16)
-- Discover provider links from the existing CurseForge project description on demand, without new credentials.
-- Try additional explicitly linked GitHub repositories when the original release endpoint fails; retain archive identity, version and profile validation.
-- Offer discovered Wago and WoWInterface project pages and the exact CurseForge file page through the existing fallback dialog. No unofficial Wago API or access-control bypass.
+## 1.8.3
+
+### Lotus Connect
+
+- Lotus Connect mit vorkonfigurierter Worker-Adresse; eigene API-Konfiguration bleibt optional.
+
+### Arsenal
+
+- Talentbäume, kompakte Statistik- und PvP-Ansichten, Charakterfavoriten und überarbeitete Charakterbilder.
+- Erfolgsdialoge mit Voraussetzungen, Abschlussstatus und Entfernung doppelter Kriterien; Item-Tooltips mit WoW-Farben.
+
+### Lotus Studio
+
+- Neue Studio-Navigation mit Arsenal, Charakteren, Event-Kalender, Talentrechner, Mythic+ und Warcraft Logs.
+- Mythic+ mit Dungeonbildern, Rating, Bestläufen, Zeitstatus und vergangenen Seasons; Warcraft Logs mit überarbeiteter Darstellung und Fehlerdiagnose.
+
+### Lotus Companion
+
+- Lokale Charakterübersicht mit Inventar, Bank, Ruf, Währungen und Gold; automatische Arsenal-Zuordnung und Icon-Auflösung erweitert.
+- Companion-Installation und Updates im Client; eigenes Addon-Icon und Kurzbeschreibung.
+
+### Talentrechner
+
+- Native Talentplanung für Retail und Forever mit Punktevergabe, Voraussetzungen, Tooltips und Speichern/Laden; Retail mit Talentcode-Import und -Export.
+
+### Hub
+
+- Booty Bay Broker als eingebettetes Auktionshaus im Hub mit Browser-Fallback.
+
+### UI & Bugfixes
+
+- Realm-Auswahl, Kalender, Talentlayout, Hover-Farben, Lokalisierung und Download-Fallbacks überarbeitet; TypeScript-Buildfehler korrigiert.
+
+## 1.8.2
+
+### Arsenal
+
+- Hauptattribute
+- Verteidigung
+- Heldentalente
+
+### Lotus Studio
+
+- Talentplaner
+- Event-Kalender
+- Auktionshaus
+
+## 1.8.1
+
+### Lotus Studio
+
+- Talentplaner
+- API-Status
+
+## 1.8.0
+
+### Lotus Studio
+
+- Addon-Presets
+- Backups
+- Automatische Updates
+- GitHub
+- Charaktere
+- Weekly Tracker
+- Event-Kalender
+- Talentplaner
+- Warcraft Logs
+- Mythic+
+- Auktionshaus
+- Loot Browser
+
+### Hub
+
+- Vergleichen
+- Wegpunkte
+- Ungelesen
+- Favoriten
+
+## Frühere Versionen im Überblick
+
+## 1.7.1
+
+- Charakterfavoriten mit Realm und Region
+
+## 1.7.0
+
+- Hub mit Arsenal als Startansicht
+
+## 1.6.162
+
+- Neue Portalreihenfolge
+
+## 1.6.161
+
+- Portal-Karte mit Versionswahl
+
+## 1.6.160
+
+- Charakterübersicht im Profil
+
+## 1.6.159
+
+- Realm-Typen von Blizzard
+
+## 1.6.158
+
+- Kompakte Karten und Gegenstandstipps
+
+## 1.6.157
+
+- Blizzard-Daten und Realmliste
+
+## 1.6.156
+
+- Gemeinsame lokale SimC-Engine
+
+## 1.6.155
+
+- Einheitliche Suche und API-Diagnose
+
+## 1.6.154
+
+- SimC-Installation vorbereitet
+
+## 1.6.153
+
+- Kürzere API-Wartezeiten
+
+## 1.6.152
+
+- CurseForge-Cachefehler isoliert
+
+## 1.6.151
+
+- Umbenennung in Lotus Client
+
+## 1.6.150
+
+- Schließen nach Bestätigung repariert
+
+## 1.6.149
+
+- Warnung beim Beenden während Updates
+
+## 1.6.148
+
+- Eigener API-Schlüssel optional
+
+## 1.6.147
+
+- Integriertes Arsenal für Retail und Forever
+
+## 1.6.146
+
+- Offizielles WoW-Arsenal
+
+## 1.6.145
+
+- Forever-Import nach Version
+
+## 1.6.144
+
+- Getrennte Simulationspfade
+
+## 1.6.143
+
+- ZIP-Limit auf 2 GiB erhöht
+
+## 1.6.142
+
+- Bestätigung beim Schließen
+
+## 1.6.141
+
+- Farbige Downloadaktionen
+
+## 1.6.140
+
+- Installationsstatus auf Schaltflächen
+
+## 1.6.139
+
+- Filter für aktuelle Spielversionen
+
+## 1.6.138
+
+- Live-Suche nach 300 ms
+
+## 1.6.137
+
+- Zurück in Addon-Details
+
+## 1.6.136
+
+- Interne CurseForge-Links
+
+## 1.6.135
+
+- Dauerhafte Statusanzeige
+
+## 1.6.134
+
+- Erkennung doppelter Installationen
+
+## 1.6.133
+
+- Ladeanzeige für Sammelupdates
+
+## 1.6.132
+
+- Gemeinsame Listen- und Updateprüfung
+
+## 1.6.131
+
+- Ladeanzeige beim Aktualisieren
+
+## 1.6.130
+
+- Bibliothek nach Deinstallation aktualisiert
+
+## 1.6.129
+
+- Artikel- und CurseForge-Links
+
+## 1.6.128
+
+- Eigener Stil für Nachrichtenlinks
+
+## 1.6.127
+
+- Veralteten Verweis korrigiert
+
+## 1.6.126
+
+- Installationsverlauf im Downloadmanager
+
+## 1.6.125
+
+- Downloads pausieren, fortsetzen und abbrechen
+
+## 1.6.124
+
+- Downloadmanager mit Addon-Symbolen
+
+## 1.6.123
+
+- Offizielle GitHub-Projektlinks
+
+## 1.6.122
+
+- Versionsabhängige Update-Schaltflächen
+
+## 1.6.121
+
+- Einheitliche Addon- und Nachrichtendialoge
+
+## 1.6.120
+
+- Wowhead-Artikelaufbereitung
+
+## 1.6.119
+
+- Englische Wowhead-Ersatzquelle
+
+## 1.6.118
+
+- Wowhead-RSS nach App-Sprache
+
+## 1.6.117
+
+- Artikelerkennung nach Quelle
+
+## 1.6.116
+
+- Einheitliche Artikelmetadaten
+
+## 1.6.115
+
+- Interner Artikelbetrachter
+
+## 1.6.114
+
+- Sichtbare Fußzeile der Topmeldungen
+
+## 1.6.113
+
+- Artikellink in Topmeldungen
+
+## 1.6.112
+
+- Einheitliche Artikellinks
+
+## 1.6.111
+
+- Komma nach dem Wochentag
+
+## 1.6.110
+
+- Datum ohne zusätzlichen Punkt
+
+## 1.6.109
+
+- Einheitliches deutsches Datumsformat
+
+## 1.6.108
+
+- Einklappfunktion entfernt
+
+## 1.6.107
+
+- Einheitliche Navigationsleiste
+
+## 1.6.106
+
+- Weiche Scrollränder
+
+## 1.6.105
+
+- Verständlichere Fehlertexte
+
+## 1.6.104
+
+- Einheitliche Suchleisten
+
+## 1.6.103
+
+- Eigene Datumsschaltfläche
+
+## 1.6.102
+
+- Topmeldungen im 3×2-Raster
+
+## 1.6.101
+
+- Nachrichten als Kacheln oder Liste
+
+## 1.6.100
+
+- Letzte sieben Tage als Standard
+
+## 1.6.99
+
+- Topmeldungen auf Fehlerkorrekturen begrenzt
+
+## 1.6.98
+
+- Offizieller Icy-Veins-Feed
+
+## 1.6.97
+
+- Alle Quellen standardmäßig aktiv
+
+## 1.6.96
+
+- Nachrichtenkategorien neu sortiert
+
+## 1.6.95
+
+- Stabile Navigationspfeile
+
+## 1.6.94
+
+- Horizontales Scrollen der Nachrichten
+
+## 1.6.93
+
+- Linksbündige Nachrichtenkarten
+
+## 1.6.92
+
+- Leere Kategorien ausgeblendet
+
+## 1.6.91
+
+- Allgemeine Nachrichten getrennt
+
+## 1.6.90
+
+- Einzeilige Nachrichtenkategorien
+
+## 1.6.89
+
+- Stabile Rasterhöhe beim Blättern
+
+## 1.6.88
+
+- Alle Hinweise für drei Sekunden, Pause bei Mauszeigerkontakt
+
+## 1.6.87
+
+- Drei Sekunden für normale Meldungen
+
+## 1.6.86
+
+- Downloadbalken auf Addon-Karten
+
+## 1.6.85
+
+- Fortschritt am unteren Kartenrand
+
+## 1.6.84
+
+- Einmalige Updateprüfung beim Profilladen
+
+## 1.6.83
+
+- Gruppierte Addon-Versionen
+
+## 1.6.82
+
+- Menüs zur Versionswahl
+
+## 1.6.81
+
+- Anklickbare Titel und direkter Forever-Start
+
+## 1.6.80
+
+- Addon-Ordner endgültig löschen, Einstellungen behalten
+
+## 1.6.79
+
+- Mehrfachauswahl mit Filtern
+
+## 1.6.78
+
+- Addon-Aktionen und Links überarbeitet
+
+## 1.6.77
+
+- Protokoll im gewählten Design
+
+## 1.6.76
+
+- Profildetails und Installationsprotokoll
+
+## 1.6.75
+
+- Topmeldungen aus mehreren Quellen
+
+## 1.6.74
+
+- Versionssuche mit Spielfilter
+
+## 1.6.73
+
+- TOC-Prüfung vor Installation
+
+## 1.6.72
+
+- Sichtbarkeit von Fehlermeldungen angepasst
+
+## 1.6.71
+
+- Separaten Guide-Tab entfernt
+
+## 1.6.70
+
+- Klassen und Spezialisierungen gruppiert
+
+## 1.6.69
+
+- Kompakte Fehlerhinweise
+
+## 1.6.68
+
+- Einklappbare Empfehlungen und Topmeldungen
+
+## 1.6.67
+
+- RSS-Zusätze entfernt
+
+## 1.6.66
+
+- Weitere Wowhead-Adressen
+
+## 1.6.65
+
+- Klassenlinks von Icy Veins
+
+## 1.6.64
+
+- Forever-Direktlinks zu Icy Veins
+
+## 1.6.63
+
+- CurseForge aus Portal entfernt
+
+## 1.6.62
+
+- Direkte Guide-Links
+
+## 1.6.61
+
+- Untermenü für Berufe
+
+## 1.6.60
+
+- Untermenü für Klassen und Spezialisierungen
+
+## 1.6.59
+
+- Rahmenlose Kachelsymbole
+
+## 1.6.58
+
+- Topmeldungen ohne Miniaturen
+
+## 1.6.57
+
+- Höhere Nachrichtenkarten
+
+## 1.6.56
+
+- Im Auswahlmodus ändern Klicks nur die Auswahl
+
+## 1.6.55
+
+- Weichere Seitenwechsel
+
+## 1.6.54
+
+- Seitenwechsel für Topmeldungen
+
+## 1.6.53
+
+- Kompakte Aktualisierungsschaltfläche
+
+## 1.6.52
+
+- Weitere Topmeldungen
+
+## 1.6.51
+
+- Dreispaltige Empfehlungen
+
+## 1.6.50
+
+- Bis zu sechs Topmeldungen ohne Duplikate
+
+## 1.6.49
+
+- Weitere Übersetzungen der Oberfläche
+
+## 1.6.48
+
+- Suche in den Einstellungen
+
+## 1.6.47
+
+- Weitere Nachrichtenquellen und Quellenfilter
+
+## 1.6.46
+
+- Nachrichten nach Thema gruppiert
+
+## 1.6.45
+
+- Getrennte Suche in Bibliothek und Entdecken
+
+## 1.6.44
+
+- Ausgewählte Version installieren
+
+## 1.6.43
+
+- Gestapelte Hinweise und Wago-Zuordnung
+
+## 1.6.42
+
+- Lokaler Aktivierungsstatus
+
+## 1.6.41
+
+- Automatische Breite der Modulmenüs
+
+## 1.6.40
+
+- Einheitliche Modulmenüs
+
+## 1.6.39
+
+- Modulmenüs öffnen je nach Platz nach oben oder unten
+
+## 1.6.38
+
+- Ganzflächige Bilder für Empfehlungen
+
+## 1.6.37
+
+- Standardlayout für Empfehlungen
+
+## 1.6.36
+
+- Kompakte Empfehlungen und API-Einrichtung
+
+## 1.6.35
+
+- Einblendbare Auswahlleiste
+
+## 1.6.34
+
+- Ansichtswechsel in der Bibliothek
+
+## 1.6.33
+
+- Sechs zufällige passende Addons
+
+## 1.6.32
+
+- Alphabetische Liste
+
+## 1.6.31
+
+- Kompakte transparente Filter
+
+## 1.6.30
+
+- Minimieren als Option
+
+## 1.6.29
+
+- Download- und Fehlerprotokoll
+
+## 1.6.28
+
+- Fixierte Such- und Auswahlleisten
+
+## 1.6.27
+
+- Einheitlicher Detaildialog
+
+## 1.6.26
+
+- Sichtbare Auswahlfelder
+
+## 1.6.25
+
+- Nicht ausgewählte Addons abgeblendet
+
+## 1.6.24
+
+- Einklappbare Hauptkategorien
+
+## 1.6.23
+
+- Auswahl oben rechts
+
+## 1.6.22
+
+- Kurztexte in der Kompaktansicht
+
+## 1.6.21
+
+- CurseForge-Links in allen Ansichten
+
+## 1.6.20
+
+- Kompaktere Addon-Karten
+
+## 1.6.19
+
+- Getrennte Startbereiche
+
+## 1.6.18
+
+- Downloadquellen in der Bibliothek
+
+## 1.6.17
+
+- Kategorie-Tags in der Bibliothek
+
+## 1.6.16
+
+- Sammelinstallation mit Filtern
+
+## 1.6.15
+
+- Gesammelte Updates und Mehrfachinstallation
+
+## 1.6.14
+
+- Zusätzliche versteckte Designvariante
+
+## 1.6.13
+
+- Alternative Downloadseite und Warteschlange
+
+## 1.6.12
+
+- Elf Skalierungsstufen
+
+## 1.6.11
+
+- Einstellungen und API-Schlüsselverwaltung
+
+## 1.6.10
+
+- Spiel- und Addon-Ordner öffnen
+
+## 1.6.9
+
+- Spielprofile speichern und zurücksetzen
+
+## 1.6.8
+
+- Live-Suche im Protokoll
+
+## 1.6.7
+
+- GitHub-Archive prüfen und Ablehnungen erklären
+
+## 1.6.6
+
+- Addon-Titel neben dem Symbol
+
+## 1.6.5
+
+- Stabile Titel beim Überfahren
+
+## 1.6.4
+
+- Größere Einstellungstexte und getrennte Versionshinweise
+
+## 1.6.3
+
+- Überflüssige Rahmen entfernt
+
+## 1.6.2
+
+- Quellenzuordnung über TOC
+
+## 1.6.1
+
+- Alternative Quellen für Wago, WoWInterface und WowUp
+
+## 1.6.0
+
+- Offizielle Projektlinks und Versionsabgleich
+
+## 1.5.9
+
+- Kompatible Versionen und ZIP-/SHA-1-Prüfung
+
+## 1.5.8
+
+- Einheitliche Kopfzeile der Einstellungen
+
+## 1.5.7
+
+- Fehlerbehandlung für HTTP 401 und 403
+
+## 1.5.6
+
+- Erfolgreiche Installationen protokolliert
+
+## 1.5.5
+
+- Aktive Downloads in der Seitenleiste
+
+## 1.5.4
+
+- Parallele API-Anfragen begrenzt
+
+## 1.5.3
+
+- Downloads nacheinander ausführen
+
+## 1.5.2
+
+- Sammelaktionen für installierte Addons
+
+## 1.5.1
+
+- Deinstallationsdialog überarbeitet
+
+## 1.5.0
+
+- GitHub-Releases als Downloadquelle
+
+## 1.4.26
+
+- Addon-Details per Klick öffnen
+
+## 1.4.25
+
+- Rückblick auf frühere Versionen
+
+## 1.4.24
+
+- Bekannte Probleme und Übergangslösungen
+
+## 1.4.23
+
+- Versionshinweise beim ersten Start nach Updates
+
+## 1.4.22
+
+- Einrichtung mit API-Schlüsselprüfung
+
+## 1.4.21
+
+- Karten an Fensterbreite angepasst
+
+## 1.4.20
+
+- Rechte Kartenspalte automatisch ausblenden
+
+## 1.4.19
+
+- Wechsel zu WOWMAP.GG
+
+## 1.4.18
+
+- Forever-Karte ausgetauscht
+
+## 1.4.17
+
+- Interaktive Karten
+
+## 1.4.16
+
+- Transparenz der Dialoge angepasst
+
+## 1.4.15
+
+- Automatischer GitHub-Download
+
+## 1.4.14
+
+- Hintergrund angepasst
+
+## 1.4.10–1.4.13
+
+- Kompaktere Addon-Details mit Autoren und Downloads
+
+## 1.4.9
+
+- Kategorieauswahl überarbeitet
+
+## 1.4.8
+
+- Spielstart über Battle.net
+
+## 1.4.6–1.4.7
+
+- Update-Anzeige und kompakte Hinweise
+
+## 1.4.5
+
+- Integrierte Addon-Beschreibungen
+
+## 1.4.0–1.4.4
+
+- Einheitliches Design und Animationen
+
+## 1.3.x
+
+- Wowhead-News, Profilfilter und Portal
+
+## 1.2.x
+
+- Anpassbare Oberfläche und Profilhintergründe
+
+## 1.1.x
+
+- CurseForge-Suche und kompatible Addon-Versionen
+
+## 1.0.x
+
+- WoW-Profilerkennung und Addon-Verwaltung

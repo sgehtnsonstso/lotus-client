@@ -27,5 +27,10 @@ The application also requests clarification on automatic updates, server-side AP
 
 ## Project status
 
-Lotus Client is in development and is designed to remain free and ad-free. See [build instructions](BUILD.md), [known issues](KNOWN_ISSUES.md) and the [changelog](CHANGELOG.md).
+Lotus Client is in development and is designed to remain free and ad-free. See [build instructions](BUILD.md), [known issues](docs/en/KNOWN_ISSUES.md) and the [changelog](docs/en/CHANGELOG.md).
 
+## Release notes
+
+The [changelog](docs/en/CHANGELOG.md) and [known issues](docs/en/KNOWN_ISSUES.md) include language links for all eight supported languages. The [original changelog](docs/archive/CHANGELOG-original.md) and [early release notes](docs/archive/release-notes-original.md) are historical records. Older entries in the app are summarized.
+
+After editing the app's release notes or translations, run `node scripts/release-notes.mjs --write` to refresh the Markdown files. Run it without `--write` to check translations and detect outdated files.

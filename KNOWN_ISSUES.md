@@ -1,23 +1,23 @@
-# Known Issues – 1.8.10
+# Lotus Client 1.8.17
 
-- Itemvarianten und Bonus-IDs sind nicht vollständig aufgelöst; Gegenstandsstufen, Farben, Icons und Tooltips können weiterhin abweichen.
-- Raid-Bestparse, Seitennavigation und Speicherplatz-Wiederherstellung sind im Windows-Client noch nicht abschließend getestet.
-- WowUp und Wago benötigen konfigurierte Download-URLs; keine automatische API-Auflösung vorhanden.
-- Einzelne Addon-Downloads können trotz gültiger URL oder alternativer Quellen scheitern; manuelle Installation bleibt möglich.
-- Booty Bay Broker ist eine Webintegration; native Forever- und Classic-Marktdaten sind nicht verfügbar.
-- Companion-Daten werden auch bei geschlossenem WoW lokal synchronisiert; neue Momentaufnahmen erfordern das Spiel, Bankdaten einen Bankbesuch. Offline-Synchronisierung im Windows-Client noch nicht getestet. Fehlende Icons können weiterhin als Platzhalter erscheinen.
-- Externe Spieldaten können unvollständig oder nicht übersetzt sein; Warcraft Logs und Mythic+ hängen von der API-Verfügbarkeit ab.
-- Forever-Talentplanung: kein verifizierter Ingame-Importcode; Retail-Importcodes und Layout benötigen weiterhin Live-Tests.
-- WOWMAP.GG: Die rechte Spalte kann abhängig von der externen Seitenstruktur weiterhin Platz beanspruchen; der responsive Fix ist noch nicht live bestätigt.
-- Für Classic (MoP) und Classic Era sind derzeit keine Karten hinterlegt.
-- Battle.net-Spielstart für Anniversary und Forever ist nicht abschließend verifiziert.
+[Deutsch](KNOWN_ISSUES.md) · [English](docs/en/KNOWN_ISSUES.md) · [Français](docs/fr/KNOWN_ISSUES.md) · [Español](docs/es/KNOWN_ISSUES.md) · [Italiano](docs/it/KNOWN_ISSUES.md) · [Português](docs/pt/KNOWN_ISSUES.md) · [Polski](docs/pl/KNOWN_ISSUES.md) · [Русский](docs/ru/KNOWN_ISSUES.md)
 
-## 1.8.12 roadmap limitations
-- Full Windows build and in-game calendar API compatibility not verified. Calendar captures only the exposed current month; data may be incomplete.
-- Weekly checklist uses local Monday, not region-specific WoW reset. Official event tasks and news import are pending.
-- Exact seasonal score formula, boss-only ranking metric and native provider integrations remain unverified; no simulated or substitute values are shown.
-- Gear labels depend on the API returning enchantments and sockets; missing-enchant detection is not implemented.
+[Versionsverlauf](CHANGELOG.md)
 
-### Raid integration follow-up
-- Guild reports and cast timelines require deployment of the updated gateway and live API validation. Guild report listing is limited to 20 public reports; cast timeline to one page, with truncation indicated. No cooldown classification or cross-player comparison yet.
-- Missing enchant hints are conservative, not a season-specific enchant audit. Boss-only percentile, verified score validation, meta-build aggregation, native upload, and automatic events remain open.
+## Bekannte Probleme
+
+- Bei manchen Gegenstandsvarianten können Stufe, Farbe, Symbol oder Tooltip vom Spiel abweichen.
+- Wowhead-Artikel können unvollständig oder auf Englisch erscheinen. Öffne in diesem Fall den Originalartikel.
+- Wenn CurseForge den Download verweigert (403), kann auch die alternative Quelle fehlen. Lade die passende Version dann von der offiziellen Projektseite herunter.
+- Namen von Talenten, Zaubern und Erfolgen können in der Sprache der Datenquelle bleiben, wenn eine Übersetzung fehlt.
+
+## Technische Grenzen
+
+- Wago-Projektlinks öffnen die Website. Ein direkter Download ist nicht für jedes Addon verfügbar.
+- Lotus Companion zeigt den letzten gespeicherten Stand. Besuche die Bank und lade die Oberfläche mit /reload neu, um Bankdaten zu aktualisieren.
+- Der Import aus dem WoW-Kalender erfasst nur den aktuellen Monat. Eigene Termine in Lotus sind davon unabhängig.
+- Warcraft Logs liefert bis zu 20 öffentliche Gildenberichte pro Abfrage. Filter durchsuchen nur diese Berichte.
+- Die Zauber-Zeitleiste lädt nur die erste Seite mit bis zu 10.000 Ereignissen. Bei langen Kämpfen kann das Ende fehlen.
+- Für MoP Classic und Classic Era gibt es im Portal keine eigenen Karten.
+- Für Forever ist der Import geplanter Talente ins Spiel noch nicht bestätigt.
+- Booty Bay Broker öffnet sich als Website. Native Marktdaten für Classic und Forever fehlen.

@@ -1519,5 +1519,2129 @@
     "Na biblioteca, clique no cadeado ao lado de “{addon}” para desbloquear o addon antes de atualizá-lo.",
     "W bibliotece kliknij kłódkę obok „{addon}”, aby odblokować dodatek przed aktualizacją.",
     "В библиотеке нажмите на замок рядом с «{addon}», чтобы разблокировать аддон перед обновлением."
+  ],
+  "Bekannte Probleme": [
+    "Known issues",
+    "Problèmes connus",
+    "Problemas conocidos",
+    "Problemi noti",
+    "Problemas conhecidos",
+    "Znane problemy",
+    "Известные проблемы"
+  ],
+  "Bei manchen Gegenstandsvarianten können Stufe, Farbe, Symbol oder Tooltip vom Spiel abweichen.": [
+    "Some item variants may show a different level, color, icon or tooltip than in game.",
+    "Pour certaines variantes d’objet, le niveau, la couleur, l’icône ou l’infobulle peuvent différer du jeu.",
+    "En algunas variantes de objetos, el nivel, el color, el icono o la descripción pueden diferir del juego.",
+    "Per alcune varianti di oggetti, livello, colore, icona o descrizione possono differire dal gioco.",
+    "Em algumas variantes de itens, o nível, a cor, o ícone ou a descrição podem diferir do jogo.",
+    "Niektóre warianty przedmiotów mogą mieć inny poziom, kolor, ikonę lub opis niż w grze.",
+    "У некоторых вариантов предметов уровень, цвет, значок или подсказка могут отличаться от игры."
+  ],
+  "Wowhead-Artikel können unvollständig oder auf Englisch erscheinen. Öffne in diesem Fall den Originalartikel.": [
+    "Wowhead articles may be incomplete or appear in English. Open the original article if this happens.",
+    "Les articles Wowhead peuvent être incomplets ou en anglais. Ouvrez alors l’article original.",
+    "Los artículos de Wowhead pueden aparecer incompletos o en inglés. En ese caso, abre el artículo original.",
+    "Gli articoli di Wowhead possono essere incompleti o in inglese. In tal caso, apri l’originale.",
+    "Os artigos do Wowhead podem estar incompletos ou em inglês. Nesse caso, abra o artigo original.",
+    "Artykuły Wowhead mogą być niepełne lub po angielsku. Otwórz wtedy oryginalny artykuł.",
+    "Статьи Wowhead могут отображаться не полностью или на английском. В этом случае откройте оригинал."
+  ],
+  "Wenn CurseForge den Download verweigert (403), kann auch die alternative Quelle fehlen. Lade die passende Version dann von der offiziellen Projektseite herunter.": [
+    "If CurseForge denies a download (403), an alternative may not be available. Download the matching version from the official project page.",
+    "Si CurseForge refuse le téléchargement (403), il peut manquer une autre source. Téléchargez la version compatible sur la page officielle du projet.",
+    "Si CurseForge deniega la descarga (403), puede que no haya otra fuente. Descarga la versión compatible desde la página oficial del proyecto.",
+    "Se CurseForge nega il download (403), potrebbe mancare una fonte alternativa. Scarica la versione compatibile dalla pagina ufficiale del progetto.",
+    "Se o CurseForge recusar o download (403), pode não haver outra fonte. Baixe a versão compatível na página oficial do projeto.",
+    "Gdy CurseForge odmawia pobrania (403), może brakować alternatywnego źródła. Pobierz odpowiednią wersję z oficjalnej strony projektu.",
+    "Если CurseForge отклоняет загрузку (403), другого источника может не быть. Скачайте подходящую версию с официальной страницы проекта."
+  ],
+  "Technische Grenzen": [
+    "Technical limits",
+    "Limites techniques",
+    "Límites técnicos",
+    "Limiti tecnici",
+    "Limites técnicos",
+    "Ograniczenia techniczne",
+    "Технические ограничения"
+  ],
+  "Wago-Projektlinks öffnen die Website. Ein direkter Download ist nicht für jedes Addon verfügbar.": [
+    "Wago project links open the website. Direct downloads are not available for every addon.",
+    "Les liens de projet Wago ouvrent le site. Le téléchargement direct n’est pas disponible pour tous les addons.",
+    "Los enlaces de Wago abren la web. No todos los addons permiten la descarga directa.",
+    "I link ai progetti Wago aprono il sito. Il download diretto non è disponibile per tutti gli addon.",
+    "Os links dos projetos Wago abrem o site. Nem todos os addons permitem download direto.",
+    "Linki do projektów Wago otwierają stronę. Nie każdy dodatek można pobrać bezpośrednio.",
+    "Ссылки на проекты Wago открывают сайт. Не все аддоны можно скачать напрямую."
+  ],
+  "Lotus Companion zeigt den letzten gespeicherten Stand. Besuche die Bank und lade die Oberfläche mit /reload neu, um Bankdaten zu aktualisieren.": [
+    "Lotus Companion shows the last saved snapshot. Visit the bank and run /reload to refresh bank data.",
+    "Lotus Companion affiche le dernier état enregistré. Visitez la banque puis tapez /reload pour actualiser les données.",
+    "Lotus Companion muestra los últimos datos guardados. Visita el banco y usa /reload para actualizarlos.",
+    "Lotus Companion mostra gli ultimi dati salvati. Visita la banca e usa /reload per aggiornarli.",
+    "O Lotus Companion mostra os últimos dados salvos. Visite o banco e use /reload para atualizá-los.",
+    "Lotus Companion pokazuje ostatni zapis. Odwiedź bank i wpisz /reload, aby odświeżyć dane banku.",
+    "Lotus Companion показывает последние сохранённые данные. Для обновления данных банка посетите банк и введите /reload."
+  ],
+  "Der Import aus dem WoW-Kalender erfasst nur den aktuellen Monat. Eigene Termine in Lotus sind davon unabhängig.": [
+    "WoW calendar imports cover only the current month. Events you create in Lotus are unaffected.",
+    "Seul le mois en cours est importé du calendrier WoW. Les événements créés dans Lotus ne sont pas concernés.",
+    "Solo se importa el mes actual del calendario de WoW. Esto no afecta a los eventos creados en Lotus.",
+    "Dal calendario di WoW viene importato solo il mese corrente. Gli eventi creati in Lotus non sono interessati.",
+    "O calendário do WoW só importa o mês atual. Os eventos criados no Lotus não são afetados.",
+    "Import kalendarza WoW obejmuje tylko bieżący miesiąc. Nie dotyczy to wydarzeń utworzonych w Lotus.",
+    "Из календаря WoW импортируется только текущий месяц. На события, созданные в Lotus, это не влияет."
+  ],
+  "Warcraft Logs liefert bis zu 20 öffentliche Gildenberichte pro Abfrage. Filter durchsuchen nur diese Berichte.": [
+    "Warcraft Logs returns up to 20 public guild reports per request. Filters search only those reports.",
+    "Warcraft Logs renvoie jusqu’à 20 rapports publics de guilde par requête. Les filtres ne portent que sur ces rapports.",
+    "Warcraft Logs devuelve hasta 20 informes públicos de hermandad por consulta. Los filtros solo buscan en esos informes.",
+    "Warcraft Logs restituisce fino a 20 rapporti pubblici di gilda per richiesta. I filtri agiscono solo su questi rapporti.",
+    "O Warcraft Logs retorna até 20 relatórios públicos da guilda por consulta. Os filtros só pesquisam nesses relatórios.",
+    "Warcraft Logs zwraca do 20 publicznych raportów gildii na zapytanie. Filtry obejmują tylko te raporty.",
+    "Warcraft Logs возвращает до 20 публичных отчётов гильдии за запрос. Фильтры действуют только на эти отчёты."
+  ],
+  "Die Zauber-Zeitleiste lädt nur die erste Seite mit bis zu 10.000 Ereignissen. Bei langen Kämpfen kann das Ende fehlen.": [
+    "The cast timeline loads only the first page of up to 10,000 events. The end of long fights may be missing.",
+    "La chronologie des sorts ne charge que la première page, soit 10 000 événements au maximum. La fin des longs combats peut manquer.",
+    "La cronología de hechizos solo carga la primera página, con hasta 10 000 eventos. Puede faltar el final de los combates largos.",
+    "La cronologia degli incantesimi carica solo la prima pagina, fino a 10.000 eventi. Può mancare la fine degli scontri lunghi.",
+    "A linha do tempo de feitiços carrega só a primeira página, com até 10.000 eventos. O fim de lutas longas pode ficar de fora.",
+    "Oś czasu zaklęć wczytuje tylko pierwszą stronę, do 10 000 zdarzeń. Może brakować końcówki długich walk.",
+    "Шкала заклинаний загружает только первую страницу, до 10 000 событий. Конец долгого боя может отсутствовать."
+  ],
+  "Für MoP Classic und Classic Era gibt es im Portal keine eigenen Karten.": [
+    "The portal has no dedicated maps for MoP Classic or Classic Era.",
+    "Le portail ne propose pas de cartes dédiées à MoP Classic et Classic Era.",
+    "El portal no tiene mapas propios para MoP Classic ni Classic Era.",
+    "Il portale non offre mappe dedicate per MoP Classic o Classic Era.",
+    "O portal não tem mapas próprios para MoP Classic ou Classic Era.",
+    "Portal nie ma osobnych map dla MoP Classic ani Classic Era.",
+    "В портале нет отдельных карт для MoP Classic и Classic Era."
+  ],
+  "Für Forever ist der Import geplanter Talente ins Spiel noch nicht bestätigt.": [
+    "Importing planned talents into Forever has not been verified yet.",
+    "L’import des talents planifiés dans Forever reste à vérifier.",
+    "Aún no se ha verificado la importación de talentos planificados en Forever.",
+    "L’importazione dei talenti pianificati in Forever non è ancora verificata.",
+    "A importação de talentos planejados no Forever ainda não foi verificada.",
+    "Import zaplanowanych talentów do Forever nie został jeszcze zweryfikowany.",
+    "Импорт запланированных талантов в Forever пока не проверен."
+  ],
+  "Booty Bay Broker öffnet sich als Website. Native Marktdaten für Classic und Forever fehlen.": [
+    "Booty Bay Broker opens as a website. Native market data is unavailable for Classic and Forever.",
+    "Booty Bay Broker s’ouvre en tant que site web. Les données de marché de Classic et Forever ne sont pas intégrées.",
+    "Booty Bay Broker se abre como sitio web. No hay datos de mercado integrados para Classic ni Forever.",
+    "Booty Bay Broker si apre come sito web. Mancano dati di mercato integrati per Classic e Forever.",
+    "O Booty Bay Broker abre como site. Não há dados de mercado integrados para Classic e Forever.",
+    "Booty Bay Broker otwiera się jako strona. Brak wbudowanych danych rynkowych dla Classic i Forever.",
+    "Booty Bay Broker открывается как сайт. Встроенных рыночных данных для Classic и Forever нет."
+  ],
+  "Update-Sperre pro Spielprofil": [
+    "Update locks by game profile",
+    "Verrouillage des mises à jour par profil",
+    "Bloqueo de actualizaciones por perfil",
+    "Blocco degli aggiornamenti per profilo",
+    "Bloqueio de atualizações por perfil",
+    "Blokada aktualizacji według profilu",
+    "Блокировка обновлений по профилям"
+  ],
+  "Das Schloss neben dem Auswahlkästchen schützt das Addon und seine Module. Die Sperre bleibt nach einem Neustart erhalten.": [
+    "The lock beside the checkbox protects the addon and its modules, even after a restart.",
+    "Le cadenas à côté de la case protège l’addon et ses modules, même après un redémarrage.",
+    "El candado junto a la casilla protege el addon y sus módulos incluso después de reiniciar.",
+    "Il lucchetto accanto alla casella protegge l’addon e i suoi moduli anche dopo il riavvio.",
+    "O cadeado ao lado da caixa de seleção protege o addon e seus módulos mesmo após reiniciar.",
+    "Kłódka obok pola wyboru chroni dodatek i jego moduły również po ponownym uruchomieniu.",
+    "Замок рядом с флажком защищает аддон и его модули даже после перезапуска."
+  ],
+  "Automatische und gesammelte Updates überspringen gesperrte Addons ohne Meldung. Bei einem Einzelupdate erklärt ein Dialog, wie du die Sperre aufhebst.": [
+    "Automatic and bulk updates silently skip locked addons. When you update one manually, a dialog explains how to unlock it.",
+    "Les mises à jour automatiques et groupées ignorent les addons verrouillés sans alerte. Pour une mise à jour individuelle, une fenêtre explique comment les déverrouiller.",
+    "Las actualizaciones automáticas y en bloque omiten los addons bloqueados sin avisar. Al actualizar uno manualmente, un diálogo explica cómo desbloquearlo.",
+    "Gli aggiornamenti automatici e di gruppo saltano gli addon bloccati senza avvisi. Quando ne aggiorni uno manualmente, una finestra spiega come sbloccarlo.",
+    "As atualizações automáticas e em lote ignoram os addons bloqueados sem aviso. Ao atualizar um manualmente, uma janela explica como desbloqueá-lo.",
+    "Aktualizacje automatyczne i zbiorcze pomijają zablokowane dodatki bez powiadomień. Przy ręcznej aktualizacji okno wyjaśnia, jak odblokować dodatek.",
+    "Автоматические и массовые обновления пропускают заблокированные аддоны без уведомлений. При ручном обновлении появится подсказка о снятии блокировки."
+  ],
+  "Änderungen und bekannte Probleme sind jetzt in allen acht App-Sprachen verfügbar.": [
+    "Release notes and known issues are now available in all eight app languages.",
+    "Les notes de version et les problèmes connus sont disponibles dans les huit langues de l’application.",
+    "Las notas de versión y los problemas conocidos están disponibles en los ocho idiomas de la aplicación.",
+    "Le note di versione e i problemi noti sono disponibili in tutte e otto le lingue dell’app.",
+    "As notas de versão e os problemas conhecidos estão disponíveis nos oito idiomas do aplicativo.",
+    "Lista zmian i znane problemy są dostępne we wszystkich ośmiu językach aplikacji.",
+    "Описание изменений и известные проблемы доступны на всех восьми языках приложения."
+  ],
+  "Alternative Downloadquellen aus verlinkten Projektseiten ergänzt.": [
+    "Added alternative download sources from linked project pages.",
+    "Ajout de sources de téléchargement depuis les pages de projet liées.",
+    "Fuentes de descarga alternativas desde las páginas de proyecto enlazadas.",
+    "Aggiunte fonti alternative dalle pagine di progetto collegate.",
+    "Adicionadas fontes alternativas das páginas de projeto vinculadas.",
+    "Dodano alternatywne źródła pobierania z powiązanych stron projektów.",
+    "Добавлены альтернативные источники загрузки со страниц проектов."
+  ],
+  "Speicher für API-Antworten, Symbole und Gegenstandsdaten begrenzt.": [
+    "Limited cache sizes for API responses, icons and item data.",
+    "Limitation du cache des réponses API, icônes et objets.",
+    "Límites de caché para respuestas de API, iconos y objetos.",
+    "Limiti di cache per risposte API, icone e oggetti.",
+    "Limites de cache para respostas da API, ícones e itens.",
+    "Ograniczono pamięć podręczną odpowiedzi API, ikon i przedmiotów.",
+    "Ограничен размер кеша ответов API, значков и предметов."
+  ],
+  "Bugfixes": [
+    "Fixes",
+    "Correctifs",
+    "Correcciones",
+    "Correzioni",
+    "Correções",
+    "Poprawki",
+    "Исправления"
+  ],
+  "UI & Bugfixes": [
+    "Interface and fixes",
+    "Interface et correctifs",
+    "Interfaz y correcciones",
+    "Interfaccia e correzioni",
+    "Interface e correções",
+    "Interfejs i poprawki",
+    "Интерфейс и исправления"
+  ],
+  "Ausgewählte Termine gesammelt erledigen, wieder öffnen oder löschen.": [
+    "Complete, reopen or delete selected events together.",
+    "Terminer, rouvrir ou supprimer les événements sélectionnés en groupe.",
+    "Completa, reabre o elimina varios eventos seleccionados.",
+    "Completa, riapri o elimina più eventi selezionati.",
+    "Conclua, reabra ou exclua vários eventos selecionados.",
+    "Kończ, otwieraj ponownie lub usuwaj wiele wydarzeń naraz.",
+    "Завершайте, открывайте заново или удаляйте выбранные события вместе."
+  ],
+  "Erledigte Termine separat unter dem Kalender; Löschbestätigung und einheitliche Auswahl.": [
+    "Completed events below the calendar, consistent selection and deletion confirmation.",
+    "Événements terminés sous le calendrier, sélection uniforme et confirmation de suppression.",
+    "Eventos completados bajo el calendario, selección uniforme y confirmación de eliminación.",
+    "Eventi completati sotto il calendario, selezione uniforme e conferma di eliminazione.",
+    "Eventos concluídos abaixo do calendário, seleção uniforme e confirmação de exclusão.",
+    "Zakończone wydarzenia pod kalendarzem, spójny wybór i potwierdzanie usuwania.",
+    "Завершённые события под календарём, единый выбор и подтверждение удаления."
+  ],
+  "Suchleiste oberhalb der Charakter- und Gildenumschaltung; Zauberfilter im Lotus-Design.": [
+    "Search above the character and guild switch, with a Lotus-style spell filter.",
+    "Recherche au-dessus du sélecteur personnage/guilde et filtre de sorts au style Lotus.",
+    "Búsqueda sobre el selector de personaje y hermandad y filtro de hechizos al estilo Lotus.",
+    "Ricerca sopra il selettore personaggio/gilda e filtro incantesimi in stile Lotus.",
+    "Busca acima do seletor de personagem e guilda e filtro de feitiços no estilo Lotus.",
+    "Wyszukiwarka nad przełącznikiem postaci i gildii oraz filtr zaklęć w stylu Lotus.",
+    "Поиск над переключателем персонажа и гильдии и фильтр заклинаний в стиле Lotus."
+  ],
+  "TypeScript-Typisierung der Zauber-Timeline korrigiert.": [
+    "Fixed TypeScript types for the cast timeline.",
+    "Types TypeScript de la chronologie des sorts corrigés.",
+    "Tipos de TypeScript corregidos en la cronología de hechizos.",
+    "Corretti i tipi TypeScript della cronologia degli incantesimi.",
+    "Tipos TypeScript corrigidos na linha do tempo de feitiços.",
+    "Poprawiono typy TypeScript osi czasu zaklęć.",
+    "Исправлены типы TypeScript на шкале заклинаний."
+  ],
+  "Aufwendige Blur-Effekte und fixierte Hintergrunddarstellung reduziert.": [
+    "Reduced blur effects and fixed backgrounds.",
+    "Réduction des flous et des arrière-plans fixes.",
+    "Menos desenfoques y fondos fijos.",
+    "Ridotti sfocature e sfondi fissi.",
+    "Menos desfoques e fundos fixos.",
+    "Ograniczono rozmycie i nieruchome tła.",
+    "Сокращено использование размытия и неподвижных фонов."
+  ],
+  "Nur stabile Releases für automatische Updates; Versionsnamen mit Profilzusatz werden erkannt.": [
+    "Automatic updates use stable releases only and recognize profile suffixes.",
+    "Mises à jour automatiques limitées aux versions stables avec détection des suffixes de profil.",
+    "Actualizaciones automáticas solo para versiones estables y detección de sufijos de perfil.",
+    "Aggiornamenti automatici solo per versioni stabili e riconoscimento dei suffissi di profilo.",
+    "Atualizações automáticas só para versões estáveis e detecção de sufixos de perfil.",
+    "Automatyczne aktualizacje tylko do stabilnych wersji i rozpoznawanie przyrostków profili.",
+    "Автообновления только до стабильных версий и распознавание суффиксов профилей."
+  ],
+  "Normal, Heroisch und Mythisch als serverseitiger Filter und Anzeige.": [
+    "Server-side filtering and display for Normal, Heroic and Mythic.",
+    "Filtrage côté serveur et affichage des modes normal, héroïque et mythique.",
+    "Filtro en el servidor y visualización de los modos normal, heroico y mítico.",
+    "Filtro sul server e visualizzazione delle modalità normale, eroica e mitica.",
+    "Filtro no servidor e exibição dos modos normal, heroico e mítico.",
+    "Filtrowanie na serwerze i wyświetlanie trybów normalnego, heroicznego i mitycznego.",
+    "Серверный фильтр и отображение обычной, героической и эпохальной сложности."
+  ],
+  "Light Mode: kontrastreiche Text-, Suchfeld-, Link- und Statusfarben.": [
+    "Higher contrast for text, search, links and status in light mode.",
+    "Contraste accru des textes, recherches, liens et états en mode clair.",
+    "Más contraste para textos, búsquedas, enlaces y estados en modo claro.",
+    "Più contrasto per testo, ricerca, link e stato in modalità chiara.",
+    "Mais contraste para textos, buscas, links e estados no modo claro.",
+    "Wyższy kontrast tekstu, wyszukiwania, linków i stanu w jasnym motywie.",
+    "Повышен контраст текста, поиска, ссылок и статусов в светлой теме."
+  ],
+  "Gemeinsamer Addon-Dialogstil für alle App-Pop-ups mit einheitlichen Headern, Scrollbars und Schließen-Buttons.": [
+    "All dialogs now share the addon window’s headers, scrollbars and close buttons.",
+    "Tous les dialogues reprennent les en-têtes, barres de défilement et boutons de fermeture des addons.",
+    "Todos los diálogos usan las cabeceras, barras de desplazamiento y botones de cierre de los addons.",
+    "Tutte le finestre usano intestazioni, barre di scorrimento e pulsanti di chiusura degli addon.",
+    "Todas as janelas usam cabeçalhos, barras de rolagem e botões de fechar dos addons.",
+    "Wszystkie okna mają nagłówki, paski przewijania i przyciski zamykania jak w oknie dodatku.",
+    "Во всех окнах используются заголовки, полосы прокрутки и кнопки закрытия из окна аддона."
+  ],
+  "Versionsverlauf": [
+    "Changelog",
+    "Journal des modifications",
+    "Registro de cambios",
+    "Registro delle modifiche",
+    "Histórico de alterações",
+    "Lista zmian",
+    "Список изменений"
+  ],
+  "Frühere Versionen im Überblick": [
+    "Earlier releases at a glance",
+    "Résumé des versions précédentes",
+    "Resumen de versiones anteriores",
+    "Riepilogo delle versioni precedenti",
+    "Resumo das versões anteriores",
+    "Przegląd wcześniejszych wersji",
+    "Обзор прошлых версий"
+  ],
+  "Charakterfavoriten mit Realm und Region": [
+    "Character favorites with realm and region",
+    "Personnages favoris avec royaume et région",
+    "Personajes favoritos con reino y región",
+    "Personaggi preferiti con reame e regione",
+    "Personagens favoritos com reino e região",
+    "Ulubione postacie z serwerem i regionem",
+    "Избранные персонажи с миром и регионом"
+  ],
+  "Hub mit Arsenal als Startansicht": [
+    "Hub opens on the armory",
+    "Ouverture du hub sur l’armurerie",
+    "El centro abre la armería",
+    "L’hub si apre sull’armeria",
+    "Central abre no arsenal",
+    "Zbrojownia na starcie centrum",
+    "Оружейная при открытии центра"
+  ],
+  "Neue Portalreihenfolge": [
+    "Reordered portal tabs",
+    "Onglets du portail réorganisés",
+    "Pestañas del portal reordenadas",
+    "Schede del portale riordinate",
+    "Abas do portal reordenadas",
+    "Nowa kolejność kart portalu",
+    "Новый порядок вкладок портала"
+  ],
+  "Portal-Karte mit Versionswahl": [
+    "Portal map with version selector",
+    "Carte du portail avec choix de version",
+    "Mapa del portal con selector de versión",
+    "Mappa del portale con scelta versione",
+    "Mapa do portal com seleção de versão",
+    "Mapa portalu z wyborem wersji",
+    "Карта портала с выбором версии"
+  ],
+  "Charakterübersicht im Profil": [
+    "Character overview in profiles",
+    "Personnages dans le profil",
+    "Personajes en el perfil",
+    "Personaggi nel profilo",
+    "Personagens no perfil",
+    "Postacie w profilu",
+    "Персонажи в профиле"
+  ],
+  "Realm-Typen von Blizzard": [
+    "Realm types from Blizzard",
+    "Types de royaumes Blizzard",
+    "Tipos de reino de Blizzard",
+    "Tipi di reame Blizzard",
+    "Tipos de reino da Blizzard",
+    "Typy serwerów Blizzarda",
+    "Типы миров Blizzard"
+  ],
+  "Kompakte Karten und Gegenstandstipps": [
+    "Compact cards and item tooltips",
+    "Fiches compactes et infobulles",
+    "Tarjetas compactas y detalles de objetos",
+    "Schede compatte e dettagli oggetto",
+    "Cartões compactos e dicas de itens",
+    "Zwarte karty i opisy przedmiotów",
+    "Компактные карточки и подсказки предметов"
+  ],
+  "Blizzard-Daten und Realmliste": [
+    "Blizzard data and realm list",
+    "Données Blizzard et liste des royaumes",
+    "Datos de Blizzard y lista de reinos",
+    "Dati Blizzard ed elenco reami",
+    "Dados da Blizzard e lista de reinos",
+    "Dane Blizzarda i lista serwerów",
+    "Данные Blizzard и список миров"
+  ],
+  "Gemeinsame lokale SimC-Engine": [
+    "Shared local SimC engine",
+    "Moteur SimC local commun",
+    "Motor SimC local común",
+    "Motore SimC locale condiviso",
+    "Motor SimC local compartilhado",
+    "Wspólny lokalny silnik SimC",
+    "Общий локальный движок SimC"
+  ],
+  "Einheitliche Suche und API-Diagnose": [
+    "Unified search and API diagnostics",
+    "Recherche unifiée et diagnostic API",
+    "Búsqueda unificada y diagnóstico de API",
+    "Ricerca unificata e diagnostica API",
+    "Busca unificada e diagnóstico da API",
+    "Spójne wyszukiwanie i diagnostyka API",
+    "Единый поиск и диагностика API"
+  ],
+  "SimC-Installation vorbereitet": [
+    "Prepared SimC installation",
+    "Préparation de l’installation de SimC",
+    "Preparación de instalación de SimC",
+    "Preparazione installazione SimC",
+    "Preparação da instalação do SimC",
+    "Przygotowanie instalacji SimC",
+    "Подготовка установки SimC"
+  ],
+  "Kürzere API-Wartezeiten": [
+    "Shorter API waits",
+    "Délais API réduits",
+    "Menos espera de API",
+    "Attese API ridotte",
+    "Menos espera na API",
+    "Krótsze oczekiwanie na API",
+    "Сокращено ожидание API"
+  ],
+  "CurseForge-Cachefehler isoliert": [
+    "Isolated CurseForge cache errors",
+    "Erreurs de cache CurseForge isolées",
+    "Errores de caché de CurseForge aislados",
+    "Errori di cache CurseForge isolati",
+    "Erros de cache do CurseForge isolados",
+    "Izolacja błędów pamięci podręcznej CurseForge",
+    "Изоляция ошибок кеша CurseForge"
+  ],
+  "Umbenennung in Lotus Client": [
+    "Renamed to Lotus Client",
+    "Nouveau nom Lotus Client",
+    "Nuevo nombre Lotus Client",
+    "Nuovo nome Lotus Client",
+    "Novo nome Lotus Client",
+    "Nowa nazwa Lotus Client",
+    "Новое название Lotus Client"
+  ],
+  "Schließen nach Bestätigung repariert": [
+    "Fixed closing after confirmation",
+    "Fermeture après confirmation corrigée",
+    "Cierre tras confirmar corregido",
+    "Corretta la chiusura dopo conferma",
+    "Fechamento após confirmação corrigido",
+    "Naprawiono zamykanie po potwierdzeniu",
+    "Исправлено закрытие после подтверждения"
+  ],
+  "Warnung beim Beenden während Updates": [
+    "Exit warning during updates",
+    "Avertissement de fermeture pendant les mises à jour",
+    "Aviso al salir durante actualizaciones",
+    "Avviso di uscita durante gli aggiornamenti",
+    "Aviso ao sair durante atualizações",
+    "Ostrzeżenie przy zamykaniu podczas aktualizacji",
+    "Предупреждение при выходе во время обновлений"
+  ],
+  "Eigener API-Schlüssel optional": [
+    "Personal API key optional",
+    "Clé API personnelle facultative",
+    "Clave API propia opcional",
+    "Chiave API personale facoltativa",
+    "Chave de API pessoal opcional",
+    "Własny klucz API opcjonalny",
+    "Личный ключ API необязателен"
+  ],
+  "Integriertes Arsenal für Retail und Forever": [
+    "Built-in armory for Retail and Forever",
+    "Armurerie intégrée pour Retail et Forever",
+    "Armería integrada para Retail y Forever",
+    "Armeria integrata per Retail e Forever",
+    "Arsenal integrado para Retail e Forever",
+    "Wbudowana zbrojownia Retail i Forever",
+    "Встроенная оружейная Retail и Forever"
+  ],
+  "Offizielles WoW-Arsenal": [
+    "Official WoW armory",
+    "Armurerie officielle de WoW",
+    "Armería oficial de WoW",
+    "Armeria ufficiale di WoW",
+    "Arsenal oficial do WoW",
+    "Oficjalna zbrojownia WoW",
+    "Официальная оружейная WoW"
+  ],
+  "Forever-Import nach Version": [
+    "Version-specific Forever import",
+    "Import Forever selon la version",
+    "Importación de Forever según versión",
+    "Importazione Forever per versione",
+    "Importação do Forever por versão",
+    "Import Forever według wersji",
+    "Импорт Forever по версии"
+  ],
+  "Getrennte Simulationspfade": [
+    "Separate simulation paths",
+    "Chemins de simulation distincts",
+    "Rutas de simulación separadas",
+    "Percorsi di simulazione separati",
+    "Caminhos de simulação separados",
+    "Osobne ścieżki symulacji",
+    "Отдельные пути симуляции"
+  ],
+  "ZIP-Limit auf 2 GiB erhöht": [
+    "ZIP limit raised to 2 GiB",
+    "Limite ZIP portée à 2 Gio",
+    "Límite ZIP ampliado a 2 GiB",
+    "Limite ZIP aumentato a 2 GiB",
+    "Limite ZIP ampliado para 2 GiB",
+    "Limit ZIP podniesiony do 2 GiB",
+    "Лимит ZIP увеличен до 2 ГиБ"
+  ],
+  "Bestätigung beim Schließen": [
+    "Exit confirmation",
+    "Confirmation de fermeture",
+    "Confirmación de salida",
+    "Conferma di uscita",
+    "Confirmação de saída",
+    "Potwierdzenie zamknięcia",
+    "Подтверждение выхода"
+  ],
+  "Farbige Downloadaktionen": [
+    "Color-coded download controls",
+    "Commandes de téléchargement en couleur",
+    "Controles de descarga por color",
+    "Comandi di download colorati",
+    "Controles de download por cor",
+    "Kolorowe przyciski pobierania",
+    "Цветные кнопки загрузки"
+  ],
+  "Installationsstatus auf Schaltflächen": [
+    "Install status on buttons",
+    "État d’installation sur les boutons",
+    "Estado de instalación en botones",
+    "Stato installazione sui pulsanti",
+    "Estado da instalação nos botões",
+    "Stan instalacji na przyciskach",
+    "Статус установки на кнопках"
+  ],
+  "Filter für aktuelle Spielversionen": [
+    "Filter for current game versions",
+    "Filtre des versions actuelles",
+    "Filtro de versiones actuales",
+    "Filtro versioni attuali",
+    "Filtro de versões atuais",
+    "Filtr aktualnych wersji gry",
+    "Фильтр актуальных версий игры"
+  ],
+  "Live-Suche nach 300 ms": [
+    "Live search after 300 ms",
+    "Recherche après 300 ms",
+    "Búsqueda tras 300 ms",
+    "Ricerca dopo 300 ms",
+    "Busca após 300 ms",
+    "Wyszukiwanie po 300 ms",
+    "Поиск через 300 мс"
+  ],
+  "Zurück in Addon-Details": [
+    "Back navigation in addon details",
+    "Retour dans les détails des addons",
+    "Volver en detalles de addons",
+    "Indietro nei dettagli degli addon",
+    "Voltar nos detalhes dos addons",
+    "Powrót w szczegółach dodatku",
+    "Возврат в сведениях об аддоне"
+  ],
+  "Interne CurseForge-Links": [
+    "In-app CurseForge links",
+    "Liens CurseForge internes",
+    "Enlaces internos de CurseForge",
+    "Link interni CurseForge",
+    "Links internos do CurseForge",
+    "Wewnętrzne linki CurseForge",
+    "Внутренние ссылки CurseForge"
+  ],
+  "Dauerhafte Statusanzeige": [
+    "Persistent status indicator",
+    "Indicateur d’état persistant",
+    "Indicador de estado persistente",
+    "Indicatore di stato persistente",
+    "Indicador de estado persistente",
+    "Stały wskaźnik stanu",
+    "Постоянный индикатор состояния"
+  ],
+  "Erkennung doppelter Installationen": [
+    "Duplicate install detection",
+    "Détection des installations en double",
+    "Detección de instalaciones duplicadas",
+    "Rilevamento installazioni duplicate",
+    "Detecção de instalações duplicadas",
+    "Wykrywanie podwójnych instalacji",
+    "Поиск повторных установок"
+  ],
+  "Ladeanzeige für Sammelupdates": [
+    "Bulk update progress",
+    "Progression des mises à jour groupées",
+    "Progreso de actualizaciones en bloque",
+    "Avanzamento aggiornamenti di gruppo",
+    "Progresso das atualizações em lote",
+    "Postęp aktualizacji zbiorczych",
+    "Ход массового обновления"
+  ],
+  "Gemeinsame Listen- und Updateprüfung": [
+    "Combined list refresh and update check",
+    "Actualisation et recherche de mises à jour combinées",
+    "Actualizar lista y buscar versiones a la vez",
+    "Aggiornamento elenco e verifica versioni insieme",
+    "Atualizar lista e buscar versões em conjunto",
+    "Wspólne odświeżanie listy i sprawdzanie aktualizacji",
+    "Обновление списка вместе с проверкой версий"
+  ],
+  "Ladeanzeige beim Aktualisieren": [
+    "Refresh indicator",
+    "Indicateur d’actualisation",
+    "Indicador de actualización",
+    "Indicatore di aggiornamento",
+    "Indicador de atualização",
+    "Wskaźnik odświeżania",
+    "Индикатор обновления"
+  ],
+  "Bibliothek nach Deinstallation aktualisiert": [
+    "Library refresh after uninstall",
+    "Actualisation après désinstallation",
+    "Actualizar biblioteca tras desinstalar",
+    "Libreria aggiornata dopo la rimozione",
+    "Biblioteca atualizada após desinstalar",
+    "Odświeżanie po odinstalowaniu",
+    "Обновление библиотеки после удаления"
+  ],
+  "Artikel- und CurseForge-Links": [
+    "Article and CurseForge links",
+    "Liens des articles et de CurseForge",
+    "Enlaces de artículos y CurseForge",
+    "Link agli articoli e a CurseForge",
+    "Links de artigos e do CurseForge",
+    "Linki do artykułów i CurseForge",
+    "Ссылки на статьи и CurseForge"
+  ],
+  "Eigener Stil für Nachrichtenlinks": [
+    "Distinct news link styling",
+    "Style des liens d’actualité",
+    "Estilo de enlaces de noticias",
+    "Stile dei link alle notizie",
+    "Estilo dos links de notícias",
+    "Styl linków do wiadomości",
+    "Стиль новостных ссылок"
+  ],
+  "Veralteten Verweis korrigiert": [
+    "Fixed outdated reference",
+    "Référence obsolète corrigée",
+    "Referencia obsoleta corregida",
+    "Riferimento obsoleto corretto",
+    "Referência obsoleta corrigida",
+    "Poprawiono stare odwołanie",
+    "Исправлена устаревшая ссылка"
+  ],
+  "Installationsverlauf im Downloadmanager": [
+    "Install history in download manager",
+    "Historique des installations dans les téléchargements",
+    "Historial de instalación en descargas",
+    "Cronologia installazioni nei download",
+    "Histórico de instalações nos downloads",
+    "Historia instalacji w pobranych",
+    "История установок в загрузках"
+  ],
+  "Downloads pausieren, fortsetzen und abbrechen": [
+    "Pause, resume and cancel downloads",
+    "Suspendre, reprendre et annuler les téléchargements",
+    "Pausar, reanudar y cancelar descargas",
+    "Sospendere, riprendere e annullare i download",
+    "Pausar, retomar e cancelar downloads",
+    "Wstrzymywanie, wznawianie i anulowanie pobierania",
+    "Пауза, возобновление и отмена загрузок"
+  ],
+  "Downloadmanager mit Addon-Symbolen": [
+    "Download manager with addon icons",
+    "Gestionnaire de téléchargements avec icônes",
+    "Gestor de descargas con iconos",
+    "Gestore download con icone",
+    "Gerenciador de downloads com ícones",
+    "Menedżer pobierania z ikonami",
+    "Менеджер загрузок со значками"
+  ],
+  "Offizielle GitHub-Projektlinks": [
+    "Official GitHub project links",
+    "Liens GitHub officiels",
+    "Enlaces oficiales de GitHub",
+    "Link GitHub ufficiali",
+    "Links oficiais do GitHub",
+    "Oficjalne linki GitHub",
+    "Официальные ссылки GitHub"
+  ],
+  "Versionsabhängige Update-Schaltflächen": [
+    "Version-aware update buttons",
+    "Boutons de mise à jour selon la version",
+    "Botones de actualización según versión",
+    "Pulsanti di aggiornamento per versione",
+    "Botões de atualização por versão",
+    "Przyciski aktualizacji zależne od wersji",
+    "Кнопки обновления с учётом версии"
+  ],
+  "Einheitliche Addon- und Nachrichtendialoge": [
+    "Consistent addon and news dialogs",
+    "Dialogues harmonisés pour addons et actualités",
+    "Diálogos uniformes de addons y noticias",
+    "Finestre uniformi per addon e notizie",
+    "Janelas uniformes de addons e notícias",
+    "Spójne okna dodatków i wiadomości",
+    "Единое оформление окон аддонов и новостей"
+  ],
+  "Wowhead-Artikelaufbereitung": [
+    "Wowhead article processing",
+    "Traitement des articles Wowhead",
+    "Procesamiento de artículos de Wowhead",
+    "Elaborazione articoli Wowhead",
+    "Processamento de artigos do Wowhead",
+    "Przetwarzanie artykułów Wowhead",
+    "Обработка статей Wowhead"
+  ],
+  "Englische Wowhead-Ersatzquelle": [
+    "English Wowhead fallback",
+    "Repli sur Wowhead en anglais",
+    "Alternativa de Wowhead en inglés",
+    "Alternativa Wowhead in inglese",
+    "Alternativa do Wowhead em inglês",
+    "Zapasowe źródło Wowhead po angielsku",
+    "Резервный английский источник Wowhead"
+  ],
+  "Wowhead-RSS nach App-Sprache": [
+    "Wowhead RSS follows app language",
+    "RSS Wowhead selon la langue de l’appli",
+    "RSS de Wowhead según idioma de la aplicación",
+    "RSS Wowhead nella lingua dell’app",
+    "RSS do Wowhead no idioma do aplicativo",
+    "RSS Wowhead w języku aplikacji",
+    "RSS Wowhead на языке приложения"
+  ],
+  "Artikelerkennung nach Quelle": [
+    "Source-specific article detection",
+    "Détection des articles par source",
+    "Detección de artículos por fuente",
+    "Rilevamento articoli per fonte",
+    "Detecção de artigos por fonte",
+    "Wykrywanie artykułów według źródła",
+    "Распознавание статей по источникам"
+  ],
+  "Einheitliche Artikelmetadaten": [
+    "Consistent article metadata",
+    "Métadonnées uniformes",
+    "Metadatos uniformes",
+    "Metadati uniformi",
+    "Metadados uniformes",
+    "Spójne metadane artykułów",
+    "Единые метаданные статей"
+  ],
+  "Interner Artikelbetrachter": [
+    "In-app article reader",
+    "Lecteur d’articles intégré",
+    "Lector de artículos integrado",
+    "Lettore di articoli integrato",
+    "Leitor de artigos integrado",
+    "Wbudowany czytnik artykułów",
+    "Встроенное чтение статей"
+  ],
+  "Sichtbare Fußzeile der Topmeldungen": [
+    "Visible footer for top stories",
+    "Pied de page des actualités à la une",
+    "Pie visible en noticias destacadas",
+    "Piè di pagina delle notizie principali",
+    "Rodapé das notícias em destaque",
+    "Widoczna stopka ważnych wiadomości",
+    "Видимая нижняя часть главных новостей"
+  ],
+  "Artikellink in Topmeldungen": [
+    "Article link in top stories",
+    "Lien d’article à la une",
+    "Enlace en noticias destacadas",
+    "Link nelle notizie principali",
+    "Link nas notícias em destaque",
+    "Link w ważnych wiadomościach",
+    "Ссылка в главных новостях"
+  ],
+  "Einheitliche Artikellinks": [
+    "Consistent article links",
+    "Liens d’articles uniformes",
+    "Enlaces de artículos uniformes",
+    "Link agli articoli uniformi",
+    "Links de artigos uniformes",
+    "Spójne linki do artykułów",
+    "Единые ссылки на статьи"
+  ],
+  "Komma nach dem Wochentag": [
+    "Comma after weekday",
+    "Virgule après le jour",
+    "Coma tras el día",
+    "Virgola dopo il giorno",
+    "Vírgula após o dia",
+    "Przecinek po dniu tygodnia",
+    "Запятая после дня недели"
+  ],
+  "Datum ohne zusätzlichen Punkt": [
+    "Date without extra period",
+    "Date sans point superflu",
+    "Fecha sin punto adicional",
+    "Data senza punto aggiuntivo",
+    "Data sem ponto adicional",
+    "Data bez dodatkowej kropki",
+    "Дата без лишней точки"
+  ],
+  "Einheitliches deutsches Datumsformat": [
+    "Consistent German date format",
+    "Format de date allemand harmonisé",
+    "Formato de fecha alemán uniforme",
+    "Formato data tedesco uniforme",
+    "Formato de data alemão uniforme",
+    "Spójny niemiecki format daty",
+    "Единый немецкий формат даты"
+  ],
+  "Einklappfunktion entfernt": [
+    "Removed collapse control",
+    "Commande de repli supprimée",
+    "Se eliminó el botón de plegado",
+    "Rimosso il pulsante di compressione",
+    "Removido o botão de recolher",
+    "Usunięto przycisk zwijania",
+    "Убрана кнопка сворачивания"
+  ],
+  "Einheitliche Navigationsleiste": [
+    "Unified navigation bar",
+    "Barre de navigation unifiée",
+    "Barra de navegación unificada",
+    "Barra di navigazione uniforme",
+    "Barra de navegação unificada",
+    "Spójny pasek nawigacji",
+    "Единая панель навигации"
+  ],
+  "Weiche Scrollränder": [
+    "Faded scroll edges",
+    "Bords de défilement estompés",
+    "Bordes de desplazamiento suaves",
+    "Bordi sfumati nello scorrimento",
+    "Bordas suaves na rolagem",
+    "Łagodne krawędzie przewijania",
+    "Мягкие края прокрутки"
+  ],
+  "Verständlichere Fehlertexte": [
+    "Clearer error messages",
+    "Erreurs plus claires",
+    "Errores más claros",
+    "Errori più chiari",
+    "Erros mais claros",
+    "Jaśniejsze komunikaty błędów",
+    "Понятные сообщения об ошибках"
+  ],
+  "Einheitliche Suchleisten": [
+    "Consistent search bars",
+    "Barres de recherche harmonisées",
+    "Barras de búsqueda uniformes",
+    "Barre di ricerca uniformi",
+    "Barras de pesquisa uniformes",
+    "Spójne pola wyszukiwania",
+    "Единые строки поиска"
+  ],
+  "Eigene Datumsschaltfläche": [
+    "Dedicated date button",
+    "Bouton de date dédié",
+    "Botón de fecha independiente",
+    "Pulsante data dedicato",
+    "Botão de data separado",
+    "Osobny przycisk daty",
+    "Отдельная кнопка даты"
+  ],
+  "Topmeldungen im 3×2-Raster": [
+    "Top stories in a 3×2 grid",
+    "Actualités à la une en grille 3×2",
+    "Noticias destacadas en cuadrícula 3×2",
+    "Notizie principali in griglia 3×2",
+    "Destaques em grade 3×2",
+    "Ważne wiadomości w siatce 3×2",
+    "Главные новости в сетке 3×2"
+  ],
+  "Nachrichten als Kacheln oder Liste": [
+    "News cards or list",
+    "Actualités en cartes ou liste",
+    "Noticias en tarjetas o lista",
+    "Notizie in schede o elenco",
+    "Notícias em cartões ou lista",
+    "Wiadomości jako kafelki lub lista",
+    "Новости плитками или списком"
+  ],
+  "Letzte sieben Tage als Standard": [
+    "Last seven days by default",
+    "Sept derniers jours par défaut",
+    "Últimos siete días por defecto",
+    "Ultimi sette giorni predefiniti",
+    "Últimos sete dias por padrão",
+    "Domyślnie ostatnie siedem dni",
+    "По умолчанию последние семь дней"
+  ],
+  "Topmeldungen auf Fehlerkorrekturen begrenzt": [
+    "Top stories limited to fixes",
+    "À la une limitée aux correctifs",
+    "Destacados limitados a correcciones",
+    "Notizie principali limitate alle correzioni",
+    "Destaques limitados a correções",
+    "Wyróżniono tylko poprawki",
+    "В главных новостях только исправления"
+  ],
+  "Offizieller Icy-Veins-Feed": [
+    "Official Icy Veins feed",
+    "Flux officiel Icy Veins",
+    "Fuente oficial de Icy Veins",
+    "Feed ufficiale Icy Veins",
+    "Feed oficial do Icy Veins",
+    "Oficjalny kanał Icy Veins",
+    "Официальная лента Icy Veins"
+  ],
+  "Alle Quellen standardmäßig aktiv": [
+    "All sources enabled by default",
+    "Toutes les sources activées par défaut",
+    "Todas las fuentes activas por defecto",
+    "Tutte le fonti attive di default",
+    "Todas as fontes ativas por padrão",
+    "Domyślnie wszystkie źródła",
+    "Все источники включены по умолчанию"
+  ],
+  "Nachrichtenkategorien neu sortiert": [
+    "Reordered news categories",
+    "Catégories d’actualité réorganisées",
+    "Categorías de noticias reordenadas",
+    "Categorie di notizie riordinate",
+    "Categorias de notícias reordenadas",
+    "Nowa kolejność kategorii wiadomości",
+    "Изменён порядок категорий новостей"
+  ],
+  "Stabile Navigationspfeile": [
+    "Stable navigation arrows",
+    "Flèches de navigation stables",
+    "Flechas de navegación estables",
+    "Frecce di navigazione stabili",
+    "Setas de navegação estáveis",
+    "Stabilne strzałki nawigacji",
+    "Стабильные стрелки навигации"
+  ],
+  "Horizontales Scrollen der Nachrichten": [
+    "Horizontal news scrolling",
+    "Défilement horizontal des actualités",
+    "Desplazamiento horizontal de noticias",
+    "Scorrimento orizzontale delle notizie",
+    "Rolagem horizontal de notícias",
+    "Poziome przewijanie wiadomości",
+    "Горизонтальная прокрутка новостей"
+  ],
+  "Linksbündige Nachrichtenkarten": [
+    "Left-aligned news cards",
+    "Actualités alignées à gauche",
+    "Noticias alineadas a la izquierda",
+    "Notizie allineate a sinistra",
+    "Notícias alinhadas à esquerda",
+    "Wiadomości wyrównane do lewej",
+    "Новости по левому краю"
+  ],
+  "Leere Kategorien ausgeblendet": [
+    "Empty categories hidden",
+    "Catégories vides masquées",
+    "Categorías vacías ocultas",
+    "Categorie vuote nascoste",
+    "Categorias vazias ocultas",
+    "Ukryto puste kategorie",
+    "Скрыты пустые категории"
+  ],
+  "Allgemeine Nachrichten getrennt": [
+    "Separated general news",
+    "Actualités générales séparées",
+    "Noticias generales separadas",
+    "Notizie generali separate",
+    "Notícias gerais separadas",
+    "Oddzielono ogólne wiadomości",
+    "Общие новости выделены отдельно"
+  ],
+  "Einzeilige Nachrichtenkategorien": [
+    "Single-line news categories",
+    "Catégories sur une ligne",
+    "Categorías en una fila",
+    "Categorie su una riga",
+    "Categorias em uma linha",
+    "Kategorie w jednym wierszu",
+    "Категории в одну строку"
+  ],
+  "Stabile Rasterhöhe beim Blättern": [
+    "Fixed grid height across pages",
+    "Hauteur de grille stable entre pages",
+    "Altura de cuadrícula fija entre páginas",
+    "Altezza griglia fissa tra pagine",
+    "Altura fixa da grade entre páginas",
+    "Stała wysokość siatki na stronach",
+    "Постоянная высота сетки при листании"
+  ],
+  "Alle Hinweise für drei Sekunden, Pause bei Mauszeigerkontakt": [
+    "All notices last three seconds and pause on hover",
+    "Messages de trois secondes avec pause au survol",
+    "Avisos de tres segundos con pausa al pasar el cursor",
+    "Avvisi di tre secondi con pausa al passaggio del mouse",
+    "Avisos de três segundos com pausa ao passar o mouse",
+    "Powiadomienia na trzy sekundy z pauzą po najechaniu",
+    "Уведомления на три секунды с паузой при наведении"
+  ],
+  "Drei Sekunden für normale Meldungen": [
+    "Three seconds for regular notices",
+    "Trois secondes pour les messages ordinaires",
+    "Tres segundos para avisos normales",
+    "Tre secondi per gli avvisi normali",
+    "Três segundos para avisos comuns",
+    "Trzy sekundy dla zwykłych powiadomień",
+    "Три секунды для обычных уведомлений"
+  ],
+  "Downloadbalken auf Addon-Karten": [
+    "Download bars on addon cards",
+    "Barres de téléchargement sur les fiches",
+    "Barras de descarga en tarjetas",
+    "Barre di download sulle schede",
+    "Barras de download nos cartões",
+    "Paski pobierania na kartach",
+    "Индикаторы загрузки на карточках"
+  ],
+  "Fortschritt am unteren Kartenrand": [
+    "Progress at the bottom of cards",
+    "Progression en bas des cartes",
+    "Progreso al pie de las tarjetas",
+    "Avanzamento in fondo alle schede",
+    "Progresso no rodapé dos cartões",
+    "Postęp u dołu kart",
+    "Прогресс внизу карточек"
+  ],
+  "Einmalige Updateprüfung beim Profilladen": [
+    "One update check per profile load",
+    "Une vérification par chargement de profil",
+    "Una comprobación por carga de perfil",
+    "Una verifica per caricamento del profilo",
+    "Uma verificação por carregamento de perfil",
+    "Jedna kontrola aktualizacji przy wczytaniu profilu",
+    "Одна проверка обновлений при загрузке профиля"
+  ],
+  "Gruppierte Addon-Versionen": [
+    "Grouped addon versions",
+    "Versions d’addons regroupées",
+    "Versiones de addons agrupadas",
+    "Versioni degli addon raggruppate",
+    "Versões de addons agrupadas",
+    "Pogrupowane wersje dodatków",
+    "Группировка версий аддонов"
+  ],
+  "Menüs zur Versionswahl": [
+    "Version selection menus",
+    "Menus de sélection de version",
+    "Menús de selección de versión",
+    "Menu di selezione versione",
+    "Menus de seleção de versão",
+    "Menu wyboru wersji",
+    "Меню выбора версии"
+  ],
+  "Anklickbare Titel und direkter Forever-Start": [
+    "Clickable titles and direct Forever launch",
+    "Titres cliquables et lancement direct de Forever",
+    "Títulos interactivos e inicio directo de Forever",
+    "Titoli cliccabili e avvio diretto di Forever",
+    "Títulos clicáveis e início direto do Forever",
+    "Klikalne tytuły i bezpośredni start Forever",
+    "Активные заголовки и прямой запуск Forever"
+  ],
+  "Addon-Ordner endgültig löschen, Einstellungen behalten": [
+    "Delete addon folders permanently and keep settings",
+    "Supprimer définitivement les dossiers sans perdre les réglages",
+    "Eliminar carpetas definitivamente conservando los ajustes",
+    "Eliminare le cartelle mantenendo le impostazioni",
+    "Excluir pastas permanentemente e manter configurações",
+    "Trwałe usuwanie folderów z zachowaniem ustawień",
+    "Удаление папок навсегда с сохранением настроек"
+  ],
+  "Mehrfachauswahl mit Filtern": [
+    "Filtered multi-selection",
+    "Sélection multiple filtrée",
+    "Selección múltiple filtrada",
+    "Selezione multipla filtrata",
+    "Seleção múltipla filtrada",
+    "Wybór wielu po filtrowaniu",
+    "Множественный выбор с фильтрами"
+  ],
+  "Addon-Aktionen und Links überarbeitet": [
+    "Updated addon actions and links",
+    "Actions et liens des addons revus",
+    "Acciones y enlaces de addons revisados",
+    "Azioni e link degli addon rivisti",
+    "Ações e links de addons revisados",
+    "Zmienione działania i linki dodatków",
+    "Обновлены действия и ссылки аддонов"
+  ],
+  "Protokoll im gewählten Design": [
+    "Log follows the theme",
+    "Journal adapté au thème",
+    "Registro adaptado al tema",
+    "Registro in tema",
+    "Registro adaptado ao tema",
+    "Dziennik zgodny z motywem",
+    "Журнал в выбранной теме"
+  ],
+  "Profildetails und Installationsprotokoll": [
+    "Profile details and installation log",
+    "Détails du profil et journal d’installation",
+    "Detalles del perfil y registro de instalación",
+    "Dettagli profilo e registro installazioni",
+    "Detalhes do perfil e registro de instalação",
+    "Szczegóły profilu i dziennik instalacji",
+    "Сведения профиля и журнал установки"
+  ],
+  "Topmeldungen aus mehreren Quellen": [
+    "Top stories from multiple sources",
+    "À la une de plusieurs sources",
+    "Destacados de varias fuentes",
+    "Notizie principali da più fonti",
+    "Destaques de várias fontes",
+    "Ważne wiadomości z wielu źródeł",
+    "Главные новости из разных источников"
+  ],
+  "Versionssuche mit Spielfilter": [
+    "Version search with game filter",
+    "Recherche de versions par jeu",
+    "Búsqueda de versiones con filtro de juego",
+    "Ricerca versioni con filtro di gioco",
+    "Busca de versões com filtro de jogo",
+    "Wyszukiwanie wersji z filtrem gry",
+    "Поиск версий с фильтром игры"
+  ],
+  "TOC-Prüfung vor Installation": [
+    "Pre-install TOC check",
+    "Vérification TOC avant installation",
+    "Comprobación TOC antes de instalar",
+    "Verifica TOC prima di installare",
+    "Verificação TOC antes de instalar",
+    "Sprawdzanie TOC przed instalacją",
+    "Проверка TOC перед установкой"
+  ],
+  "Sichtbarkeit von Fehlermeldungen angepasst": [
+    "Adjusted error visibility",
+    "Visibilité des erreurs ajustée",
+    "Visibilidad de errores ajustada",
+    "Visibilità degli errori regolata",
+    "Visibilidade de erros ajustada",
+    "Dostosowano widoczność błędów",
+    "Изменено отображение ошибок"
+  ],
+  "Separaten Guide-Tab entfernt": [
+    "Removed separate guides tab",
+    "Onglet des guides supprimé",
+    "Eliminada la pestaña de guías",
+    "Rimossa la scheda delle guide",
+    "Aba de guias removida",
+    "Usunięto kartę poradników",
+    "Убрана вкладка руководств"
+  ],
+  "Klassen und Spezialisierungen gruppiert": [
+    "Grouped classes and specializations",
+    "Classes et spécialisations regroupées",
+    "Clases y especializaciones agrupadas",
+    "Classi e specializzazioni raggruppate",
+    "Classes e especializações agrupadas",
+    "Pogrupowano klasy i specjalizacje",
+    "Классы и специализации сгруппированы"
+  ],
+  "Kompakte Fehlerhinweise": [
+    "Compact error notices",
+    "Messages d’erreur compacts",
+    "Avisos de error compactos",
+    "Avvisi di errore compatti",
+    "Avisos de erro compactos",
+    "Zwięzłe komunikaty błędów",
+    "Краткие сообщения об ошибках"
+  ],
+  "Einklappbare Empfehlungen und Topmeldungen": [
+    "Collapsible recommendations and top stories",
+    "Suggestions et actualités à la une repliables",
+    "Recomendaciones y destacados plegables",
+    "Suggerimenti e notizie principali comprimibili",
+    "Recomendações e destaques recolhíveis",
+    "Zwijane polecane dodatki i wiadomości",
+    "Сворачиваемые рекомендации и новости"
+  ],
+  "RSS-Zusätze entfernt": [
+    "Removed extra RSS text",
+    "Suppression des textes RSS superflus",
+    "Eliminado el texto RSS sobrante",
+    "Rimosso testo RSS superfluo",
+    "Texto RSS extra removido",
+    "Usunięto zbędny tekst RSS",
+    "Убран лишний текст RSS"
+  ],
+  "Weitere Wowhead-Adressen": [
+    "More Wowhead URLs",
+    "Nouvelles adresses Wowhead",
+    "Más direcciones de Wowhead",
+    "Altri indirizzi Wowhead",
+    "Mais endereços do Wowhead",
+    "Dodatkowe adresy Wowhead",
+    "Дополнительные адреса Wowhead"
+  ],
+  "Klassenlinks von Icy Veins": [
+    "Icy Veins class links",
+    "Liens de classes Icy Veins",
+    "Enlaces de clases de Icy Veins",
+    "Link alle classi di Icy Veins",
+    "Links de classes do Icy Veins",
+    "Linki klas Icy Veins",
+    "Ссылки на классы Icy Veins"
+  ],
+  "Forever-Direktlinks zu Icy Veins": [
+    "Direct Forever links to Icy Veins",
+    "Liens directs Forever vers Icy Veins",
+    "Enlaces directos de Forever a Icy Veins",
+    "Link diretti Forever a Icy Veins",
+    "Links diretos do Forever para Icy Veins",
+    "Bezpośrednie linki Forever do Icy Veins",
+    "Прямые ссылки Forever на Icy Veins"
+  ],
+  "CurseForge aus Portal entfernt": [
+    "Removed CurseForge from portal",
+    "CurseForge retiré du portail",
+    "CurseForge eliminado del portal",
+    "CurseForge rimosso dal portale",
+    "CurseForge removido do portal",
+    "Usunięto CurseForge z portalu",
+    "CurseForge убран из портала"
+  ],
+  "Direkte Guide-Links": [
+    "Direct guide links",
+    "Liens directs vers les guides",
+    "Enlaces directos a guías",
+    "Link diretti alle guide",
+    "Links diretos para guias",
+    "Bezpośrednie linki do poradników",
+    "Прямые ссылки на руководства"
+  ],
+  "Untermenü für Berufe": [
+    "Professions submenu",
+    "Sous-menu des métiers",
+    "Submenú de profesiones",
+    "Sottomenu professioni",
+    "Submenu de profissões",
+    "Podmenu profesji",
+    "Подменю профессий"
+  ],
+  "Untermenü für Klassen und Spezialisierungen": [
+    "Classes and specializations submenu",
+    "Sous-menu classes et spécialisations",
+    "Submenú de clases y especializaciones",
+    "Sottomenu classi e specializzazioni",
+    "Submenu de classes e especializações",
+    "Podmenu klas i specjalizacji",
+    "Подменю классов и специализаций"
+  ],
+  "Rahmenlose Kachelsymbole": [
+    "Borderless card icons",
+    "Icônes de cartes sans bordure",
+    "Iconos sin marco",
+    "Icone senza bordo",
+    "Ícones sem borda",
+    "Ikony bez ramek",
+    "Значки без рамок"
+  ],
+  "Topmeldungen ohne Miniaturen": [
+    "Top stories without thumbnails",
+    "À la une sans miniatures",
+    "Destacados sin miniaturas",
+    "Notizie principali senza miniature",
+    "Destaques sem miniaturas",
+    "Ważne wiadomości bez miniatur",
+    "Главные новости без миниатюр"
+  ],
+  "Höhere Nachrichtenkarten": [
+    "Taller news cards",
+    "Cartes d’actualité plus hautes",
+    "Tarjetas de noticias más altas",
+    "Schede delle notizie più alte",
+    "Cartões de notícias mais altos",
+    "Wyższe karty wiadomości",
+    "Увеличена высота новостных карточек"
+  ],
+  "Im Auswahlmodus ändern Klicks nur die Auswahl": [
+    "Clicks only toggle selection in selection mode",
+    "En mode sélection, les clics modifient seulement la sélection",
+    "En modo selección, los clics solo cambian la selección",
+    "In modalità selezione i clic cambiano solo la selezione",
+    "No modo de seleção os cliques só alteram a seleção",
+    "W trybie wyboru kliknięcia zmieniają tylko zaznaczenie",
+    "В режиме выбора щелчки меняют только выделение"
+  ],
+  "Weichere Seitenwechsel": [
+    "Smoother page transitions",
+    "Transitions plus fluides",
+    "Transiciones más fluidas",
+    "Transizioni più fluide",
+    "Transições mais suaves",
+    "Płynniejsze przejścia stron",
+    "Плавные переходы между страницами"
+  ],
+  "Seitenwechsel für Topmeldungen": [
+    "Page navigation for top stories",
+    "Pagination des actualités à la une",
+    "Paginación de noticias destacadas",
+    "Paginazione delle notizie principali",
+    "Paginação dos destaques",
+    "Stronicowanie ważnych wiadomości",
+    "Переключение страниц главных новостей"
+  ],
+  "Kompakte Aktualisierungsschaltfläche": [
+    "Compact refresh button",
+    "Bouton d’actualisation compact",
+    "Botón de actualización compacto",
+    "Pulsante di aggiornamento compatto",
+    "Botão de atualização compacto",
+    "Mały przycisk odświeżania",
+    "Компактная кнопка обновления"
+  ],
+  "Weitere Topmeldungen": [
+    "More top stories",
+    "Plus d’actualités à la une",
+    "Más noticias destacadas",
+    "Più notizie principali",
+    "Mais destaques",
+    "Więcej ważnych wiadomości",
+    "Больше главных новостей"
+  ],
+  "Dreispaltige Empfehlungen": [
+    "Three-column recommendations",
+    "Suggestions sur trois colonnes",
+    "Recomendaciones en tres columnas",
+    "Suggerimenti su tre colonne",
+    "Recomendações em três colunas",
+    "Polecane w trzech kolumnach",
+    "Рекомендации в три столбца"
+  ],
+  "Bis zu sechs Topmeldungen ohne Duplikate": [
+    "Up to six distinct top stories",
+    "Jusqu’à six actualités sans doublons",
+    "Hasta seis destacados sin duplicados",
+    "Fino a sei notizie senza duplicati",
+    "Até seis destaques sem duplicatas",
+    "Do sześciu wiadomości bez powtórzeń",
+    "До шести главных новостей без повторов"
+  ],
+  "Weitere Übersetzungen der Oberfläche": [
+    "More interface translations",
+    "Traductions supplémentaires de l’interface",
+    "Más traducciones de la interfaz",
+    "Altre traduzioni dell’interfaccia",
+    "Mais traduções da interface",
+    "Dodatkowe tłumaczenia interfejsu",
+    "Дополнительные переводы интерфейса"
+  ],
+  "Suche in den Einstellungen": [
+    "Settings search",
+    "Recherche dans les paramètres",
+    "Búsqueda en ajustes",
+    "Ricerca nelle impostazioni",
+    "Busca nas configurações",
+    "Wyszukiwanie w ustawieniach",
+    "Поиск в настройках"
+  ],
+  "Weitere Nachrichtenquellen und Quellenfilter": [
+    "More news sources and source filters",
+    "Nouvelles sources et filtres d’actualité",
+    "Más fuentes de noticias y filtros",
+    "Più fonti di notizie e filtri",
+    "Mais fontes de notícias e filtros",
+    "Więcej źródeł wiadomości i filtrów",
+    "Дополнительные источники новостей и фильтры"
+  ],
+  "Nachrichten nach Thema gruppiert": [
+    "News grouped by topic",
+    "Actualités par thème",
+    "Noticias por tema",
+    "Notizie per argomento",
+    "Notícias por tema",
+    "Wiadomości według tematu",
+    "Новости по темам"
+  ],
+  "Getrennte Suche in Bibliothek und Entdecken": [
+    "Independent library and discovery searches",
+    "Recherches distinctes pour bibliothèque et découverte",
+    "Búsquedas separadas en biblioteca y exploración",
+    "Ricerche separate per libreria e scoperta",
+    "Buscas separadas na biblioteca e descoberta",
+    "Osobne wyszukiwanie w bibliotece i odkrywaniu",
+    "Раздельный поиск в библиотеке и каталоге"
+  ],
+  "Ausgewählte Version installieren": [
+    "Install selected version",
+    "Installer la version choisie",
+    "Instalar la versión seleccionada",
+    "Installa versione selezionata",
+    "Instalar a versão selecionada",
+    "Instalacja wybranej wersji",
+    "Установка выбранной версии"
+  ],
+  "Gestapelte Hinweise und Wago-Zuordnung": [
+    "Stacked notices and Wago matching",
+    "Notifications empilées et association Wago",
+    "Avisos apilados y asociación con Wago",
+    "Avvisi impilati e associazione Wago",
+    "Avisos empilhados e associação com Wago",
+    "Stos powiadomień i dopasowanie Wago",
+    "Группировка уведомлений и привязка Wago"
+  ],
+  "Lokaler Aktivierungsstatus": [
+    "Local activation status",
+    "État d’activation local",
+    "Estado de activación local",
+    "Stato di attivazione locale",
+    "Estado de ativação local",
+    "Lokalny stan aktywacji",
+    "Локальный статус активации"
+  ],
+  "Automatische Breite der Modulmenüs": [
+    "Adaptive module menu width",
+    "Largeur adaptative du menu des modules",
+    "Ancho automático del menú de módulos",
+    "Larghezza automatica del menu moduli",
+    "Largura automática do menu de módulos",
+    "Automatyczna szerokość menu modułów",
+    "Автоширина меню модулей"
+  ],
+  "Einheitliche Modulmenüs": [
+    "Consistent module menus",
+    "Menus des modules harmonisés",
+    "Menús de módulos uniformes",
+    "Menu moduli uniformi",
+    "Menus de módulos uniformes",
+    "Spójne menu modułów",
+    "Единые меню модулей"
+  ],
+  "Modulmenüs öffnen je nach Platz nach oben oder unten": [
+    "Module menus open up or down as space allows",
+    "Menus ouverts vers le haut ou le bas selon la place",
+    "Menús arriba o abajo según el espacio",
+    "Menu verso l’alto o il basso in base allo spazio",
+    "Menus para cima ou para baixo conforme o espaço",
+    "Menu otwierane w górę lub w dół zależnie od miejsca",
+    "Меню открываются вверх или вниз по доступному месту"
+  ],
+  "Ganzflächige Bilder für Empfehlungen": [
+    "Full-card artwork for recommendations",
+    "Images pleine carte des suggestions",
+    "Imágenes completas en recomendaciones",
+    "Immagini a tutta scheda nei suggerimenti",
+    "Imagens completas nas recomendações",
+    "Ilustracje na całych kartach poleceń",
+    "Изображения на всю карточку рекомендации"
+  ],
+  "Standardlayout für Empfehlungen": [
+    "Standard recommendation layout",
+    "Disposition standard des suggestions",
+    "Diseño estándar de recomendaciones",
+    "Layout standard dei suggerimenti",
+    "Layout padrão de recomendações",
+    "Standardowy układ rekomendacji",
+    "Стандартный вид рекомендаций"
+  ],
+  "Kompakte Empfehlungen und API-Einrichtung": [
+    "Compact recommendations and API setup",
+    "Suggestions compactes et configuration API",
+    "Recomendaciones compactas y configuración de API",
+    "Suggerimenti compatti e configurazione API",
+    "Recomendações compactas e configuração da API",
+    "Kompaktowe rekomendacje i konfiguracja API",
+    "Компактные рекомендации и настройка API"
+  ],
+  "Einblendbare Auswahlleiste": [
+    "Toggleable selection bar",
+    "Barre de sélection masquable",
+    "Barra de selección ocultable",
+    "Barra di selezione nascondibile",
+    "Barra de seleção ocultável",
+    "Ukrywany pasek wyboru",
+    "Скрываемая панель выбора"
+  ],
+  "Ansichtswechsel in der Bibliothek": [
+    "Library view switcher",
+    "Sélecteur de vue de la bibliothèque",
+    "Selector de vista de biblioteca",
+    "Selettore vista libreria",
+    "Seletor de exibição da biblioteca",
+    "Przełącznik widoku biblioteki",
+    "Переключение вида библиотеки"
+  ],
+  "Sechs zufällige passende Addons": [
+    "Six random compatible addons",
+    "Six addons compatibles aléatoires",
+    "Seis addons compatibles al azar",
+    "Sei addon compatibili casuali",
+    "Seis addons compatíveis aleatórios",
+    "Sześć losowych zgodnych dodatków",
+    "Шесть случайных совместимых аддонов"
+  ],
+  "Alphabetische Liste": [
+    "Alphabetical list",
+    "Liste alphabétique",
+    "Lista alfabética",
+    "Elenco alfabetico",
+    "Lista alfabética",
+    "Lista alfabetyczna",
+    "Алфавитный список"
+  ],
+  "Kompakte transparente Filter": [
+    "Compact transparent filters",
+    "Filtres transparents compacts",
+    "Filtros transparentes compactos",
+    "Filtri trasparenti compatti",
+    "Filtros transparentes compactos",
+    "Kompaktowe przezroczyste filtry",
+    "Компактные прозрачные фильтры"
+  ],
+  "Minimieren als Option": [
+    "Optional minimization",
+    "Réduction facultative",
+    "Minimización opcional",
+    "Riduzione facoltativa",
+    "Minimização opcional",
+    "Opcjonalna minimalizacja",
+    "Возможность сворачивания"
+  ],
+  "Download- und Fehlerprotokoll": [
+    "Download and error log",
+    "Journal des téléchargements et erreurs",
+    "Registro de descargas y errores",
+    "Registro di download ed errori",
+    "Registro de downloads e erros",
+    "Dziennik pobierania i błędów",
+    "Журнал загрузок и ошибок"
+  ],
+  "Fixierte Such- und Auswahlleisten": [
+    "Sticky search and selection bars",
+    "Barres de recherche et sélection fixes",
+    "Barras fijas de búsqueda y selección",
+    "Barre di ricerca e selezione fisse",
+    "Barras fixas de pesquisa e seleção",
+    "Stałe paski wyszukiwania i wyboru",
+    "Закреплённые панели поиска и выбора"
+  ],
+  "Einheitlicher Detaildialog": [
+    "Consistent details dialog",
+    "Fenêtre de détails uniforme",
+    "Diálogo de detalles uniforme",
+    "Finestra dettagli uniforme",
+    "Janela de detalhes uniforme",
+    "Spójne okno szczegółów",
+    "Единое окно сведений"
+  ],
+  "Sichtbare Auswahlfelder": [
+    "Visible checkboxes",
+    "Cases à cocher visibles",
+    "Casillas visibles",
+    "Caselle visibili",
+    "Caixas de seleção visíveis",
+    "Widoczne pola wyboru",
+    "Видимые флажки"
+  ],
+  "Nicht ausgewählte Addons abgeblendet": [
+    "Dimmed unselected addons",
+    "Addons non sélectionnés estompés",
+    "Addons no seleccionados atenuados",
+    "Addon non selezionati attenuati",
+    "Addons não selecionados esmaecidos",
+    "Przygaszone niezaznaczone dodatki",
+    "Приглушены невыбранные аддоны"
+  ],
+  "Einklappbare Hauptkategorien": [
+    "Collapsible main categories",
+    "Catégories principales repliables",
+    "Categorías principales plegables",
+    "Categorie principali comprimibili",
+    "Categorias principais recolhíveis",
+    "Zwijane kategorie główne",
+    "Сворачиваемые главные категории"
+  ],
+  "Auswahl oben rechts": [
+    "Selection at top right",
+    "Sélection en haut à droite",
+    "Selección arriba a la derecha",
+    "Selezione in alto a destra",
+    "Seleção no canto superior direito",
+    "Wybór w prawym górnym rogu",
+    "Выбор справа вверху"
+  ],
+  "Kurztexte in der Kompaktansicht": [
+    "Short descriptions in compact view",
+    "Descriptions courtes en vue compacte",
+    "Descripciones breves en vista compacta",
+    "Descrizioni brevi in vista compatta",
+    "Descrições breves na vista compacta",
+    "Krótkie opisy w widoku zwartym",
+    "Краткие описания в компактном режиме"
+  ],
+  "CurseForge-Links in allen Ansichten": [
+    "CurseForge links in all views",
+    "Liens CurseForge dans toutes les vues",
+    "Enlaces de CurseForge en todas las vistas",
+    "Link CurseForge in tutte le viste",
+    "Links do CurseForge em todas as visualizações",
+    "Linki CurseForge we wszystkich widokach",
+    "Ссылки CurseForge во всех режимах"
+  ],
+  "Kompaktere Addon-Karten": [
+    "Smaller addon cards",
+    "Cartes d’addons plus compactes",
+    "Tarjetas de addons más compactas",
+    "Schede addon più compatte",
+    "Cartões de addons menores",
+    "Mniejsze karty dodatków",
+    "Более компактные карточки аддонов"
+  ],
+  "Getrennte Startbereiche": [
+    "Separate home sections",
+    "Accueil en sections distinctes",
+    "Inicio en secciones separadas",
+    "Sezioni iniziali separate",
+    "Seções iniciais separadas",
+    "Oddzielne sekcje startowe",
+    "Разделы главной страницы"
+  ],
+  "Downloadquellen in der Bibliothek": [
+    "Download sources in the library",
+    "Sources de téléchargement dans la bibliothèque",
+    "Fuentes de descarga en la biblioteca",
+    "Fonti di download nella libreria",
+    "Fontes de download na biblioteca",
+    "Źródła pobierania w bibliotece",
+    "Источники загрузки в библиотеке"
+  ],
+  "Kategorie-Tags in der Bibliothek": [
+    "Category tags in the library",
+    "Étiquettes de catégories dans la bibliothèque",
+    "Etiquetas de categoría en la biblioteca",
+    "Etichette categorie nella libreria",
+    "Etiquetas de categoria na biblioteca",
+    "Tagi kategorii w bibliotece",
+    "Метки категорий в библиотеке"
+  ],
+  "Sammelinstallation mit Filtern": [
+    "Filtered bulk installation",
+    "Installation groupée filtrée",
+    "Instalación masiva con filtros",
+    "Installazione multipla filtrata",
+    "Instalação em lote com filtros",
+    "Zbiorcza instalacja z filtrami",
+    "Массовая установка с фильтрами"
+  ],
+  "Gesammelte Updates und Mehrfachinstallation": [
+    "Bulk updates and installation",
+    "Mises à jour et installations groupées",
+    "Actualizaciones e instalaciones en bloque",
+    "Aggiornamenti e installazioni multiple",
+    "Atualizações e instalações em lote",
+    "Zbiorcze aktualizacje i instalacje",
+    "Массовые обновления и установка"
+  ],
+  "Zusätzliche versteckte Designvariante": [
+    "Additional hidden theme",
+    "Thème caché supplémentaire",
+    "Tema oculto adicional",
+    "Tema nascosto aggiuntivo",
+    "Tema oculto adicional",
+    "Dodatkowy ukryty motyw",
+    "Дополнительная скрытая тема"
+  ],
+  "Alternative Downloadseite und Warteschlange": [
+    "Alternative download page and queue",
+    "Page de téléchargement alternative et file d’attente",
+    "Página de descarga alternativa y cola",
+    "Pagina alternativa e coda di download",
+    "Página alternativa e fila de downloads",
+    "Alternatywna strona i kolejka pobierania",
+    "Альтернативная страница и очередь загрузки"
+  ],
+  "Elf Skalierungsstufen": [
+    "Eleven scaling levels",
+    "Onze niveaux d’échelle",
+    "Once niveles de escala",
+    "Undici livelli di scala",
+    "Onze níveis de escala",
+    "Jedenaście poziomów skalowania",
+    "Одиннадцать уровней масштаба"
+  ],
+  "Einstellungen und API-Schlüsselverwaltung": [
+    "Settings and API key management",
+    "Paramètres et gestion des clés API",
+    "Ajustes y gestión de claves API",
+    "Impostazioni e gestione chiavi API",
+    "Configurações e gestão de chaves de API",
+    "Ustawienia i zarządzanie kluczami API",
+    "Настройки и управление ключами API"
+  ],
+  "Spiel- und Addon-Ordner öffnen": [
+    "Open game and addon folders",
+    "Ouvrir les dossiers du jeu et des addons",
+    "Abrir carpetas del juego y addons",
+    "Aprire cartelle di gioco e addon",
+    "Abrir pastas do jogo e dos addons",
+    "Otwieranie folderów gry i dodatków",
+    "Открытие папок игры и аддонов"
+  ],
+  "Spielprofile speichern und zurücksetzen": [
+    "Save and reset game profiles",
+    "Enregistrer et réinitialiser les profils",
+    "Guardar y restablecer perfiles",
+    "Salvare e ripristinare profili",
+    "Salvar e redefinir perfis",
+    "Zapisywanie i resetowanie profili",
+    "Сохранение и сброс профилей"
+  ],
+  "Live-Suche im Protokoll": [
+    "Live log search",
+    "Recherche instantanée dans le journal",
+    "Búsqueda instantánea en el registro",
+    "Ricerca istantanea nel registro",
+    "Busca instantânea no registro",
+    "Wyszukiwanie na żywo w dzienniku",
+    "Живой поиск по журналу"
+  ],
+  "GitHub-Archive prüfen und Ablehnungen erklären": [
+    "Validate GitHub archives and explain rejections",
+    "Vérifier les archives GitHub et expliquer les refus",
+    "Validar archivos de GitHub y explicar rechazos",
+    "Verificare archivi GitHub e spiegare i rifiuti",
+    "Validar arquivos do GitHub e explicar rejeições",
+    "Sprawdzanie archiwów GitHub i wyjaśnianie odrzuceń",
+    "Проверка архивов GitHub и объяснение отказов"
+  ],
+  "Addon-Titel neben dem Symbol": [
+    "Addon title beside the icon",
+    "Titre à côté de l’icône",
+    "Título junto al icono",
+    "Titolo accanto all’icona",
+    "Título ao lado do ícone",
+    "Tytuł obok ikony",
+    "Название рядом со значком"
+  ],
+  "Stabile Titel beim Überfahren": [
+    "Stable titles on hover",
+    "Titres stables au survol",
+    "Títulos estables al pasar el cursor",
+    "Titoli stabili al passaggio del mouse",
+    "Títulos estáveis ao passar o mouse",
+    "Stabilne tytuły po najechaniu",
+    "Неподвижные заголовки при наведении"
+  ],
+  "Größere Einstellungstexte und getrennte Versionshinweise": [
+    "Larger settings text and separate release notes",
+    "Texte agrandi et notes de version séparées",
+    "Ajustes con texto mayor y notas separadas",
+    "Testo più grande e note di versione separate",
+    "Texto maior e notas de versão separadas",
+    "Większy tekst ustawień i osobne informacje o wersji",
+    "Увеличенный текст настроек и отдельные заметки о версиях"
+  ],
+  "Überflüssige Rahmen entfernt": [
+    "Removed extra borders",
+    "Bordures superflues supprimées",
+    "Bordes sobrantes eliminados",
+    "Bordi superflui rimossi",
+    "Bordas extras removidas",
+    "Usunięto zbędne obramowania",
+    "Убраны лишние рамки"
+  ],
+  "Quellenzuordnung über TOC": [
+    "Source matching via TOC",
+    "Association des sources par TOC",
+    "Asignación de fuentes mediante TOC",
+    "Associazione fonti tramite TOC",
+    "Associação de fontes por TOC",
+    "Dopasowanie źródeł przez TOC",
+    "Сопоставление источников через TOC"
+  ],
+  "Alternative Quellen für Wago, WoWInterface und WowUp": [
+    "Alternative Wago, WoWInterface and WowUp sources",
+    "Sources alternatives Wago, WoWInterface et WowUp",
+    "Fuentes alternativas de Wago, WoWInterface y WowUp",
+    "Fonti alternative Wago, WoWInterface e WowUp",
+    "Fontes alternativas Wago, WoWInterface e WowUp",
+    "Alternatywne źródła Wago, WoWInterface i WowUp",
+    "Альтернативные источники Wago, WoWInterface и WowUp"
+  ],
+  "Offizielle Projektlinks und Versionsabgleich": [
+    "Official project links and version matching",
+    "Liens officiels et vérification des versions",
+    "Enlaces oficiales y comparación de versiones",
+    "Link ufficiali e verifica versioni",
+    "Links oficiais e comparação de versões",
+    "Oficjalne linki i porównanie wersji",
+    "Официальные ссылки и сверка версий"
+  ],
+  "Kompatible Versionen und ZIP-/SHA-1-Prüfung": [
+    "Compatible versions and ZIP/SHA-1 checks",
+    "Versions compatibles et contrôles ZIP/SHA-1",
+    "Versiones compatibles y verificación ZIP/SHA-1",
+    "Versioni compatibili e verifiche ZIP/SHA-1",
+    "Versões compatíveis e verificação ZIP/SHA-1",
+    "Zgodne wersje i kontrola ZIP/SHA-1",
+    "Совместимые версии и проверка ZIP/SHA-1"
+  ],
+  "Einheitliche Kopfzeile der Einstellungen": [
+    "Consistent settings header",
+    "En-tête des paramètres harmonisé",
+    "Cabecera de ajustes uniforme",
+    "Intestazione impostazioni uniforme",
+    "Cabeçalho de configurações uniforme",
+    "Spójny nagłówek ustawień",
+    "Единый заголовок настроек"
+  ],
+  "Fehlerbehandlung für HTTP 401 und 403": [
+    "HTTP 401 and 403 error handling",
+    "Gestion des erreurs HTTP 401 et 403",
+    "Gestión de errores HTTP 401 y 403",
+    "Gestione errori HTTP 401 e 403",
+    "Tratamento de erros HTTP 401 e 403",
+    "Obsługa błędów HTTP 401 i 403",
+    "Обработка ошибок HTTP 401 и 403"
+  ],
+  "Erfolgreiche Installationen protokolliert": [
+    "Logged successful installs",
+    "Installations réussies consignées",
+    "Registro de instalaciones correctas",
+    "Registro delle installazioni riuscite",
+    "Registro de instalações concluídas",
+    "Rejestrowanie udanych instalacji",
+    "Запись успешных установок"
+  ],
+  "Aktive Downloads in der Seitenleiste": [
+    "Active downloads in sidebar",
+    "Téléchargements actifs dans la barre latérale",
+    "Descargas activas en la barra lateral",
+    "Download attivi nella barra laterale",
+    "Downloads ativos na barra lateral",
+    "Aktywne pobrania na pasku bocznym",
+    "Активные загрузки на боковой панели"
+  ],
+  "Parallele API-Anfragen begrenzt": [
+    "Limited concurrent API requests",
+    "Requêtes API simultanées limitées",
+    "Límite de solicitudes API simultáneas",
+    "Limite alle richieste API simultanee",
+    "Limite de solicitações simultâneas à API",
+    "Limit równoległych zapytań API",
+    "Ограничение параллельных запросов API"
+  ],
+  "Downloads nacheinander ausführen": [
+    "Sequential downloads",
+    "Téléchargements successifs",
+    "Descargas secuenciales",
+    "Download in sequenza",
+    "Downloads sequenciais",
+    "Pobieranie po kolei",
+    "Последовательная загрузка"
+  ],
+  "Sammelaktionen für installierte Addons": [
+    "Bulk actions for installed addons",
+    "Actions groupées sur les addons installés",
+    "Acciones en bloque para addons instalados",
+    "Azioni di gruppo per addon installati",
+    "Ações em lote para addons instalados",
+    "Operacje zbiorcze na zainstalowanych dodatkach",
+    "Групповые действия с установленными аддонами"
+  ],
+  "Deinstallationsdialog überarbeitet": [
+    "Revised uninstall dialog",
+    "Fenêtre de désinstallation revue",
+    "Diálogo de desinstalación revisado",
+    "Finestra di disinstallazione rivista",
+    "Janela de desinstalação revisada",
+    "Poprawione okno odinstalowania",
+    "Обновлено окно удаления"
+  ],
+  "GitHub-Releases als Downloadquelle": [
+    "GitHub releases as a download source",
+    "Versions GitHub comme source de téléchargement",
+    "Versiones de GitHub como fuente de descarga",
+    "Versioni GitHub come fonte di download",
+    "Versões do GitHub como fonte de download",
+    "Wydania GitHub jako źródło pobierania",
+    "Загрузка выпусков с GitHub"
+  ],
+  "Addon-Details per Klick öffnen": [
+    "Click to open addon details",
+    "Détails des addons en un clic",
+    "Detalles de addons con un clic",
+    "Dettagli addon con un clic",
+    "Detalhes de addons com um clique",
+    "Szczegóły dodatku po kliknięciu",
+    "Сведения об аддоне по щелчку"
+  ],
+  "Rückblick auf frühere Versionen": [
+    "Earlier version history",
+    "Historique des versions précédentes",
+    "Historial de versiones anteriores",
+    "Cronologia delle versioni precedenti",
+    "Histórico de versões anteriores",
+    "Historia wcześniejszych wersji",
+    "История предыдущих версий"
+  ],
+  "Bekannte Probleme und Übergangslösungen": [
+    "Known issues and workarounds",
+    "Problèmes connus et solutions de contournement",
+    "Problemas conocidos y soluciones temporales",
+    "Problemi noti e soluzioni temporanee",
+    "Problemas conhecidos e soluções temporárias",
+    "Znane problemy i obejścia",
+    "Известные проблемы и обходные решения"
+  ],
+  "Versionshinweise beim ersten Start nach Updates": [
+    "Release notes on first launch after updates",
+    "Notes de version au premier lancement après mise à jour",
+    "Novedades al iniciar tras actualizar",
+    "Novità al primo avvio dopo gli aggiornamenti",
+    "Novidades na primeira abertura após atualizar",
+    "Lista zmian przy pierwszym uruchomieniu po aktualizacji",
+    "Список изменений при первом запуске после обновления"
+  ],
+  "Einrichtung mit API-Schlüsselprüfung": [
+    "Setup with API key validation",
+    "Configuration avec validation de clé API",
+    "Configuración con validación de clave API",
+    "Configurazione con verifica chiave API",
+    "Configuração com validação da chave de API",
+    "Konfiguracja z weryfikacją klucza API",
+    "Настройка с проверкой ключа API"
+  ],
+  "Karten an Fensterbreite angepasst": [
+    "Cards adapt to window width",
+    "Cartes adaptées à la largeur de fenêtre",
+    "Tarjetas ajustadas al ancho de ventana",
+    "Schede adattate alla larghezza della finestra",
+    "Cartões ajustados à largura da janela",
+    "Karty dopasowane do szerokości okna",
+    "Карточки по ширине окна"
+  ],
+  "Rechte Kartenspalte automatisch ausblenden": [
+    "Auto-hide the right map sidebar",
+    "Masquage automatique du volet droit de la carte",
+    "Ocultar automáticamente la barra derecha del mapa",
+    "Nascondere automaticamente la barra destra della mappa",
+    "Ocultar automaticamente a barra direita do mapa",
+    "Automatyczne ukrywanie prawego panelu mapy",
+    "Автоскрытие правой панели карты"
+  ],
+  "Wechsel zu WOWMAP.GG": [
+    "Switched to WOWMAP.GG",
+    "Passage à WOWMAP.GG",
+    "Cambio a WOWMAP.GG",
+    "Passaggio a WOWMAP.GG",
+    "Migração para WOWMAP.GG",
+    "Przejście na WOWMAP.GG",
+    "Переход на WOWMAP.GG"
+  ],
+  "Forever-Karte ausgetauscht": [
+    "Replaced Forever map",
+    "Carte Forever remplacée",
+    "Mapa de Forever sustituido",
+    "Mappa Forever sostituita",
+    "Mapa do Forever substituído",
+    "Zmieniono mapę Forever",
+    "Заменена карта Forever"
+  ],
+  "Interaktive Karten": [
+    "Interactive maps",
+    "Cartes interactives",
+    "Mapas interactivos",
+    "Mappe interattive",
+    "Mapas interativos",
+    "Interaktywne mapy",
+    "Интерактивные карты"
+  ],
+  "Transparenz der Dialoge angepasst": [
+    "Adjusted dialog opacity",
+    "Opacité des fenêtres ajustée",
+    "Opacidad de diálogos ajustada",
+    "Opacità delle finestre regolata",
+    "Opacidade das janelas ajustada",
+    "Dostosowano przezroczystość okien",
+    "Изменена прозрачность окон"
+  ],
+  "Automatischer GitHub-Download": [
+    "Automatic GitHub download",
+    "Téléchargement automatique sur GitHub",
+    "Descarga automática de GitHub",
+    "Download automatico da GitHub",
+    "Download automático do GitHub",
+    "Automatyczne pobieranie z GitHub",
+    "Автоматическая загрузка с GitHub"
+  ],
+  "Hintergrund angepasst": [
+    "Adjusted background",
+    "Arrière-plan ajusté",
+    "Fondo ajustado",
+    "Sfondo modificato",
+    "Fundo ajustado",
+    "Dostosowano tło",
+    "Изменён фон"
+  ],
+  "Kompaktere Addon-Details mit Autoren und Downloads": [
+    "Compact addon details with authors and downloads",
+    "Détails compacts avec auteurs et téléchargements",
+    "Detalles compactos con autores y descargas",
+    "Dettagli compatti con autori e download",
+    "Detalhes compactos com autores e downloads",
+    "Zwięzłe szczegóły z autorami i pobraniami",
+    "Компактные сведения об авторах и загрузках"
+  ],
+  "Kategorieauswahl überarbeitet": [
+    "Revised category selection",
+    "Sélection des catégories revue",
+    "Selección de categorías revisada",
+    "Selezione categorie rivista",
+    "Seleção de categorias revisada",
+    "Poprawiono wybór kategorii",
+    "Обновлён выбор категорий"
+  ],
+  "Spielstart über Battle.net": [
+    "Launch via Battle.net",
+    "Lancement via Battle.net",
+    "Inicio mediante Battle.net",
+    "Avvio tramite Battle.net",
+    "Início pelo Battle.net",
+    "Uruchamianie przez Battle.net",
+    "Запуск через Battle.net"
+  ],
+  "Update-Anzeige und kompakte Hinweise": [
+    "Update indicator and compact notices",
+    "Indicateur de mise à jour et notifications compactes",
+    "Indicador de actualización y avisos compactos",
+    "Indicatore aggiornamenti e avvisi compatti",
+    "Indicador de atualização e avisos compactos",
+    "Wskaźnik aktualizacji i krótkie powiadomienia",
+    "Индикатор обновлений и краткие уведомления"
+  ],
+  "Integrierte Addon-Beschreibungen": [
+    "Built-in addon descriptions",
+    "Descriptions intégrées des addons",
+    "Descripciones integradas de addons",
+    "Descrizioni integrate degli addon",
+    "Descrições integradas de addons",
+    "Wbudowane opisy dodatków",
+    "Встроенные описания аддонов"
+  ],
+  "Einheitliches Design und Animationen": [
+    "Consistent design and animations",
+    "Design et animations harmonisés",
+    "Diseño y animaciones uniformes",
+    "Design e animazioni uniformi",
+    "Design e animações uniformes",
+    "Spójny wygląd i animacje",
+    "Единый дизайн и анимации"
+  ],
+  "Wowhead-News, Profilfilter und Portal": [
+    "Wowhead news, profile filters and portal",
+    "Actualités Wowhead, filtres de profil et portail",
+    "Noticias de Wowhead, filtros de perfil y portal",
+    "Notizie Wowhead, filtri profilo e portale",
+    "Notícias do Wowhead, filtros de perfil e portal",
+    "Aktualności Wowhead, filtry profilu i portal",
+    "Новости Wowhead, фильтры профилей и портал"
+  ],
+  "Anpassbare Oberfläche und Profilhintergründe": [
+    "Custom interface and profile backgrounds",
+    "Interface et arrière-plans personnalisables",
+    "Interfaz y fondos de perfil personalizables",
+    "Interfaccia e sfondi profilo personalizzabili",
+    "Interface e fundos de perfil personalizáveis",
+    "Konfiguracja interfejsu i tła profili",
+    "Настройка интерфейса и фонов профилей"
+  ],
+  "CurseForge-Suche und kompatible Addon-Versionen": [
+    "CurseForge search and compatible addon versions",
+    "Recherche CurseForge et versions compatibles",
+    "Búsqueda en CurseForge y versiones compatibles",
+    "Ricerca CurseForge e versioni compatibili",
+    "Busca no CurseForge e versões compatíveis",
+    "Wyszukiwanie CurseForge i zgodne wersje",
+    "Поиск CurseForge и совместимые версии"
+  ],
+  "WoW-Profilerkennung und Addon-Verwaltung": [
+    "WoW profile detection and addon management",
+    "Détection des profils WoW et gestion des addons",
+    "Detección de perfiles de WoW y gestión de addons",
+    "Rilevamento profili WoW e gestione addon",
+    "Detecção de perfis do WoW e gestão de addons",
+    "Wykrywanie profili WoW i zarządzanie dodatkami",
+    "Определение профилей WoW и управление аддонами"
+  ],
+  "GitHub": [
+    "GitHub",
+    "GitHub",
+    "GitHub",
+    "GitHub",
+    "GitHub",
+    "GitHub",
+    "GitHub"
+  ],
+  "Mythic+": [
+    "Mythic+",
+    "Mythic+",
+    "Mythic+",
+    "Mythic+",
+    "Mythic+",
+    "Mythic+",
+    "Mythic+"
+  ],
+  "Lotus Connect": [
+    "Lotus Connect",
+    "Lotus Connect",
+    "Lotus Connect",
+    "Lotus Connect",
+    "Lotus Connect",
+    "Lotus Connect",
+    "Lotus Connect"
+  ],
+  "Lotus Companion": [
+    "Lotus Companion",
+    "Lotus Companion",
+    "Lotus Companion",
+    "Lotus Companion",
+    "Lotus Companion",
+    "Lotus Companion",
+    "Lotus Companion"
+  ],
+  "Lotus Studio": [
+    "Lotus Studio",
+    "Lotus Studio",
+    "Lotus Studio",
+    "Lotus Studio",
+    "Lotus Studio",
+    "Lotus Studio",
+    "Lotus Studio"
+  ],
+  "Namen von Talenten, Zaubern und Erfolgen können in der Sprache der Datenquelle bleiben, wenn eine Übersetzung fehlt.": [
+    "Talent, spell and achievement names may remain in the source language if a translation is missing.",
+    "Les noms de talents, de sorts et de hauts faits peuvent rester dans la langue source si la traduction manque.",
+    "Los nombres de talentos, hechizos y logros pueden quedar en el idioma original si falta la traducción.",
+    "I nomi di talenti, incantesimi e imprese possono restare nella lingua originale se manca la traduzione.",
+    "Nomes de talentos, feitiços e conquistas podem permanecer no idioma original quando falta a tradução.",
+    "Nazwy talentów, zaklęć i osiągnięć mogą pozostać w języku źródłowym, jeśli brakuje tłumaczenia.",
+    "При отсутствии перевода названия талантов, заклинаний и достижений могут остаться на языке источника."
   ]
 }

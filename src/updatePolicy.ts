@@ -19,3 +19,7 @@ export function blockedProjects(skip:string[],roots:Entry[],groups:Map<string,En
  for(const m of managed)if(m.folders.some(f=>folders.has(folderKey(f))))ids.add(m.mod_id)
  return ids
 }
+
+export function updateAction(locked:boolean, source:'single'|'batch'){
+ return !locked?'install':source==='single'?'explain':'skip'
+}

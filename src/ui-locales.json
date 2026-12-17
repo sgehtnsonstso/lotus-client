@@ -1484,22 +1484,40 @@
     "Zmieniono nazwę kategorii kalendarza „Wydarzenia WoW” na „Nadchodzące wydarzenia”.",
     "Категория календаря «События WoW» переименована в «Предстоящие события»."
   ],
-  "Von automatischen und Sammelupdates ausschließen": [
-    "Exclude from automatic and bulk updates",
-    "Exclure des mises à jour automatiques et groupées",
-    "Excluir de las actualizaciones automáticas y en bloque",
-    "Escludi dagli aggiornamenti automatici e di gruppo",
-    "Excluir das atualizações automáticas e em lote",
-    "Wyklucz z aktualizacji automatycznych i zbiorczych",
-    "Исключить из автоматических и массовых обновлений"
+  "Updates sperren": [
+    "Lock updates",
+    "Bloquer les mises à jour",
+    "Bloquear actualizaciones",
+    "Blocca aggiornamenti",
+    "Bloquear atualizações",
+    "Zablokuj aktualizacje",
+    "Заблокировать обновления"
   ],
-  "Automatische und Sammelupdates wieder zulassen": [
-    "Allow automatic and bulk updates again",
-    "Réautoriser les mises à jour automatiques et groupées",
-    "Volver a permitir actualizaciones automáticas y en bloque",
-    "Riattiva gli aggiornamenti automatici e di gruppo",
-    "Permitir novamente atualizações automáticas e em lote",
-    "Ponownie zezwól na aktualizacje automatyczne i zbiorcze",
-    "Снова разрешить автоматические и массовые обновления"
+  "Updates wieder zulassen": [
+    "Allow updates again",
+    "Réautoriser les mises à jour",
+    "Volver a permitir actualizaciones",
+    "Riattiva gli aggiornamenti",
+    "Permitir atualizações novamente",
+    "Ponownie zezwól na aktualizacje",
+    "Снова разрешить обновления"
+  ],
+  "Addon gesperrt": [
+    "Addon locked",
+    "Addon verrouillé",
+    "Addon bloqueado",
+    "Addon bloccato",
+    "Addon bloqueado",
+    "Dodatek zablokowany",
+    "Аддон заблокирован"
+  ],
+  "Klicke in der Bibliothek auf das Schloss neben „{addon}“, um das Addon vor dem Update zu entsperren.": [
+    "In your library, click the lock next to “{addon}” to unlock it before updating.",
+    "Dans la bibliothèque, cliquez sur le cadenas à côté de « {addon} » pour déverrouiller cet addon avant la mise à jour.",
+    "En la biblioteca, haz clic en el candado junto a «{addon}» para desbloquearlo antes de actualizarlo.",
+    "Nella libreria, fai clic sul lucchetto accanto a «{addon}» per sbloccare l’addon prima di aggiornarlo.",
+    "Na biblioteca, clique no cadeado ao lado de “{addon}” para desbloquear o addon antes de atualizá-lo.",
+    "W bibliotece kliknij kłódkę obok „{addon}”, aby odblokować dodatek przed aktualizacją.",
+    "В библиотеке нажмите на замок рядом с «{addon}», чтобы разблокировать аддон перед обновлением."
   ]
 }

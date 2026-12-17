@@ -4,9 +4,9 @@ Lotus Client is an independent desktop companion for World of Warcraft. It bring
 
 ## New in 1.8.17 · Per-profile update locks
 
-Click the lock next to an addon in the library to keep its current version. A closed purple lock excludes the addon and its grouped modules from automatic updates, **Update all** and **Update selected**. You can still see available versions and update the addon individually.
+Click the lock next to an addon in the library to keep its current version. A closed purple lock excludes the addon and its grouped modules from automatic updates, **Update all** and **Update selected**. You can still see available versions but must unlock the addon before installing a version manually.
 
-For example, lock ElvUI in Retail before a raid, then update the rest of your library. Your Classic profile stays independent. The lock persists across restarts. Click it again to resume automatic and bulk updates.
+For example, lock ElvUI in Retail before a raid, then update the rest of your library. Your Classic profile stays independent. The lock persists across restarts. Click it again to allow updates again.
 
 ## How it works
 

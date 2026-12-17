@@ -10,3 +10,13 @@ assert.equal(blocked('Retail').has(3),false)
 db.set(policyKey('Retail'),'[]')
 assert.equal(blocked('Retail').size,0)
 console.log('Update exclusions OK')
+
+import {updateAction} from '../src/updatePolicy.ts'
+db.set(policyKey('Retail'), JSON.stringify(['example']))
+for(const id of [1,2,4]){
+ assert.equal(updateAction(blocked('Retail').has(id),'single'),'explain')
+ assert.equal(updateAction(blocked('Retail').has(id),'batch'),'skip')
+ assert.equal(updateAction(blocked('Classic').has(id),'single'),'install')
+}
+db.set(policyKey('Retail'),'[]')
+for(const mode of ['single','batch'])assert.equal(updateAction(blocked('Retail').has(1),mode),'install')

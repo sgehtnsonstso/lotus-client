@@ -104,3 +104,20 @@
   right: 40px;
   z-index: 5;
 }
+
+dialog.lotus-lock-dialog {
+  width: min(420px, 92vw);
+  margin: auto;
+  padding: 0;
+  color: var(--text,#eee);
+  background: var(--panel,#242430);
+  border: 1px solid var(--pill-edge,#726299);
+  border-radius: 18px;
+  box-shadow: 0 16px 54px #0006;
+}
+.lotus-lock-dialog::backdrop {background: #090812aa; backdrop-filter: blur(4px)}
+.lotus-lock-dialog > div {padding: 22px}
+.lotus-lock-dialog h3 {display:flex; align-items:center; gap:9px; margin:0}
+.lotus-lock-dialog h3 svg {color:var(--accent,#ac88ff)}
+.lotus-lock-dialog p {line-height:1.55; margin:14px 0 20px; overflow-wrap:anywhere}
+.lotus-lock-dialog button {display:flex; margin-left:auto}

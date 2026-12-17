@@ -4,7 +4,7 @@ WoW-Desktopanwendung für Addons, Charaktere, Talente, Logs und Termine. Änderu
 
 ## Update-Sperren
 
-Das Schloss neben einem Addon verhindert automatische und gesammelte Updates für das aktuelle Spielprofil. Einzelupdates bleiben möglich.
+Das Schloss neben einem Addon verhindert automatische und gesammelte Updates für das aktuelle Spielprofil. Vor einem Einzelupdate das Schloss erneut anklicken.
 
 ## Für Nutzer
 

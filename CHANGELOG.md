@@ -1,6 +1,6 @@
 # v1.8.17
 
-- Per-profile library locks skip automatic and bulk updates, including grouped modules. Manual single updates remain available.
+- Per-profile library locks skip automatic and bulk updates, including grouped modules. Manual updates prompt the user to unlock first.
 
 # v1.8.16
 

@@ -1,0 +1,53 @@
+:root body #root .app-shell .studio .event-task-scroll .calendar-collapsible{gap:0;}
+:root body #root .app-shell .studio .calendar-collapsible > h3{margin:0 8px;}
+:root body #root .app-shell .studio button.calendar-group-toggle{display:flex;align-items:center;gap:6px;width:100%;min-height:26px;padding:2px 0;border:0;background:transparent;box-shadow:none;border-radius:4px;text-align:left;color:inherit;font:inherit;cursor:pointer;}
+:root body #root .app-shell .studio button.calendar-group-toggle:hover{background:var(--hover,rgba(150,130,200,.08));}
+.calendar-group-toggle svg{flex:none;transition:transform 220ms cubic-bezier(.2,.7,.2,1);}
+.calendar-group-toggle[aria-expanded=false] svg{transform:rotate(-90deg);}
+.calendar-group-inner{display:flex;flex-direction:column;gap:10px;min-width:0;}
+.calendar-group-content.is-open{padding-top:10px;animation:calendar-group-reveal 220ms cubic-bezier(.2,.7,.2,1);}
+@keyframes calendar-group-reveal{from{opacity:0;transform:translateY(-3px)}to{opacity:1;transform:translateY(0)}}
+html[data-animations="false"] .calendar-group-content,html[data-animations="false"] .calendar-group-toggle svg{animation:none;transition:none;}
+@media(prefers-reduced-motion:reduce){.calendar-group-content,.calendar-group-toggle svg{animation:none;transition:none;}}
+
+/* Full-width month navigation with normal-sized controls. */
+:root body #root .app-shell .studio .event-month > .calendar-month-navigation {
+  display:flex!important;width:100%!important;max-width:100%;box-sizing:border-box;padding:8px!important;gap:8px!important;margin:0 0 8px;justify-content:space-between!important;flex-wrap:nowrap;min-height:0;
+}
+:root body #root .app-shell .studio .event-month > .calendar-month-navigation > button {
+  height:40px!important;min-height:40px!important;min-width:0!important;padding:0 12px!important;flex:0 0 auto;gap:6px;
+}
+:root body #root .app-shell .studio .event-month > .calendar-month-navigation > button:is(:first-child,:nth-child(3)) {
+  width:40px!important;padding:0!important;
+}
+:root body #root .app-shell .studio .event-month > .calendar-month-navigation > strong {flex:1;min-width:0;text-align:center;line-height:1.2;overflow-wrap:anywhere;}
+@media(max-width:900px){
+  :root body #root .app-shell .studio .event-month > .calendar-month-navigation {flex-wrap:wrap;}
+}
+
+/* Match icon/text alignment of the shared action pills. */
+:root body #root .app-shell .studio .event-bulk-toolbar > button.calendar-completion-action {
+  display:inline-flex!important;align-items:center!important;justify-content:center;gap:6px!important;
+  white-space:nowrap;line-height:1.2;
+}
+:root body #root .app-shell .studio .event-bulk-toolbar > button.calendar-completion-action > svg {
+  display:block!important;width:16px!important;height:16px!important;flex:0 0 16px!important;
+  margin:0!important;align-self:center;vertical-align:middle;
+}
+:root body #root .app-shell .studio .event-bulk-toolbar > button.calendar-completion-action > span {
+  display:block;line-height:1.2;
+}
+
+/* Category headings are disclosure controls, not outlined pills. */
+:root body #root .app-shell .studio button.calendar-group-toggle,
+:root body #root .app-shell .studio button.calendar-group-toggle:is(:hover,:active,:focus) {
+  border:0!important;box-shadow:none!important;border-radius:4px!important;
+}
+:root body #root .app-shell .studio button.calendar-group-toggle:focus-visible {outline:2px solid var(--accent);outline-offset:2px;}
+ .calendar-group-heading{display:flex;align-items:center;gap:8px; background:transparent!important;}
+:root body #root .app-shell .studio .calendar-group-heading button.calendar-group-toggle,
+:root body #root .app-shell .studio .calendar-group-heading button.calendar-group-toggle:is(:hover,:active,:focus){background:transparent!important;background-image:none!important;box-shadow:none!important;filter:none!important;transform:none!important;padding:2px 0!important;flex:1;min-width:0;width:auto;justify-content:flex-start;}
+:root body #root .app-shell .studio .calendar-group-heading .calendar-group-toggle > span{background:transparent!important;box-shadow:none!important;}
+.calendar-group-heading .calendar-group-select{position:relative;flex:0 0 20px;width:20px;height:20px;margin:0 0 0 auto;}
+.calendar-group-select input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer;}
+.calendar-group-select input:indeterminate + .bulk-check-visual{background:var(--accent,#a78bfa);color:white;border-color:transparent;}

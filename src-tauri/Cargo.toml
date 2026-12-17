@@ -1,0 +1,31 @@
+[package]
+name = "lotus-client"
+version = "1.8.17"
+description = "World of Warcraft Addon Manager"
+authors = ["Lotus Client"]
+edition = "2021"
+
+[lib]
+name = "lotus_client_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["unstable"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", default-features = false, features = ["json", "rustls-tls"] }
+zip = { version = "2", default-features = false, features = ["deflate"] }
+rfd = "0.15"
+
+open = "5"
+
+sha1 = "0.10"
+
+tokio = { version = "1", features = ["sync", "time"] }
+scraper = "0.22"
+
+tempfile = "3"
+uuid = {version="1", features=["v4"]}

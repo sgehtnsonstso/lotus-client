@@ -1,0 +1,17 @@
+node_modules/
+dist/
+src-tauri/target/
+.env
+*.log
+/gateway-origin.txt
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+.wrangler/
+src-tauri/gen/
+*.pem
+*.p12
+*.key
+.DS_Store
+Thumbs.db

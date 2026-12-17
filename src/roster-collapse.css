@@ -1,0 +1,21 @@
+.character-roster:has(> .roster-collapse-toggle){position:relative;}
+.character-roster:has(> .roster-collapse-toggle) > .character-roster-heading{min-height:26px;box-sizing:border-box;}
+.character-roster > .roster-collapse-content{display:grid;grid-template-rows:0fr;opacity:0;transition:grid-template-rows 220ms cubic-bezier(.2,.7,.2,1),opacity 220ms cubic-bezier(.2,.7,.2,1);min-width:0;min-height:0;}
+.character-roster > .roster-collapse-content.is-open{grid-template-rows:1fr;opacity:1;}
+.character-roster .roster-collapse-inner{display:grid;gap:6px;min-height:0;min-width:0;overflow:hidden;}
+.character-roster > .roster-collapse-content.is-open:not(.is-animating) > .roster-collapse-inner{overflow:visible;}
+:root body #root .app-shell .studio .character-roster > button.roster-collapse-toggle{position:absolute!important;top:9px!important;left:50%!important;transform:translateX(-50%)!important;display:flex!important;align-items:center!important;justify-content:center!important;box-sizing:border-box!important;width:32px!important;min-width:32px!important;max-width:32px!important;height:26px!important;min-height:26px!important;max-height:26px!important;padding:0!important;margin:0!important;gap:0!important;border-radius:999px!important;line-height:1!important;cursor:pointer;z-index:1;}
+:root body #root .app-shell .studio .armory-favorites > button.roster-collapse-toggle{top:12px!important;}
+:root body #root .app-shell .studio .character-roster > button.roster-collapse-toggle > svg{display:block!important;position:static!important;flex:0 0 16px!important;width:16px!important;height:16px!important;margin:0!important;padding:0!important;transition:transform 220ms cubic-bezier(.2,.7,.2,1);transform:rotate(0deg);}
+:root body #root .app-shell .studio .character-roster > button.roster-collapse-toggle[aria-expanded=true] > svg{transform:rotate(180deg);}
+@media(prefers-reduced-motion:reduce){.character-roster .roster-collapse-content,:root body #root .app-shell .studio .character-roster > button.roster-collapse-toggle > svg{transition:none!important;}}
+
+/* Shared timing with the Studio achievement page transition. */
+.app-shell .news-collapse{transition:grid-template-rows 220ms cubic-bezier(.2,.7,.2,1),opacity 220ms cubic-bezier(.2,.7,.2,1);}
+html[data-animations="false"] .app-shell :is(.news-collapse,.roster-collapse-content,.roster-collapse-toggle svg){transition:none!important;}
+@media(prefers-reduced-motion:reduce){.app-shell .news-collapse{transition:none!important;}}
+
+/* Keep the heading and faction filters compact without changing card padding. */
+:root body #root .app-shell .studio .character-roster:has(> .roster-collapse-toggle){row-gap:4px!important;}
+:root body #root .app-shell .studio .character-roster:has(> .roster-collapse-toggle) > .character-roster-heading{margin:0!important;min-height:26px;}
+:root body #root .app-shell .studio .character-roster .roster-collapse-inner > .roster-faction-filter{margin:0!important;padding:0!important;}

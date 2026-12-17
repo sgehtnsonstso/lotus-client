@@ -1,0 +1,1505 @@
+{
+  "Warcraft Logs": [
+    "Warcraft Logs",
+    "Warcraft Logs",
+    "Warcraft Logs",
+    "Warcraft Logs",
+    "Warcraft Logs",
+    "Warcraft Logs",
+    "Warcraft Logs"
+  ],
+  "Horde": [
+    "Horde",
+    "Horde",
+    "Horda",
+    "Orda",
+    "Horda",
+    "Horda",
+    "Орда"
+  ],
+  "Aktive Addons": [
+    "Active addons",
+    "Addons actifs",
+    "Addons activos",
+    "Addon attivi",
+    "Addons ativos",
+    "Aktywne dodatki",
+    "Активные аддоны"
+  ],
+  "Gesamte Addons": [
+    "Total addons",
+    "Total des addons",
+    "Total de addons",
+    "Addon totali",
+    "Total de addons",
+    "Wszystkie dodatki",
+    "Всего аддонов"
+  ],
+  "AKTIVES SPIELPROFIL": [
+    "ACTIVE GAME PROFILE",
+    "PROFIL DE JEU ACTIF",
+    "PERFIL DE JUEGO ACTIVO",
+    "PROFILO DI GIOCO ATTIVO",
+    "PERFIL DE JOGO ATIVO",
+    "AKTYWNY PROFIL GRY",
+    "АКТИВНЫЙ ПРОФИЛЬ ИГРЫ"
+  ],
+  "Addons": [
+    "Addons",
+    "Addons",
+    "Addons",
+    "Addon",
+    "Addons",
+    "Dodatki",
+    "Аддоны"
+  ],
+  "Keine Profile vorhanden": [
+    "No profiles available",
+    "Aucun profil disponible",
+    "No hay perfiles",
+    "Nessun profilo disponibile",
+    "Nenhum perfil disponível",
+    "Brak profili",
+    "Нет профилей"
+  ],
+  "Spielordner öffnen": [
+    "Open game folder",
+    "Ouvrir le dossier du jeu",
+    "Abrir carpeta del juego",
+    "Apri cartella del gioco",
+    "Abrir pasta do jogo",
+    "Otwórz folder gry",
+    "Открыть папку игры"
+  ],
+  "AddOns-Ordner öffnen": [
+    "Open addons folder",
+    "Ouvrir le dossier des addons",
+    "Abrir carpeta de addons",
+    "Apri cartella addon",
+    "Abrir pasta de addons",
+    "Otwórz folder dodatków",
+    "Открыть папку аддонов"
+  ],
+  "Download Manager": [
+    "Download manager",
+    "Gestionnaire de téléchargements",
+    "Gestor de descargas",
+    "Gestore download",
+    "Gestor de downloads",
+    "Menedżer pobierania",
+    "Менеджер загрузок"
+  ],
+  "Name": [
+    "Name",
+    "Nom",
+    "Nombre",
+    "Nome",
+    "Nome",
+    "Nazwa",
+    "Название"
+  ],
+  "Profil wählen": [
+    "Select profile",
+    "Choisir un profil",
+    "Elegir perfil",
+    "Scegli profilo",
+    "Escolher perfil",
+    "Wybierz profil",
+    "Выбрать профиль"
+  ],
+  "Kein Profil ausgewählt": [
+    "No profile selected",
+    "Aucun profil sélectionné",
+    "Ningún perfil seleccionado",
+    "Nessun profilo selezionato",
+    "Nenhum perfil selecionado",
+    "Nie wybrano profilu",
+    "Профиль не выбран"
+  ],
+  "Prüfe Updates…": [
+    "Checking updates…",
+    "Recherche de mises à jour…",
+    "Buscando actualizaciones…",
+    "Ricerca aggiornamenti…",
+    "A procurar atualizações…",
+    "Sprawdzanie aktualizacji…",
+    "Проверка обновлений…"
+  ],
+  "{count} ungeprüft": [
+    "{count} unchecked",
+    "{count} non vérifiés",
+    "{count} sin comprobar",
+    "{count} non verificati",
+    "{count} não verificados",
+    "{count} niesprawdzonych",
+    "{count} не проверено"
+  ],
+  "Update-Status geprüft": [
+    "Update status checked",
+    "État des mises à jour vérifié",
+    "Estado de actualizaciones comprobado",
+    "Stato aggiornamenti verificato",
+    "Estado das atualizações verificado",
+    "Stan aktualizacji sprawdzony",
+    "Статус обновлений проверен"
+  ],
+  "Build-Statistiken": [
+    "Build statistics",
+    "Statistiques du build",
+    "Estadísticas de configuración",
+    "Statistiche della configurazione",
+    "Estatísticas da configuração",
+    "Statystyki konfiguracji",
+    "Статистика билда"
+  ],
+  "Verbleibende Talentpunkte": [
+    "Remaining talent points",
+    "Points de talent restants",
+    "Puntos de talento restantes",
+    "Punti talento rimanenti",
+    "Pontos de talento restantes",
+    "Pozostałe punkty talentów",
+    "Оставшиеся очки талантов"
+  ],
+  "Erlernte Talente": [
+    "Learned talents",
+    "Talents appris",
+    "Talentos aprendidos",
+    "Talenti appresi",
+    "Talentos aprendidos",
+    "Nauczone talenty",
+    "Изученные таланты"
+  ],
+  "Maximierte Talente": [
+    "Maxed talents",
+    "Talents au rang maximal",
+    "Talentos al máximo",
+    "Talenti al grado massimo",
+    "Talentos no máximo",
+    "Talenty maksymalnej rangi",
+    "Таланты максимального ранга"
+  ],
+  "Aktive Fähigkeiten": [
+    "Active abilities",
+    "Techniques actives",
+    "Habilidades activas",
+    "Abilità attive",
+    "Habilidades ativas",
+    "Aktywne zdolności",
+    "Активные способности"
+  ],
+  "Passive Talente": [
+    "Passive talents",
+    "Talents passifs",
+    "Talentos pasivos",
+    "Talenti passivi",
+    "Talentos passivos",
+    "Talenty pasywne",
+    "Пассивные таланты"
+  ],
+  "Direkte Attributboni": [
+    "Direct stat bonuses",
+    "Bonus directs de caractéristiques",
+    "Bonificaciones directas de atributos",
+    "Bonus diretti alle statistiche",
+    "Bônus diretos de atributos",
+    "Bezpośrednie premie do statystyk",
+    "Прямые бонусы характеристик"
+  ],
+  "Nur Talentwerte; keine Charakterwerte oder DPS-Simulation.": [
+    "Talent values only; no character stats or DPS simulation.",
+    "Valeurs des talents uniquement ; ni statistiques du personnage ni simulation DPS.",
+    "Solo valores de talentos; sin estadísticas del personaje ni simulación de DPS.",
+    "Solo valori dei talenti; nessuna statistica del personaggio o simulazione DPS.",
+    "Apenas valores de talentos; sem atributos do personagem ou simulação de DPS.",
+    "Tylko wartości talentów; bez statystyk postaci i symulacji DPS.",
+    "Только значения талантов; без характеристик персонажа и симуляции DPS."
+  ],
+  "Stärke": [
+    "Strength",
+    "Force",
+    "Fuerza",
+    "Forza",
+    "Força",
+    "Siła",
+    "Сила"
+  ],
+  "Beweglichkeit": [
+    "Agility",
+    "Agilité",
+    "Agilidad",
+    "Agilità",
+    "Agilidade",
+    "Zręczność",
+    "Ловкость"
+  ],
+  "Ausdauer": [
+    "Stamina",
+    "Endurance",
+    "Aguante",
+    "Tempra",
+    "Vigor",
+    "Wytrzymałość",
+    "Выносливость"
+  ],
+  "Intelligenz": [
+    "Intellect",
+    "Intelligence",
+    "Intelecto",
+    "Intelletto",
+    "Intelecto",
+    "Intelekt",
+    "Интеллект"
+  ],
+  "Willenskraft": [
+    "Spirit",
+    "Esprit",
+    "Espíritu",
+    "Spirito",
+    "Espírito",
+    "Duch",
+    "Дух"
+  ],
+  "Parierchance": [
+    "Parry chance",
+    "Chance de parade",
+    "Probabilidad de parada",
+    "Probabilità di parata",
+    "Chance de aparar",
+    "Szansa na parowanie",
+    "Шанс парирования"
+  ],
+  "Ausweichchance": [
+    "Dodge chance",
+    "Chance d’esquive",
+    "Probabilidad de esquivar",
+    "Probabilità di schivata",
+    "Chance de esquiva",
+    "Szansa na unik",
+    "Шанс уклонения"
+  ],
+  "Trefferchance": [
+    "Hit chance",
+    "Chance de toucher",
+    "Probabilidad de golpe",
+    "Probabilità di colpire",
+    "Chance de acerto",
+    "Szansa na trafienie",
+    "Шанс попадания"
+  ],
+  "Eigene Charaktere": [
+    "My characters",
+    "Mes personnages",
+    "Mis personajes",
+    "I miei personaggi",
+    "Meus personagens",
+    "Moje postacie",
+    "Мои персонажи"
+  ],
+  "Noch keine gespeicherten Charaktere.": [
+    "No saved characters yet.",
+    "Aucun personnage enregistré.",
+    "Todavía no hay personajes guardados.",
+    "Nessun personaggio salvato.",
+    "Ainda não há personagens guardados.",
+    "Brak zapisanych postaci.",
+    "Нет сохранённых персонажей."
+  ],
+  "Charakter aus der App entfernen?": [
+    "Remove character from the app?",
+    "Retirer le personnage de l’application ?",
+    "¿Eliminar el personaje de la aplicación?",
+    "Rimuovere il personaggio dall’app?",
+    "Remover personagem da aplicação?",
+    "Usunąć postać z aplikacji?",
+    "Удалить персонажа из приложения?"
+  ],
+  "Löschen": [
+    "Delete",
+    "Supprimer",
+    "Eliminar",
+    "Elimina",
+    "Excluir",
+    "Usuń",
+    "Удалить"
+  ],
+  "Allianz": [
+    "Alliance",
+    "Alliance",
+    "Alianza",
+    "Alleanza",
+    "Aliança",
+    "Przymierze",
+    "Альянс"
+  ],
+  "Fraktion": [
+    "Faction",
+    "Faction",
+    "Facción",
+    "Fazione",
+    "Facção",
+    "Frakcja",
+    "Фракция"
+  ],
+  "Bezugsquellen": [
+    "Sources",
+    "Sources",
+    "Fuentes",
+    "Fonti",
+    "Fontes",
+    "Źródła",
+    "Источники"
+  ],
+  "Keine Bezugsquellen verfügbar": [
+    "No sources available",
+    "Aucune source disponible",
+    "No hay fuentes disponibles",
+    "Nessuna fonte disponibile",
+    "Nenhuma fonte disponível",
+    "Brak dostępnych źródeł",
+    "Нет доступных источников"
+  ],
+  "Beute von": [
+    "Dropped by",
+    "Butin de",
+    "Botín de",
+    "Bottino da",
+    "Saque de",
+    "Łup z",
+    "Добыча с"
+  ],
+  "Verkauft von": [
+    "Sold by",
+    "Vendu par",
+    "Vendido por",
+    "Venduto da",
+    "Vendido por",
+    "Sprzedawane przez",
+    "Продаётся у"
+  ],
+  "Questbelohnung": [
+    "Quest reward",
+    "Récompense de quête",
+    "Recompensa de misión",
+    "Ricompensa missione",
+    "Recompensa de missão",
+    "Nagroda za zadanie",
+    "Награда за задание"
+  ],
+  "Hergestellt durch": [
+    "Crafted by",
+    "Fabriqué par",
+    "Fabricado por",
+    "Creato da",
+    "Criado por",
+    "Wytwarzane przez",
+    "Создаётся с помощью"
+  ],
+  "Enthalten in": [
+    "Contained in",
+    "Contenu dans",
+    "Contenido en",
+    "Contenuto in",
+    "Contido em",
+    "Zawarte w",
+    "Содержится в"
+  ],
+  "Angelgebiet": [
+    "Fishing area",
+    "Zone de pêche",
+    "Zona de pesca",
+    "Zona di pesca",
+    "Área de pesca",
+    "Łowisko",
+    "Место рыбалки"
+  ],
+  "Taschendiebstahl": [
+    "Pickpocketing",
+    "Vol à la tire",
+    "Robar",
+    "Borseggio",
+    "Bater carteiras",
+    "Kradzież kieszonkowa",
+    "Обшаривание карманов"
+  ],
+  "Bezugsquellen konnten nicht ermittelt werden": [
+    "Could not determine sources",
+    "Impossible de déterminer les sources",
+    "No se pudieron determinar las fuentes",
+    "Impossibile determinare le fonti",
+    "Não foi possível determinar as fontes",
+    "Nie udało się ustalić źródeł",
+    "Не удалось определить источники"
+  ],
+  "Performance": [
+    "Performance",
+    "Performances",
+    "Rendimiento",
+    "Prestazioni",
+    "Desempenho",
+    "Wydajność",
+    "Производительность"
+  ],
+  "Weniger Blur- und Hintergrundeffekte; API-Lesecache mit gebündelten Anfragen und Ablaufzeiten.": [
+    "Reduced blur and background effects; API read cache with request coalescing and expiry.",
+    "Effets de flou et de fond réduits ; cache API avec regroupement et expiration des requêtes.",
+    "Menos efectos de desenfoque y fondo; caché de lectura API con agrupación y caducidad.",
+    "Effetti di sfocatura e sfondo ridotti; cache API con richieste aggregate e scadenza.",
+    "Menos efeitos de desfoque e fundo; cache de leitura API com agregação e expiração.",
+    "Mniej efektów rozmycia i tła; pamięć podręczna API z łączeniem żądań i wygasaniem.",
+    "Уменьшены эффекты размытия и фона; кеш API с объединением запросов и сроком действия."
+  ],
+  "Regelmäßige Spielprozessabfragen entfernt; notwendige Sicherheitsprüfungen bleiben erhalten.": [
+    "Removed periodic game process polling; necessary safety checks remain.",
+    "Suppression des vérifications périodiques du jeu ; contrôles de sécurité conservés.",
+    "Eliminadas las consultas periódicas del juego; se mantienen las comprobaciones de seguridad.",
+    "Rimosso il controllo periodico del gioco; mantenuti i controlli di sicurezza.",
+    "Removidas as verificações periódicas do jogo; mantidas as verificações de segurança.",
+    "Usunięto okresowe sprawdzanie gry; zachowano kontrole bezpieczeństwa.",
+    "Удалены периодические проверки процесса игры; необходимые проверки безопасности сохранены."
+  ],
+  "Addon-Updates": [
+    "Addon updates",
+    "Mises à jour des addons",
+    "Actualizaciones de addons",
+    "Aggiornamenti addon",
+    "Atualizações de addons",
+    "Aktualizacje dodatków",
+    "Обновления аддонов"
+  ],
+  "Automatische Updates verwenden stabile Releases und erkennen Versionsnamen mit Profilzusatz.": [
+    "Automatic updates use stable releases and recognize version names with profile suffixes.",
+    "Les mises à jour automatiques utilisent les versions stables et reconnaissent les suffixes de profil.",
+    "Las actualizaciones automáticas usan versiones estables y reconocen sufijos de perfil.",
+    "Gli aggiornamenti automatici usano versioni stabili e riconoscono i suffissi del profilo.",
+    "As atualizações automáticas usam versões estáveis e reconhecem sufixos de perfil.",
+    "Automatyczne aktualizacje używają stabilnych wersji i rozpoznają sufiksy profilu.",
+    "Автообновления используют стабильные версии и распознают суффиксы профиля."
+  ],
+  "Design und Bedienung": [
+    "Design and interaction",
+    "Design et interaction",
+    "Diseño e interacción",
+    "Design e interazione",
+    "Design e interação",
+    "Wygląd i obsługa",
+    "Дизайн и управление"
+  ],
+  "Suchfelder mit einheitlicher einzelner Umrandung.": [
+    "Search fields with a consistent single border.",
+    "Champs de recherche à bordure unique uniforme.",
+    "Campos de búsqueda con un único borde uniforme.",
+    "Campi di ricerca con un unico bordo uniforme.",
+    "Campos de pesquisa com uma única borda uniforme.",
+    "Pola wyszukiwania z jednolitą pojedynczą ramką.",
+    "Поля поиска с единой одинарной рамкой."
+  ],
+  "News-Kacheln und Charakterlisten zeigen den Greifcursor erst beim tatsächlichen Ziehen.": [
+    "News cards and character lists show the grabbing cursor only during actual dragging.",
+    "Les cartes d’actualités et listes de personnages affichent le curseur de saisie uniquement pendant le déplacement.",
+    "Las tarjetas de noticias y listas de personajes muestran el cursor de agarre solo al arrastrar.",
+    "Le schede notizie e gli elenchi personaggi mostrano il cursore di presa solo durante il trascinamento.",
+    "Os cartões de notícias e listas de personagens mostram o cursor de agarrar apenas ao arrastar.",
+    "Karty wiadomości i listy postaci pokazują kursor chwytania tylko podczas przeciągania.",
+    "Карточки новостей и списки персонажей показывают курсор захвата только при перетаскивании."
+  ],
+  "Inventar und Bank mit überarbeiteter Seitennavigation und direkter Seiteneingabe.": [
+    "Inventory and bank with revised pagination and direct page entry.",
+    "Inventaire et banque avec pagination revue et saisie directe de page.",
+    "Inventario y banco con paginación revisada y entrada directa de página.",
+    "Inventario e banca con paginazione rivista e inserimento diretto della pagina.",
+    "Inventário e banco com paginação revista e entrada direta de página.",
+    "Ekwipunek i bank z poprawioną paginacją i bezpośrednim wyborem strony.",
+    "Инвентарь и банк с обновлённой навигацией и прямым вводом страницы."
+  ],
+  "Arsenal und Companion": [
+    "Armory and Companion",
+    "Armurerie et Companion",
+    "Armería y Companion",
+    "Armeria e Companion",
+    "Arsenal e Companion",
+    "Zbrojownia i Companion",
+    "Оружейная и Companion"
+  ],
+  "Erfolgskarten zeigen Erfolgspunkte; vorhandene Erfolgsnamen aus der API werden wiederverwendet.": [
+    "Achievement cards show points; existing achievement names from the API are reused.",
+    "Les cartes de hauts faits affichent les points ; les noms fournis par l’API sont réutilisés.",
+    "Las tarjetas de logros muestran puntos; se reutilizan los nombres de la API.",
+    "Le schede imprese mostrano i punti; i nomi forniti dall’API vengono riutilizzati.",
+    "Os cartões de conquistas mostram pontos; os nomes da API são reutilizados.",
+    "Karty osiągnięć pokazują punkty; nazwy z API są ponownie używane.",
+    "Карточки достижений показывают очки; имена из API используются повторно."
+  ],
+  "Gold und alle Währungen in gleich großen, responsiven Kacheln.": [
+    "Gold and all currencies in equal-sized responsive tiles.",
+    "Or et monnaies dans des tuiles adaptatives de taille identique.",
+    "Oro y monedas en tarjetas adaptables del mismo tamaño.",
+    "Oro e valute in riquadri adattivi di uguale dimensione.",
+    "Ouro e moedas em cartões responsivos de tamanho igual.",
+    "Złoto i waluty w responsywnych kafelkach tej samej wielkości.",
+    "Золото и валюты в адаптивных плитках одинакового размера."
+  ],
+  "Währungen öffnen Wowhead mit externem Linksymbol und Item-Hoverstil; Namenssuche als Fallback.": [
+    "Currencies open Wowhead with an external link icon and item hover styling; name search as fallback.",
+    "Les monnaies ouvrent Wowhead avec une icône de lien externe et le survol des objets ; recherche par nom en secours.",
+    "Las monedas abren Wowhead con icono externo y estilo de objetos; búsqueda por nombre como alternativa.",
+    "Le valute aprono Wowhead con icona esterna e stile degli oggetti; ricerca per nome come alternativa.",
+    "As moedas abrem Wowhead com ícone externo e estilo dos itens; pesquisa por nome como alternativa.",
+    "Waluty otwierają Wowhead z ikoną linku i stylem przedmiotów; awaryjnie wyszukiwanie po nazwie.",
+    "Валюты открывают Wowhead со значком внешней ссылки и стилем предметов; запасной вариант — поиск по имени."
+  ],
+  "Schwierigkeitsfilter und Kampfbezeichnungen überarbeitet; Gateway-Update erforderlich.": [
+    "Revised difficulty filters and fight labels; gateway update required.",
+    "Filtres de difficulté et libellés de combat revus ; mise à jour de la passerelle requise.",
+    "Filtros de dificultad y etiquetas de combate revisados; se requiere actualizar la pasarela.",
+    "Filtri difficoltà ed etichette combattimento rivisti; necessario aggiornare il gateway.",
+    "Filtros de dificuldade e rótulos de combate revistos; atualização do gateway necessária.",
+    "Poprawiono filtry trudności i nazwy walk; wymagana aktualizacja bramy.",
+    "Обновлены фильтры сложности и названия боёв; требуется обновление шлюза."
+  ],
+  "Nicht genügend Speicherplatz": [
+    "Not enough disk space",
+    "Espace disque insuffisant",
+    "Espacio en disco insuficiente",
+    "Spazio su disco insufficiente",
+    "Espaço em disco insuficiente",
+    "Za mało miejsca na dysku",
+    "Недостаточно места на диске"
+  ],
+  "Der Datenträger hat zu wenig freien Speicherplatz.": [
+    "The drive has insufficient free space.",
+    "Le disque manque d’espace libre.",
+    "La unidad no tiene suficiente espacio libre.",
+    "Lo spazio libero sul disco è insufficiente.",
+    "A unidade não tem espaço livre suficiente.",
+    "Na dysku jest za mało wolnego miejsca.",
+    "На диске недостаточно свободного места."
+  ],
+  "Speicherplatz freigeben und erneut versuchen.": [
+    "Free up disk space and try again.",
+    "Libérez de l’espace et réessayez.",
+    "Libera espacio y vuelve a intentarlo.",
+    "Libera spazio e riprova.",
+    "Liberte espaço e tente novamente.",
+    "Zwolnij miejsce i spróbuj ponownie.",
+    "Освободите место и повторите попытку."
+  ],
+  "Speicherplatzprüfung, Wiederherstellung und Fehlerprotokoll verbessert.": [
+    "Improved disk space checks, recovery and error logging.",
+    "Vérification de l’espace disque, récupération et journal des erreurs améliorés.",
+    "Mejoras en la comprobación de espacio, recuperación y registro de errores.",
+    "Controllo dello spazio, ripristino e registro errori migliorati.",
+    "Verificação de espaço, recuperação e registo de erros melhorados.",
+    "Ulepszono kontrolę miejsca, odzyskiwanie i dziennik błędów.",
+    "Улучшены проверка места, восстановление и журнал ошибок."
+  ],
+  "Kompakte Seitennavigation und einheitlicher Gear-Stil für Items, Bank, Inventar, Währungen, Raid und Mythic+. Gold ist nicht anklickbar.": [
+    "Compact pagination and consistent gear styling for items, bank, inventory, currencies, raids and Mythic+. Gold is not clickable.",
+    "Pagination compacte et style uniforme pour objets, banque, inventaire, monnaies, raids et Mythic+. L’or n’est pas cliquable.",
+    "Paginación compacta y estilo uniforme para objetos, banco, inventario, monedas, bandas y Míticas+. El oro no es pulsable.",
+    "Paginazione compatta e stile uniforme per oggetti, banca, inventario, valute, incursioni e Mitiche+. L’oro non è cliccabile.",
+    "Paginação compacta e estilo uniforme para itens, banco, inventário, moedas, raides e Mythic+. O ouro não é clicável.",
+    "Kompaktowa paginacja i spójny styl przedmiotów, banku, ekwipunku, walut, rajdów i Mythic+. Złoto nie jest klikalne.",
+    "Компактная пагинация и единый стиль предметов, банка, инвентаря, валют, рейдов и Mythic+. Золото не кликабельно."
+  ],
+  "Zentraler ItemResolver mit Wowhead-Tooltips, Icons, Qualitätsfarben und Blizzard-Fallback; Trinket-Tooltips erweitert.": [
+    "Central item resolver with Wowhead tooltips, icons, quality colors and Blizzard fallback; expanded trinket tooltips.",
+    "Résolveur central avec infobulles Wowhead, icônes, couleurs de qualité et secours Blizzard ; infobulles de bijoux enrichies.",
+    "Resolución central de objetos con descripciones de Wowhead, iconos, colores de calidad y respaldo de Blizzard; abalorios ampliados.",
+    "Risoluzione centralizzata con tooltip Wowhead, icone, colori di qualità e fallback Blizzard; tooltip dei monili ampliati.",
+    "Resolução central de itens com dicas Wowhead, ícones, cores de qualidade e alternativa Blizzard; dicas de berloques ampliadas.",
+    "Centralny resolver przedmiotów z opisami Wowhead, ikonami, kolorami jakości i rezerwowym źródłem Blizzard; rozszerzone opisy trinketów.",
+    "Единый обработчик предметов с подсказками Wowhead, значками, цветами качества и резервом Blizzard; расширены подсказки аксессуаров."
+  ],
+  "Raid-Schwierigkeit in der oberen Leiste; Dauer und Datum zum besten Parse; Kampfverlauf scrollt mit der Seite.": [
+    "Raid difficulty in the top bar; duration and date for the best parse; fight history scrolls with the page.",
+    "Difficulté du raid dans la barre supérieure ; durée et date du meilleur parse ; historique défilant avec la page.",
+    "Dificultad de banda en la barra superior; duración y fecha del mejor parse; historial integrado en el desplazamiento de la página.",
+    "Difficoltà raid nella barra superiore; durata e data del miglior parse; cronologia scorre con la pagina.",
+    "Dificuldade de raide na barra superior; duração e data do melhor parse; histórico acompanha a rolagem da página.",
+    "Poziom trudności rajdu na górnym pasku; czas i data najlepszego parse; historia przewija się ze stroną.",
+    "Сложность рейда на верхней панели; длительность и дата лучшего парса; история боёв прокручивается вместе со страницей."
+  ],
+  "Mythic+-Gruppenkarten vereinfacht, Dialoghöhe dynamisch; Charaktersuche in Mythic+ und Warcraft Logs per Enter.": [
+    "Simplified Mythic+ group cards, dynamic dialog height; Enter submits character search in Mythic+ and Warcraft Logs.",
+    "Cartes de groupe Mythic+ simplifiées, hauteur dynamique ; recherche de personnage par Entrée dans Mythic+ et Warcraft Logs.",
+    "Tarjetas de grupo Míticas+ simplificadas, altura dinámica; búsqueda de personaje con Intro en Míticas+ y Warcraft Logs.",
+    "Schede gruppo Mitiche+ semplificate, altezza dinamica; ricerca personaggio con Invio in Mitiche+ e Warcraft Logs.",
+    "Cartões de grupo Mythic+ simplificados, altura dinâmica; pesquisa de personagem com Enter em Mythic+ e Warcraft Logs.",
+    "Uproszczone karty grup Mythic+, dynamiczna wysokość; wyszukiwanie postaci klawiszem Enter w Mythic+ i Warcraft Logs.",
+    "Упрощены карточки группы Mythic+, динамическая высота окна; поиск персонажа по Enter в Mythic+ и Warcraft Logs."
+  ],
+  "Itemvarianten und Bonus-IDs sind nicht vollständig aufgelöst; Gegenstandsstufen, Farben, Icons und Tooltips können weiterhin abweichen.": [
+    "Item variants and bonus IDs are not fully resolved; item levels, colors, icons and tooltips may still differ.",
+    "Les variantes et identifiants bonus ne sont pas entièrement résolus ; niveaux, couleurs, icônes et infobulles peuvent différer.",
+    "Las variantes y los ID de bonus no se resuelven por completo; niveles, colores, iconos y descripciones pueden diferir.",
+    "Varianti e ID bonus non completamente risolti; livelli, colori, icone e tooltip possono differire.",
+    "Variantes e IDs de bónus não são totalmente resolvidos; níveis, cores, ícones e dicas podem divergir.",
+    "Warianty i identyfikatory bonusów nie są w pełni rozpoznawane; poziomy, kolory, ikony i opisy mogą się różnić.",
+    "Варианты и ID бонусов определяются не полностью; уровни, цвета, значки и подсказки могут различаться."
+  ],
+  "Raid-Bestparse, Seitennavigation und Speicherplatz-Wiederherstellung sind im Windows-Client noch nicht abschließend getestet.": [
+    "Raid best parse, pagination and disk-space recovery still require final Windows client tests.",
+    "Le meilleur parse, la pagination et la récupération après manque d’espace restent à tester sous Windows.",
+    "El mejor parse, la paginación y la recuperación por falta de espacio aún requieren pruebas en Windows.",
+    "Miglior parse, paginazione e ripristino per spazio insufficiente ancora da verificare su Windows.",
+    "Melhor parse, paginação e recuperação por falta de espaço ainda precisam de testes no Windows.",
+    "Najlepszy parse, paginacja i odzyskiwanie przy braku miejsca wymagają testów w Windows.",
+    "Лучший парс, пагинация и восстановление при нехватке места требуют проверки в Windows."
+  ],
+  "WowUp und Wago benötigen konfigurierte Download-URLs; keine automatische API-Auflösung vorhanden.": [
+    "WowUp and Wago require configured download URLs; automatic API resolution is unavailable.",
+    "WowUp et Wago nécessitent des URL configurées ; aucune résolution automatique par API.",
+    "WowUp y Wago requieren URL configuradas; no hay resolución automática por API.",
+    "WowUp e Wago richiedono URL configurati; risoluzione API automatica non disponibile.",
+    "WowUp e Wago exigem URLs configurados; não há resolução automática por API.",
+    "WowUp i Wago wymagają skonfigurowanych URL; brak automatycznego rozpoznawania przez API.",
+    "WowUp и Wago требуют настроенных URL; автоматическое разрешение через API отсутствует."
+  ],
+  "Inventar, Bank und Währungen werden auch bei geschlossenem WoW aus lokalen Spielständen synchronisiert.": [
+    "Inventory, bank and currencies sync from local saves even when WoW is closed.",
+    "Inventaire, banque et monnaies synchronisés depuis les sauvegardes locales même lorsque WoW est fermé.",
+    "Inventario, banco y monedas se sincronizan desde archivos locales incluso con WoW cerrado.",
+    "Inventario, banca e valute si sincronizzano dai salvataggi locali anche a WoW chiuso.",
+    "Inventário, banco e moedas sincronizados a partir dos dados locais mesmo com WoW fechado.",
+    "Ekwipunek, bank i waluty są synchronizowane z lokalnych zapisów nawet po zamknięciu WoW.",
+    "Инвентарь, банк и валюты синхронизируются из локальных сохранений даже при закрытой WoW."
+  ],
+  "Abgeschlossen": [
+    "Completed",
+    "Terminé",
+    "Completado",
+    "Completato",
+    "Concluído",
+    "Zakończono",
+    "Завершено"
+  ],
+  "Addon-Download": [
+    "Addon download",
+    "Téléchargement d’addon",
+    "Descarga de addon",
+    "Download addon",
+    "Transferência de addon",
+    "Pobieranie dodatku",
+    "Загрузка аддона"
+  ],
+  "Downloads ausstehend": [
+    "Pending downloads",
+    "Téléchargements en attente",
+    "Descargas pendientes",
+    "Download in attesa",
+    "Transferências pendentes",
+    "Oczekujące pobrania",
+    "Ожидающие загрузки"
+  ],
+  "Deinstallieren": [
+    "Uninstall",
+    "Désinstaller",
+    "Desinstalar",
+    "Disinstalla",
+    "Desinstalar",
+    "Odinstaluj",
+    "Удалить"
+  ],
+  "Ausgewählte löschen": [
+    "Delete selected",
+    "Supprimer la sélection",
+    "Eliminar selección",
+    "Elimina selezionati",
+    "Eliminar selecionados",
+    "Usuń zaznaczone",
+    "Удалить выбранное"
+  ],
+  "Datum": [
+    "Date",
+    "Date",
+    "Fecha",
+    "Data",
+    "Data",
+    "Data",
+    "Дата"
+  ],
+  "Quelle": [
+    "Source",
+    "Source",
+    "Fuente",
+    "Fonte",
+    "Fonte",
+    "Źródło",
+    "Источник"
+  ],
+  "Dateigröße": [
+    "File size",
+    "Taille du fichier",
+    "Tamaño del archivo",
+    "Dimensione file",
+    "Tamanho do ficheiro",
+    "Rozmiar pliku",
+    "Размер файла"
+  ],
+  "Downloadquelle": [
+    "Download source",
+    "Source du téléchargement",
+    "Fuente de descarga",
+    "Fonte del download",
+    "Origem da transferência",
+    "Źródło pobierania",
+    "Источник загрузки"
+  ],
+  "Aktuell:": [
+    "Current:",
+    "Actuel :",
+    "Actual:",
+    "Attuale:",
+    "Atual:",
+    "Obecnie:",
+    "Текущая:"
+  ],
+  "Warteschlange:": [
+    "Queue:",
+    "File d’attente :",
+    "Cola:",
+    "Coda:",
+    "Fila:",
+    "Kolejka:",
+    "Очередь:"
+  ],
+  "Keine aktiven oder ausstehenden Downloads.": [
+    "No active or pending downloads.",
+    "Aucun téléchargement actif ou en attente.",
+    "No hay descargas activas ni pendientes.",
+    "Nessun download attivo o in attesa.",
+    "Sem transferências ativas ou pendentes.",
+    "Brak aktywnych lub oczekujących pobrań.",
+    "Нет активных или ожидающих загрузок."
+  ],
+  "Keine abgeschlossenen Installationen.": [
+    "No completed installations.",
+    "Aucune installation terminée.",
+    "No hay instalaciones completadas.",
+    "Nessuna installazione completata.",
+    "Sem instalações concluídas.",
+    "Brak zakończonych instalacji.",
+    "Нет завершённых установок."
+  ],
+  "Installationsverlauf": [
+    "Installation history",
+    "Historique des installations",
+    "Historial de instalaciones",
+    "Cronologia installazioni",
+    "Histórico de instalações",
+    "Historia instalacji",
+    "История установок"
+  ],
+  "Fehlgeschlagen": [
+    "Failed",
+    "Échec",
+    "Fallido",
+    "Non riuscito",
+    "Falhou",
+    "Niepowodzenie",
+    "Ошибка"
+  ],
+  "Version": [
+    "Version",
+    "Version",
+    "Versión",
+    "Versione",
+    "Versão",
+    "Wersja",
+    "Версия"
+  ],
+  "Bekannte Einschränkungen": [
+    "Known limitations",
+    "Limitations connues",
+    "Limitaciones conocidas",
+    "Limitazioni note",
+    "Limitações conhecidas",
+    "Znane ograniczenia",
+    "Известные ограничения"
+  ],
+  "Changelog": [
+    "Changelog",
+    "Journal des modifications",
+    "Registro de cambios",
+    "Registro modifiche",
+    "Registo de alterações",
+    "Lista zmian",
+    "Список изменений"
+  ],
+  "Known Issues": [
+    "Known issues",
+    "Problèmes connus",
+    "Problemas conocidos",
+    "Problemi noti",
+    "Problemas conhecidos",
+    "Znane problemy",
+    "Известные проблемы"
+  ],
+  "Vollständigen Changelog anzeigen": [
+    "Show full changelog",
+    "Afficher tout le journal",
+    "Mostrar todos los cambios",
+    "Mostra tutte le modifiche",
+    "Mostrar todas as alterações",
+    "Pokaż pełną listę zmian",
+    "Показать все изменения"
+  ],
+  "Ordner auswählen": [
+    "Select folder",
+    "Choisir un dossier",
+    "Seleccionar carpeta",
+    "Seleziona cartella",
+    "Selecionar pasta",
+    "Wybierz folder",
+    "Выбрать папку"
+  ],
+  "Erneut suchen": [
+    "Search again",
+    "Relancer la recherche",
+    "Buscar de nuevo",
+    "Cerca di nuovo",
+    "Pesquisar novamente",
+    "Szukaj ponownie",
+    "Повторить поиск"
+  ],
+  "Später einrichten": [
+    "Set up later",
+    "Configurer plus tard",
+    "Configurar más tarde",
+    "Configura più tardi",
+    "Configurar mais tarde",
+    "Skonfiguruj później",
+    "Настроить позже"
+  ],
+  "Alle Updaten": [
+    "Update all",
+    "Tout mettre à jour",
+    "Actualizar todo",
+    "Aggiorna tutto",
+    "Atualizar tudo",
+    "Aktualizuj wszystko",
+    "Обновить всё"
+  ],
+  "Alle updaten": [
+    "Update all",
+    "Tout mettre à jour",
+    "Actualizar todo",
+    "Aggiorna tutto",
+    "Atualizar tudo",
+    "Aktualizuj wszystko",
+    "Обновить всё"
+  ],
+  "Keine bekannten Updates.": [
+    "No known updates.",
+    "Aucune mise à jour connue.",
+    "No hay actualizaciones conocidas.",
+    "Nessun aggiornamento noto.",
+    "Sem atualizações conhecidas.",
+    "Brak znanych aktualizacji.",
+    "Нет известных обновлений."
+  ],
+  "Benachrichtigungen": [
+    "Notifications",
+    "Notifications",
+    "Notificaciones",
+    "Notifiche",
+    "Notificações",
+    "Powiadomienia",
+    "Уведомления"
+  ],
+  "Mehr Infos im Log": [
+    "More details in log",
+    "Plus de détails dans le journal",
+    "Más detalles en el registro",
+    "Altri dettagli nel log",
+    "Mais detalhes no registo",
+    "Więcej informacji w dzienniku",
+    "Подробнее в журнале"
+  ],
+  "Einstellungen suchen": [
+    "Search settings",
+    "Rechercher des paramètres",
+    "Buscar ajustes",
+    "Cerca impostazioni",
+    "Pesquisar definições",
+    "Szukaj ustawień",
+    "Поиск настроек"
+  ],
+  "Einstellungsbereiche": [
+    "Settings sections",
+    "Sections des paramètres",
+    "Secciones de ajustes",
+    "Sezioni impostazioni",
+    "Secções de definições",
+    "Sekcje ustawień",
+    "Разделы настроек"
+  ],
+  "Versionshistorie und Änderungen.": [
+    "Version history and changes.",
+    "Historique des versions et modifications.",
+    "Historial de versiones y cambios.",
+    "Cronologia versioni e modifiche.",
+    "Histórico de versões e alterações.",
+    "Historia wersji i zmian.",
+    "История версий и изменений."
+  ],
+  "Bekannte Fehler und Einschränkungen.": [
+    "Known bugs and limitations.",
+    "Erreurs et limitations connues.",
+    "Errores y limitaciones conocidos.",
+    "Errori e limitazioni noti.",
+    "Erros e limitações conhecidos.",
+    "Znane błędy i ograniczenia.",
+    "Известные ошибки и ограничения."
+  ],
+  "Spiel über Battle.net starten": [
+    "Launch game via Battle.net",
+    "Lancer le jeu via Battle.net",
+    "Iniciar juego mediante Battle.net",
+    "Avvia gioco tramite Battle.net",
+    "Iniciar jogo via Battle.net",
+    "Uruchom grę przez Battle.net",
+    "Запустить игру через Battle.net"
+  ],
+  "Spielinstallationen": [
+    "Game installations",
+    "Installations du jeu",
+    "Instalaciones del juego",
+    "Installazioni del gioco",
+    "Instalações do jogo",
+    "Instalacje gry",
+    "Установки игры"
+  ],
+  "Automatisch nach Updates suchen": [
+    "Check for updates automatically",
+    "Rechercher automatiquement les mises à jour",
+    "Buscar actualizaciones automáticamente",
+    "Cerca aggiornamenti automaticamente",
+    "Procurar atualizações automaticamente",
+    "Automatycznie sprawdzaj aktualizacje",
+    "Автоматически проверять обновления"
+  ],
+  "Löschen bestätigen": [
+    "Confirm deletion",
+    "Confirmer la suppression",
+    "Confirmar eliminación",
+    "Conferma eliminazione",
+    "Confirmar eliminação",
+    "Potwierdź usunięcie",
+    "Подтвердить удаление"
+  ],
+  "Standard-Downloadordner": [
+    "Default download folder",
+    "Dossier de téléchargement par défaut",
+    "Carpeta de descarga predeterminada",
+    "Cartella di download predefinita",
+    "Pasta de transferências predefinida",
+    "Domyślny folder pobierania",
+    "Папка загрузок по умолчанию"
+  ],
+  "Suchcache leeren": [
+    "Clear search cache",
+    "Vider le cache de recherche",
+    "Borrar caché de búsqueda",
+    "Svuota cache di ricerca",
+    "Limpar cache de pesquisa",
+    "Wyczyść pamięć wyszukiwania",
+    "Очистить кэш поиска"
+  ],
+  "Versionen suchen": [
+    "Search versions",
+    "Rechercher des versions",
+    "Buscar versiones",
+    "Cerca versioni",
+    "Pesquisar versões",
+    "Szukaj wersji",
+    "Поиск версий"
+  ],
+  "Keine passenden Versionen.": [
+    "No matching versions.",
+    "Aucune version correspondante.",
+    "No hay versiones coincidentes.",
+    "Nessuna versione corrispondente.",
+    "Sem versões correspondentes.",
+    "Brak pasujących wersji.",
+    "Нет подходящих версий."
+  ],
+  "Log-Kategorien": [
+    "Log categories",
+    "Catégories du journal",
+    "Categorías del registro",
+    "Categorie log",
+    "Categorias do registo",
+    "Kategorie dziennika",
+    "Категории журнала"
+  ],
+  "Logs durchsuchen": [
+    "Search logs",
+    "Rechercher dans les journaux",
+    "Buscar en registros",
+    "Cerca nei log",
+    "Pesquisar registos",
+    "Przeszukaj dzienniki",
+    "Поиск по журналам"
+  ],
+  "Spielprofil": [
+    "Game profile",
+    "Profil de jeu",
+    "Perfil de juego",
+    "Profilo di gioco",
+    "Perfil de jogo",
+    "Profil gry",
+    "Игровой профиль"
+  ],
+  "Technische Details": [
+    "Technical details",
+    "Détails techniques",
+    "Detalles técnicos",
+    "Dettagli tecnici",
+    "Detalhes técnicos",
+    "Szczegóły techniczne",
+    "Технические сведения"
+  ],
+  "Was du tun kannst:": [
+    "What you can do:",
+    "Ce que vous pouvez faire :",
+    "Qué puedes hacer:",
+    "Cosa puoi fare:",
+    "O que pode fazer:",
+    "Co możesz zrobić:",
+    "Что можно сделать:"
+  ],
+  "Exaktes Datum": [
+    "Exact date",
+    "Date exacte",
+    "Fecha exacta",
+    "Data esatta",
+    "Data exata",
+    "Dokładna data",
+    "Точная дата"
+  ],
+  "Alle Daten": [
+    "All dates",
+    "Toutes les dates",
+    "Todas las fechas",
+    "Tutte le date",
+    "Todas as datas",
+    "Wszystkie daty",
+    "Все даты"
+  ],
+  "Letzte 60 Tage": [
+    "Last 60 days",
+    "60 derniers jours",
+    "Últimos 60 días",
+    "Ultimi 60 giorni",
+    "Últimos 60 dias",
+    "Ostatnie 60 dni",
+    "Последние 60 дней"
+  ],
+  "Letzte 90 Tage": [
+    "Last 90 days",
+    "90 derniers jours",
+    "Últimos 90 días",
+    "Ultimi 90 giorni",
+    "Últimos 90 dias",
+    "Ostatnie 90 dni",
+    "Последние 90 дней"
+  ],
+  "Zeitraum wählen": [
+    "Select date range",
+    "Choisir la période",
+    "Elegir período",
+    "Seleziona periodo",
+    "Selecionar período",
+    "Wybierz okres",
+    "Выбрать период"
+  ],
+  "Sortierung": [
+    "Sort order",
+    "Tri",
+    "Orden",
+    "Ordinamento",
+    "Ordenação",
+    "Sortowanie",
+    "Сортировка"
+  ],
+  "Neueste zuerst": [
+    "Newest first",
+    "Plus récents d’abord",
+    "Más recientes primero",
+    "Più recenti prima",
+    "Mais recentes primeiro",
+    "Najnowsze najpierw",
+    "Сначала новые"
+  ],
+  "Älteste zuerst": [
+    "Oldest first",
+    "Plus anciens d’abord",
+    "Más antiguos primero",
+    "Meno recenti prima",
+    "Mais antigos primeiro",
+    "Najstarsze najpierw",
+    "Сначала старые"
+  ],
+  "Wichtige Meldungen": [
+    "Featured news",
+    "Actualités importantes",
+    "Noticias destacadas",
+    "Notizie in evidenza",
+    "Notícias em destaque",
+    "Ważne wiadomości",
+    "Главные новости"
+  ],
+  "Vorherige wichtige Meldungen": [
+    "Previous featured news",
+    "Actualités importantes précédentes",
+    "Noticias destacadas anteriores",
+    "Notizie precedenti",
+    "Notícias anteriores",
+    "Poprzednie ważne wiadomości",
+    "Предыдущие главные новости"
+  ],
+  "Nächste wichtige Meldungen": [
+    "Next featured news",
+    "Actualités importantes suivantes",
+    "Noticias destacadas siguientes",
+    "Notizie successive",
+    "Próximas notícias",
+    "Następne ważne wiadomości",
+    "Следующие главные новости"
+  ],
+  "Neuigkeiten suchen": [
+    "Search news",
+    "Rechercher des actualités",
+    "Buscar noticias",
+    "Cerca notizie",
+    "Pesquisar notícias",
+    "Szukaj wiadomości",
+    "Поиск новостей"
+  ],
+  "Neuigkeiten werden geladen…": [
+    "Loading news…",
+    "Chargement des actualités…",
+    "Cargando noticias…",
+    "Caricamento notizie…",
+    "A carregar notícias…",
+    "Ładowanie wiadomości…",
+    "Загрузка новостей…"
+  ],
+  "Keine passenden Neuigkeiten verfügbar.": [
+    "No matching news available.",
+    "Aucune actualité correspondante.",
+    "No hay noticias coincidentes.",
+    "Nessuna notizia corrispondente.",
+    "Sem notícias correspondentes.",
+    "Brak pasujących wiadomości.",
+    "Нет подходящих новостей."
+  ],
+  "Unbekannt": [
+    "Unknown",
+    "Inconnu",
+    "Desconocido",
+    "Sconosciuto",
+    "Desconhecido",
+    "Nieznane",
+    "Неизвестно"
+  ],
+  "Stufe": [
+    "Level",
+    "Niveau",
+    "Nivel",
+    "Livello",
+    "Nível",
+    "Poziom",
+    "Уровень"
+  ],
+  "Treffer": [
+    "Results",
+    "Résultats",
+    "Resultados",
+    "Risultati",
+    "Resultados",
+    "Wyniki",
+    "Результаты"
+  ],
+  "Lokalisierung": [
+    "Localization",
+    "Localisation",
+    "Localización",
+    "Localizzazione",
+    "Localização",
+    "Lokalizacja",
+    "Локализация"
+  ],
+  "Übersetzungen und Sprach-Fallbacks verbessert.": [
+    "Improved translations and language fallbacks.",
+    "Traductions et langues de secours améliorées.",
+    "Traducciones y alternativas de idioma mejoradas.",
+    "Traduzioni e lingue di riserva migliorate.",
+    "Traduções e alternativas de idioma melhoradas.",
+    "Ulepszono tłumaczenia i języki zastępcze.",
+    "Улучшены переводы и резервные языки."
+  ],
+  "Neu in Version": [
+    "New in version",
+    "Nouveautés de la version",
+    "Novedades de la versión",
+    "Novità della versione",
+    "Novidades da versão",
+    "Nowości w wersji",
+    "Новое в версии"
+  ],
+  "Einstellungen suchen…": [
+    "Search settings…",
+    "Rechercher des paramètres…",
+    "Buscar ajustes…",
+    "Cerca impostazioni…",
+    "Pesquisar definições…",
+    "Szukaj ustawień…",
+    "Поиск настроек…"
+  ],
+  "Neuigkeiten suchen…": [
+    "Search news…",
+    "Rechercher des actualités…",
+    "Buscar noticias…",
+    "Cerca notizie…",
+    "Pesquisar notícias…",
+    "Szukaj wiadomości…",
+    "Поиск новостей…"
+  ],
+  "Neuigkeiten": [
+    "News",
+    "Actualités",
+    "Noticias",
+    "Notizie",
+    "Notícias",
+    "Aktualności",
+    "Новости"
+  ],
+  "Allgemeines": [
+    "General",
+    "Général",
+    "General",
+    "Generale",
+    "Geral",
+    "Ogólne",
+    "Общие"
+  ],
+  "Kampf & Klassen": [
+    "Combat & classes",
+    "Combat et classes",
+    "Combate y clases",
+    "Combattimento e classi",
+    "Combate e classes",
+    "Walka i klasy",
+    "Бой и классы"
+  ],
+  "Wirtschaft & Berufe": [
+    "Economy & professions",
+    "Économie et métiers",
+    "Economía y profesiones",
+    "Economia e professioni",
+    "Economia e profissões",
+    "Ekonomia i profesje",
+    "Экономика и профессии"
+  ],
+  "Quests & Welt": [
+    "Quests & world",
+    "Quêtes et monde",
+    "Misiones y mundo",
+    "Missioni e mondo",
+    "Missões e mundo",
+    "Zadania i świat",
+    "Задания и мир"
+  ],
+  "Interface & Kommunikation": [
+    "Interface & communication",
+    "Interface et communication",
+    "Interfaz y comunicación",
+    "Interfaccia e comunicazione",
+    "Interface e comunicação",
+    "Interfejs i komunikacja",
+    "Интерфейс и общение"
+  ],
+  "Weitere Kategorien": [
+    "Other categories",
+    "Autres catégories",
+    "Otras categorías",
+    "Altre categorie",
+    "Outras categorias",
+    "Inne kategorie",
+    "Другие категории"
+  ],
+  "Kategorie": [
+    "Category",
+    "Catégorie",
+    "Categoría",
+    "Categoria",
+    "Categoria",
+    "Kategoria",
+    "Категория"
+  ],
+  "Kategorien": [
+    "Categories",
+    "Catégories",
+    "Categorías",
+    "Categorie",
+    "Categorias",
+    "Kategorie",
+    "Категории"
+  ],
+  "Installierte Addons ausblenden": [
+    "Hide installed addons",
+    "Masquer les addons installés",
+    "Ocultar addons instalados",
+    "Nascondi addon installati",
+    "Ocultar addons instalados",
+    "Ukryj zainstalowane dodatki",
+    "Скрыть установленные аддоны"
+  ],
+  "Guides & Tipps": [
+    "Guides & tips",
+    "Guides et conseils",
+    "Guías y consejos",
+    "Guide e consigli",
+    "Guias e dicas",
+    "Poradniki i wskazówki",
+    "Гайды и советы"
+  ],
+  "Events & Belohnungen": [
+    "Events & rewards",
+    "Événements et récompenses",
+    "Eventos y recompensas",
+    "Eventi e ricompense",
+    "Eventos e recompensas",
+    "Wydarzenia i nagrody",
+    "События и награды"
+  ],
+  "Kategorie-Dropdown korrigiert.": [
+    "Fixed category dropdown.",
+    "Menu des catégories corrigé.",
+    "Menú de categorías corregido.",
+    "Menu categorie corretto.",
+    "Menu de categorias corrigido.",
+    "Naprawiono menu kategorii.",
+    "Исправлено меню категорий."
+  ],
+  "Sprachabhängiger Nachrichtenabruf verbessert.": [
+    "Improved language-aware news loading.",
+    "Chargement des actualités par langue amélioré.",
+    "Mejorada la carga de noticias por idioma.",
+    "Caricamento notizie per lingua migliorato.",
+    "Carregamento de notícias por idioma melhorado.",
+    "Ulepszono pobieranie wiadomości według języka.",
+    "Улучшена загрузка новостей по языку."
+  ],
+  "Erfolgspunkte aus Charakterkopf entfernt.": [
+    "Removed achievement points from character header.",
+    "Points de hauts faits retirés de l’en-tête.",
+    "Puntos de logros eliminados de la cabecera.",
+    "Punti impresa rimossi dall’intestazione.",
+    "Pontos de conquistas removidos do cabeçalho.",
+    "Usunięto punkty osiągnięć z nagłówka.",
+    "Очки достижений убраны из заголовка."
+  ],
+  "Kalenderduplikate zusammengeführt.": [
+    "Merged duplicate calendar events.",
+    "Événements en double fusionnés.",
+    "Eventos duplicados combinados.",
+    "Eventi duplicati uniti.",
+    "Eventos duplicados mesclados.",
+    "Scalono powielone wydarzenia.",
+    "Объединены дубликаты событий."
+  ],
+  "Nicht angegeben": [
+    "Not available",
+    "Non renseigné",
+    "No indicado",
+    "Non indicato",
+    "Não informado",
+    "Nie podano",
+    "Не указано"
+  ],
+  "Aktualisiert": [
+    "Updated",
+    "Mis à jour",
+    "Actualizado",
+    "Aggiornato",
+    "Atualizado",
+    "Zaktualizowano",
+    "Обновлено"
+  ],
+  "Artikel wird geladen…": [
+    "Loading article…",
+    "Chargement de l’article…",
+    "Cargando artículo…",
+    "Caricamento articolo…",
+    "Carregando artigo…",
+    "Ładowanie artykułu…",
+    "Загрузка статьи…"
+  ],
+  "Nur die verfügbare Feed-Vorschau wird angezeigt.": [
+    "Only the available feed preview is shown.",
+    "Seul l’aperçu du flux est affiché.",
+    "Solo se muestra la vista previa del canal.",
+    "Viene mostrata solo l’anteprima del feed.",
+    "Apenas a prévia do feed é exibida.",
+    "Wyświetlany jest tylko podgląd kanału.",
+    "Показан только предварительный просмотр ленты."
+  ],
+  "Nachrichtensprachen und Artikel-Fehlerdiagnose verbessert.": [
+    "Improved news languages and article diagnostics.",
+    "Langues des actualités et diagnostic des articles améliorés.",
+    "Mejorados los idiomas de noticias y el diagnóstico de artículos.",
+    "Migliorate le lingue delle notizie e la diagnostica degli articoli.",
+    "Melhorados os idiomas das notícias e o diagnóstico dos artigos.",
+    "Ulepszono języki aktualności i diagnostykę artykułów.",
+    "Улучшены языки новостей и диагностика статей."
+  ],
+  "Wowhead-Artikellinks und Volltextabruf an die Sprache des Nachrichtenfeeds angepasst.": [
+    "Wowhead article links and full-text retrieval now follow the news feed language.",
+    "Les liens et la récupération du texte intégral de Wowhead suivent désormais la langue du flux.",
+    "Los enlaces y la obtención del texto completo de Wowhead siguen el idioma del canal de noticias.",
+    "I link e il recupero del testo completo di Wowhead seguono la lingua del feed.",
+    "Os links e a obtenção do texto integral do Wowhead seguem o idioma do feed.",
+    "Linki i pobieranie pełnych artykułów Wowhead uwzględniają język kanału wiadomości.",
+    "Ссылки и загрузка полного текста Wowhead теперь учитывают язык новостной ленты."
+  ],
+  "Bevorstehende Termine": [
+    "Upcoming events",
+    "Événements à venir",
+    "Próximos eventos",
+    "Eventi in programma",
+    "Próximos eventos",
+    "Nadchodzące wydarzenia",
+    "Предстоящие события"
+  ],
+  "Kalenderkategorie „WoW-Events“ in „Bevorstehende Termine“ umbenannt.": [
+    "Renamed the calendar category “WoW events” to “Upcoming events”.",
+    "Catégorie du calendrier « Événements WoW » renommée « Événements à venir ».",
+    "La categoría del calendario «Eventos de WoW» ahora se llama «Próximos eventos».",
+    "Categoria del calendario «Eventi WoW» rinominata «Eventi in programma».",
+    "Categoria do calendário «Eventos WoW» renomeada para «Próximos eventos».",
+    "Zmieniono nazwę kategorii kalendarza „Wydarzenia WoW” na „Nadchodzące wydarzenia”.",
+    "Категория календаря «События WoW» переименована в «Предстоящие события»."
+  ],
+  "Von automatischen und Sammelupdates ausschließen": [
+    "Exclude from automatic and bulk updates",
+    "Exclure des mises à jour automatiques et groupées",
+    "Excluir de las actualizaciones automáticas y en bloque",
+    "Escludi dagli aggiornamenti automatici e di gruppo",
+    "Excluir das atualizações automáticas e em lote",
+    "Wyklucz z aktualizacji automatycznych i zbiorczych",
+    "Исключить из автоматических и массовых обновлений"
+  ],
+  "Automatische und Sammelupdates wieder zulassen": [
+    "Allow automatic and bulk updates again",
+    "Réautoriser les mises à jour automatiques et groupées",
+    "Volver a permitir actualizaciones automáticas y en bloque",
+    "Riattiva gli aggiornamenti automatici e di gruppo",
+    "Permitir novamente atualizações automáticas e em lote",
+    "Ponownie zezwól na aktualizacje automatyczne i zbiorcze",
+    "Снова разрешить автоматические и массовые обновления"
+  ]
+}

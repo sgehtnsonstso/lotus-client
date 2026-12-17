@@ -1,0 +1,85 @@
+/* Single final selection rule, shared by every page and portal.
+   :is specificity deliberately exceeds legacy important control rules. */
+:root { --selection-fill: #bba8ed26; --selection-edge: #bba8ed88; }
+:root[data-theme=light] { --selection-fill: #7055a31a; --selection-edge: #7055a3; }
+:root[data-theme=azeroth] { --selection-fill: #50391f; --selection-edge: #b88a49; }
+:root body #root :is(button,[role=button],[role=tab]):is(.active,.selected,.chosen,.guide-active,[aria-pressed=true],[aria-selected=true],[aria-current=page]):not(.tal-node,.inspect-node,.toggle-control,.danger,.theme-preview,.character-roster-card button),
+:root body :is(.lotus-floating-dropdown,.modal-backdrop,.detail-backdrop) button:is(.active,.selected,.chosen,.guide-active,[aria-pressed=true],[aria-selected=true]):not(.tal-node,.inspect-node,.toggle-control,.danger,.theme-preview) {
+  background: var(--selection-fill) !important;
+  border-color: var(--selection-edge) !important;
+  box-shadow: inset 0 0 0 1px var(--selection-edge) !important;
+  color: var(--text, inherit) !important;
+  opacity: 1;
+}
+/* Icon-only view controls have a zero-width legacy border; inset ring works too. */
+:root body #root .view-toggle button:is(.selected,[aria-pressed=true]) { border-radius: var(--ui-control-radius) !important; }
+/* Theme previews retain their swatch colors. */
+:root body #root button.theme-preview[aria-pressed=true] { outline: 1px solid var(--selection-edge); }
+:root body #root .category-options label:has(input:checked) { background:var(--selection-fill)!important; box-shadow:inset 0 0 0 1px var(--selection-edge)!important; border-radius:10px; }
+:root body #root .character-roster-card:has(>button[aria-pressed=true]) { background:var(--selection-fill)!important; border-color:var(--selection-edge)!important; }
+
+/* Favorites are one split pill, never two nested pills. */
+:root body #root .app-shell .armory-favorite { display:inline-flex; align-items:stretch; gap:0; border:1px solid var(--pill-edge); border-radius:999px; overflow:hidden; background:var(--pill-surface); }
+:root body #root .app-shell .armory-favorite > button { border:0!important; border-radius:0!important; box-shadow:none!important; background:transparent!important; min-height:38px; margin:0; }
+:root body #root .app-shell .armory-favorite > .armory-favorite-remove { border-left:1px solid var(--pill-edge)!important; width:38px; padding:0; justify-content:center; }
+:root body #root .app-shell .armory-favorite > button:hover { background:var(--hover-surface)!important; }
+
+/* Character overview: keep armory details full width below the split header. */
+.character-overview-grid {display:grid;grid-template-columns:minmax(0, 1fr) minmax(0, 1fr);gap:12px;align-items:start;min-width:0;}
+.character-overview-grid > .armory-profile {min-width:0;margin:0;align-self:stretch;}
+.character-overview-grid > .character-roster {min-width:0;margin:0;align-self:stretch;}
+.roster-faction-filter {display:flex;flex-wrap:wrap;gap:6px;margin:8px 0;}
+.character-overview-grid .character-roster-list {grid-template-columns:repeat(auto-fill,minmax(min(100%,max(220px,calc((100% - 24px) / 4))),1fr)) !important;max-height:300px;overflow:auto;}
+@media(max-width:1050px){.character-overview-grid {grid-template-columns:1fr;}}
+
+.app-shell .studio .character-roster-card > button.roster-sortable {cursor:pointer!important;user-select:none;touch-action:none;}
+.app-shell .studio .character-roster-card > button.roster-sortable:active {cursor:pointer!important;}
+.app-shell .studio .character-roster-card.roster-dragging {opacity:.45;}
+.app-shell .studio .character-roster-card.roster-drop-target {outline:2px solid #d6c6ff;outline-offset:-2px;background:#d6c6ff22!important;}
+.app-shell .studio .character-roster-card img {pointer-events:none;}
+
+/* Talent class selectors */
+.talent-class-label { display:inline-flex; align-items:center; gap:7px; white-space:nowrap; }
+.talent-class-label .talent-class-icon { width:20px; height:20px; flex:0 0 20px; border-radius:4px; object-fit:cover; }
+.talent-class-label .talent-class-icon[hidden] { display:none; }
+
+/* Arsenal spacing: use the flex gap as the only inter-panel spacing. */
+:root .app-shell .studio .armory-native {gap:12px;}
+:root .app-shell .studio .armory-native > :is(.armory-search,.armory-favorites,.armory-tabs,.character-overview-grid) {margin:0;box-sizing:border-box;}
+:root .app-shell .studio .armory-native .armory-profile {min-height:224px;padding:12px 16px;gap:16px;margin:0;align-items:center;box-sizing:border-box;}
+:root .app-shell .studio .armory-native .armory-profile .arm-portrait {flex:0 0 clamp(112px,28%,210px);height:200px;min-height:200px;}
+:root .app-shell .studio .armory-native .armory-profile .arm-portrait :is(canvas,img) {inset:0;width:100%;height:100%;object-fit:contain;object-position:center;transform:none!important;}
+:root .app-shell .studio .armory-native .armory-profile .arm-portrait :is(img,canvas[data-opaque="true"]) {transform:scale(2.35)!important;transform-origin:center;}
+:root .app-shell .studio .armory-native .armory-profile-info {padding:0;display:flex;flex-direction:column;gap:6px;}
+:root .app-shell .studio .armory-native .armory-profile-info :is(h1,p) {margin:0;}
+:root .app-shell .studio .armory-native .armory-profile-actions {margin:4px 0 0;gap:8px;}
+:root .app-shell .studio .armory-native .armory-profile-info .armory-stat-grid {margin:2px 0 0;gap:6px;}
+:root .app-shell .studio .armory-native .armory-tabs {padding:8px;gap:6px;}
+:root .app-shell .studio .armory-native .armory-tabs > button {margin:0;min-height:36px;padding:0 14px;}
+:root .app-shell .studio .armory-native .armory-search {padding:10px;gap:8px;}
+:root .app-shell .studio .armory-native .armory-favorites {padding:12px;gap:8px;}
+:root .app-shell .studio .armory-native .armory-favorites .character-roster-heading {margin:0 0 8px;}
+:root .app-shell .studio .armory-native .armory-favorites .character-roster-list {margin:0;padding:0;gap:8px;}
+@media(max-width:600px){:root .app-shell .studio .armory-native .armory-profile {padding:10px;gap:10px;} :root .app-shell .studio .armory-native .armory-profile .arm-portrait {flex-basis:100px;height:174px;min-height:174px;}}
+:root .app-shell .studio .armory-native {container-type:inline-size;}
+:root .app-shell .studio .armory-native .character-overview-grid {grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:12px;align-items:stretch;}
+@container (max-width:760px){:root .app-shell .studio .armory-native .character-overview-grid {grid-template-columns:minmax(0,1fr);}}
+:root .app-shell .studio .armory-native .character-overview-grid > .character-roster {margin:0;}
+
+/* Game status takes precedence over shared selection and theme styles. */
+:root .app-shell button.play-button.primary-pill.running:not(:disabled), :root[data-theme] .app-shell button.play-button.primary-pill.running:not(:disabled){background:#246b49!important;background-color:#246b49!important;border-color:#65a985!important;color:#fff!important;}
+:root .app-shell button.play-button.primary-pill.running:hover:not(:disabled), :root[data-theme] .app-shell button.play-button.primary-pill.running:hover:not(:disabled){background:#9d3546!important;background-color:#9d3546!important;border-color:#d97b87!important;color:#fff!important;}
+
+/* News uses the addon dialog shell and the same interaction states. */
+:root .app-shell .detail-backdrop .detail-bubble.news-detail-modal {height:min(90vh,100%);max-height:calc(100vh - 48px);}
+:root .app-shell .news-detail-modal .news-popup-title {font-size:30px;line-height:1.2;margin:0;min-width:0;overflow-wrap:anywhere;}
+:root .app-shell .news-detail-modal .detail-header {align-items:flex-start;gap:12px;}
+:root .app-shell .news-detail-modal .news-detail-image {display:block;margin-bottom:12px;}
+:root .app-shell .news-detail-modal .news-detail-copy {font-size:15px;line-height:1.7;}
+:root body :is(.news-detail-modal,.addon-detail-unified) button.popup-close {cursor:pointer;transition:background-color .15s,border-color .15s,transform .12s;color:var(--text);}
+:root body :is(.news-detail-modal,.addon-detail-unified) button.popup-close:hover {background:var(--pill-hover,var(--ui-hover))!important;border-color:var(--ui-focus)!important;}
+:root body :is(.news-detail-modal,.addon-detail-unified) button.popup-close:active {transform:scale(.94);}
+:root body .app-shell .studio .character-roster-card.roster-pointer-preview {position:fixed!important;z-index:9999!important;pointer-events:none!important;opacity:.88!important;margin:0!important;transform:none!important;box-shadow:0 8px 24px #0006;cursor:grabbing!important;background:var(--panel-solid,var(--panel,#25242c))!important;}
+:root body .app-shell .studio .roster-pointer-preview * {pointer-events:none!important;}
+
+.app-shell .studio .character-roster-card.roster-dragging > button.roster-sortable, .app-shell .studio .character-roster-card.roster-dragging > button.roster-sortable:active {cursor:grabbing!important;}

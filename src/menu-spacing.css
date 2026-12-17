@@ -1,0 +1,64 @@
+/* Shared spacing for application menu surfaces, not cards or dialog contents. */
+:root { --lotus-menu-padding-y: 7px; --lotus-menu-padding-x: 9px; --lotus-menu-gap: 8px; --lotus-section-gap: 12px; }
+:root body #root .app-shell :is(.news-style-addon-toolbar,.news-filters,.studio-toolbar,.armory-search,.armory-tabs,.embed-toolbar,.guide-toolbar,.bulk-toolbar) {
+  padding: var(--lotus-menu-padding-y) var(--lotus-menu-padding-x) !important;
+  gap: var(--lotus-menu-gap); box-sizing: border-box;
+}
+:root body #root .app-shell .news-style-addon-toolbar .unified-toolbar {padding:0!important;margin:0;gap:var(--lotus-menu-gap);}
+:root body #root .app-shell .unified-toolbar:not(.news-style-addon-toolbar .unified-toolbar) {padding:var(--lotus-menu-padding-y) var(--lotus-menu-padding-x)!important;gap:var(--lotus-menu-gap);}
+:root body #root .app-shell .studio {gap:0;}
+:root body #root .app-shell .studio > .studio-navigation {margin:0 0 var(--lotus-section-gap)!important;}
+:root body #root .app-shell .studio > :is(.studio-armory,fieldset.studio-panel) {margin:0!important;padding:0!important;min-width:0;width:100%;box-sizing:border-box;}
+:root body #root .app-shell .studio fieldset.studio-panel > * {margin-block:0!important;}
+ :root body #root .app-shell .studio fieldset.studio-panel {display:flex;flex-direction:column;gap:var(--lotus-section-gap);}
+:root body #root .app-shell .studio .studio-section-status:empty {display:none!important;}
+:root body #root .app-shell .studio :is(.studio-search-content,.studio-guild-view,.armory-native,.forever-planner) {gap:var(--lotus-section-gap);}
+:root body #root .app-shell .studio :is(.studio-search-content,.studio-guild-view,.armory-native,.forever-planner) > :is(.studio-toolbar,.armory-search,.armory-tabs,.character-roster,.planner-stats) {margin-block:0!important;}
+:root body #root .app-shell .studio .talent > .planner-stats:first-child {margin-top:0!important;}
+:root body #root .app-shell .studio .talent > .studio-toolbar {margin-block:var(--lotus-section-gap)!important;}
+:root body #root .app-shell .studio .lotus-event-calendar {margin:0!important;gap:var(--lotus-section-gap);}
+:root body #root .app-shell .studio .lotus-event-calendar > .studio-toolbar {margin:0!important;}
+
+/* News: one sticky surface, two aligned control rows, no nested panels. */
+:root body #root .app-shell .wowhead-section > .news-sticky-stack {
+  gap:0; padding:var(--lotus-menu-padding-y) var(--lotus-menu-padding-x);
+  box-sizing:border-box; width:100%; border:1px solid var(--pill-edge);
+  background:var(--flat-dialog,#242430); border-radius:var(--tile-radius,22px);
+  overflow:visible;
+}
+:root body #root .app-shell .news-sticky-stack > .news-filters {
+  padding:0!important; margin:0!important; border:0!important;
+  border-radius:0!important; background:transparent!important; box-shadow:none!important;
+  backdrop-filter:none!important; gap:6px; min-width:0; width:100%;
+}
+:root body #root .app-shell .news-sticky-stack > .news-source-filters {
+  margin-top:7px!important; padding-top:7px!important;
+  border-top:1px solid var(--pill-edge)!important;
+}
+:root body #root .app-shell .news-sticky-stack > .news-filters > .app-search-wrapper {
+  flex:1 1 200px; min-width:min(180px,100%);
+}
+:root body #root .app-shell .news-sticky-stack .guide-refresh-group {padding-right:7px;}
+:root body #root .app-shell .news-sticky-stack .guide-refresh-group > button,
+:root body #root .app-shell .news-sticky-stack .news-view-toggle > button {
+  width:40px; min-width:40px; height:40px; min-height:40px; flex:0 0 40px;
+  padding:0; display:grid; place-items:center;
+}
+:root body #root .app-shell .news-sticky-stack .news-source-filters > button {
+  height:32px!important; min-height:32px!important; padding:0 12px!important;
+  margin:0; white-space:nowrap; font-size:12px;
+}
+
+/* Calendar: completed events share the active list's width and spacing. */
+:root body #root .app-shell .studio .event-task-scroll .event-source-group {display:flex;flex-direction:column;gap:10px;margin:0 0 16px;padding:0;min-width:0;}
+:root body #root .app-shell .studio .event-task-scroll .event-source-group > h3 {margin:0 8px;line-height:1.4;}
+:root body #root .app-shell .studio .event-completed-list {display:flex;flex-direction:column;gap:10px;min-width:0;}
+:root body #root .app-shell .studio .event-task-scroll .event-task-row {box-sizing:border-box;width:100%;margin:0;padding:10px 12px;gap:8px;min-width:0;}
+:root body #root .app-shell .studio .event-task-scroll .event-completed-row .event-expand {font:inherit;line-height:inherit;}
+:root body #root .app-shell .studio .event-task-scroll .event-date-meta {gap:3px 10px;}
+:root body #root .app-shell .studio .event-task-scroll .event-completed-row .event-delete {margin-left:40px;}
+
+/* Calendar cards: theme-aware hover, preserving selection outlines. */
+:root body #root .app-shell .studio .event-task-scroll .event-task-row {transition:background-color .15s ease,border-color .15s ease;}
+:root body #root .app-shell .studio .event-task-scroll .event-task-row:is(:hover,:focus-within) {border-color:var(--accent,#a78bfa);background:color-mix(in srgb,var(--accent,#a78bfa) 9%,var(--pill-surface));}
+@media(prefers-reduced-motion:reduce){:root body #root .app-shell .studio .event-task-scroll .event-task-row{transition:none;}}

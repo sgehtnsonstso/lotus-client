@@ -1,0 +1,410 @@
+/* One shared toolbar surface for the open Studio layout, matching Arsenal. */
+:root .app-shell .studio :is(.studio-navigation,.armory-search,.armory-tabs,.studio-toolbar) {
+  display:flex; flex-wrap:wrap; align-items:center; gap:8px;
+  width:100%; min-width:0; box-sizing:border-box;
+  padding:12px!important; margin:0 0 12px;
+  border:1px solid var(--pill-edge)!important;
+  border-radius:var(--tile-radius,22px)!important;
+  background:color-mix(in srgb,var(--flat-dialog,#242430) 78%,transparent)!important;
+  backdrop-filter:blur(18px); box-shadow:none!important;
+}
+:root .app-shell .studio .armory-search[hidden] {display:none!important;}
+:root .app-shell .studio :is(.studio-navigation,.armory-search,.armory-tabs,.studio-toolbar) > :is(button,.lotus-dropdown-trigger) {
+  min-height:40px; margin:0; padding:0 14px; font-size:13px;
+  display:inline-flex; align-items:center; justify-content:center; gap:8px;
+}
+:root .app-shell .studio .studio-toolbar > input {flex:1 1 180px;min-width:0;min-height:40px;padding:0 14px;box-sizing:border-box;}
+:root .app-shell .studio .studio-player-search {flex:1 1 180px;min-width:0;min-height:40px;}
+:root .app-shell .studio .studio-player-search > input {width:100%;min-width:0;}
+:root .app-shell .studio .studio-toolbar > small {margin-left:auto;}
+:root .app-shell .studio .studio-panel > .studio-toolbar {margin-top:12px;}
+:root .app-shell .studio .character-dashboard .armory-tabs {margin:0;}
+:root .app-shell .studio .talent > .studio-toolbar + .studio-toolbar {margin-top:0;}
+
+/* Compact menu density; keep existing control sizes and selection states. */
+:root .app-shell .studio :is(.studio-navigation,.armory-search,.armory-tabs,.studio-toolbar),
+:root .app-shell :is(.sticky-addon-controls.news-style-addon-toolbar,.wowhead-section > .news-filters) {
+  padding:7px 9px!important; gap:6px;
+}
+:root .app-shell .studio :is(.armory-profile,.character-roster) {
+  background:color-mix(in srgb,var(--flat-dialog,#242430) 78%,transparent)!important;
+  border:1px solid var(--pill-edge)!important;
+  border-radius:var(--tile-radius,22px)!important;
+  backdrop-filter:blur(18px);box-shadow:none!important;
+}
+:root .app-shell .studio .character-roster {
+  padding:9px 11px!important;gap:6px;align-content:start;
+}
+:root .app-shell .studio .roster-faction-filter {margin:3px 0;gap:6px;}
+:root .app-shell .studio .roster-faction-filter > button {min-height:36px!important;padding:0 12px!important;}
+:root .app-shell .studio .armory-native .armory-profile {padding:9px 12px;}
+
+/* Talent planner panels use the same theme surface as Arsenal toolbars. */
+:root .app-shell .studio :is(.planner-stats.glass,.forever-planner-detail,.talent-order,.talent .tal-grid > aside) {
+  background:color-mix(in srgb,var(--flat-dialog,#242430) 78%,transparent)!important;
+  border:1px solid var(--pill-edge)!important;
+  border-radius:var(--tile-radius,22px)!important;
+  padding:9px 11px!important;box-shadow:none!important;backdrop-filter:blur(18px);
+  color:var(--text);box-sizing:border-box;
+}
+:root .app-shell .studio .planner-stats {gap:8px;}
+:root .app-shell .studio .planner-stats :is(.planner-stat-grid>div,.planner-bonus,.planner-learned) {background:var(--pill-surface);border-color:var(--pill-edge);padding:7px 9px;}
+:root .app-shell .studio .planner-learned summary {padding:7px 9px;}
+:root .app-shell .studio .talent-order-list {display:grid;grid-template-columns:repeat(var(--order-columns,2),minmax(0,1fr));grid-template-rows:repeat(var(--order-rows,1),auto);grid-auto-flow:column;gap:6px;max-height:340px;overflow:auto;align-content:start;padding-right:6px;scrollbar-width:auto;scrollbar-color:auto;scrollbar-gutter:stable;overscroll-behavior:contain;}
+:root .app-shell .studio .talent-order-row {background:var(--pill-surface);border:1px solid var(--pill-edge);border-radius:12px;padding:5px 8px;gap:8px;}
+:root .app-shell .studio .talent-order-row .planner-learned-talent {display:flex;align-items:center;gap:8px;padding:0;border:0;background:transparent;min-height:32px;}
+:root .app-shell .studio .talent-order-row .planner-learned-talent>img {width:28px;height:28px;flex:0 0 28px;}
+:root .app-shell .studio .talent-order-list::-webkit-scrollbar {width:6px;height:6px;}
+:root .app-shell .studio .talent-order-list::-webkit-scrollbar-track {background:transparent;}
+:root .app-shell .studio .talent-order-list::-webkit-scrollbar-thumb {background:var(--dialog-scroll-thumb);border-radius:999px;min-height:28px;}
+:root .app-shell .studio .talent-order-list::-webkit-scrollbar-thumb:hover {background:var(--dialog-scroll-hover);}
+:root .app-shell .studio .talent-order-list::-webkit-scrollbar-button {display:none;width:0;height:0;}
+@media(max-width:850px){:root .app-shell .studio .talent-order-list {grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-auto-flow:row;}}
+
+/* Shared equipment / inventory / bank interaction, after tile theme overrides. */
+:root .app-shell .studio :is(.armory-entry,.snapshot-item).item-page-trigger:hover,
+:root .app-shell .studio :is(.armory-entry,.snapshot-item).item-page-trigger:focus-visible {
+  border-color:var(--accent,#b9a5df)!important;
+  background:rgba(160,145,205,.13);
+}
+
+/* Shared Discover / Library inline clear action. */
+:root body #root .app-shell .unified-toolbar .addon-search-pill {display:flex;align-items:center;gap:8px;padding-inline:14px 6px!important;}
+:root body #root .app-shell .unified-toolbar .addon-search-pill > input {flex:1 1 0;min-width:0;width:0;}
+:root body #root .app-shell .unified-toolbar .addon-search-pill > svg {flex:none;}
+:root body #root .app-shell .unified-toolbar .addon-search-pill > button.addon-search-clear {display:inline-flex;align-items:center;justify-content:center;flex:0 0 28px;width:28px;height:28px;min-width:28px;min-height:28px;padding:0!important;margin:0;border:0!important;border-radius:var(--ui-control-radius)!important;background:transparent!important;color:var(--text)!important;box-shadow:none!important;opacity:.7;cursor:pointer;}
+:root body #root .app-shell .unified-toolbar .addon-search-pill > button.addon-search-clear:hover {background:var(--ui-hover)!important;opacity:1;}
+:root body #root .app-shell .unified-toolbar .addon-search-pill > button.addon-search-clear:focus-visible {outline-offset:-2px;}
+:root body #root .app-shell .unified-toolbar .addon-search-pill:has(input:focus) {outline:none!important;box-shadow:none!important;border-color:var(--ui-focus)!important;}
+
+/* Shared search clear control across all views and portal dropdowns. */
+:root body :is(.app-shell,.lotus-floating-dropdown) :is(.search-pill,.category-search-field,.diagnostic-search,.settings-search,.version-search,.app-search-wrapper):has(> .app-search-clear) {display:flex;align-items:center;gap:8px;padding-inline-end:6px!important;}
+:root body :is(.app-shell,.lotus-floating-dropdown) :is(.search-pill,.category-search-field,.diagnostic-search,.settings-search,.version-search,.app-search-wrapper) > input {flex:1 1 0;min-width:0;width:0;}
+:root body :is(.app-shell,.lotus-floating-dropdown) button.app-search-clear {display:inline-flex!important;align-items:center;justify-content:center;flex:0 0 28px;width:28px!important;height:28px!important;min-width:28px!important;min-height:28px!important;padding:0!important;margin:0!important;border:0!important;border-radius:var(--ui-control-radius,999px)!important;background:transparent!important;color:var(--text,inherit)!important;box-shadow:none!important;opacity:.7;cursor:pointer;}
+:root body :is(.app-shell,.lotus-floating-dropdown) button.app-search-clear:hover {background:var(--ui-hover,rgba(150,150,150,.15))!important;opacity:1;}
+:root body button.app-search-clear:focus-visible {outline:1px solid var(--ui-focus)!important;outline-offset:-2px;}
+:root body .app-search-wrapper {flex:1;min-width:0;display:flex;align-items:center;gap:8px;padding-inline:14px 6px!important;}
+:root body .lotus-options .app-search-wrapper {flex:none;width:100%;box-sizing:border-box;}
+:root body .lotus-floating-dropdown .lotus-options .app-search-wrapper > input.lotus-dropdown-search {border:0!important;background:transparent!important;box-shadow:none!important;outline:none!important;padding:0!important;margin:0!important;}
+:root body .app-search-wrapper:focus-within {border-color:var(--ui-focus)!important;}
+:root body input[type=search]::-webkit-search-cancel-button {display:none;}
+:root body .app-shell .news-filters > .app-search-wrapper {height:40px;min-height:40px;box-sizing:border-box;}
+:root body .app-shell .news-filters > .app-search-wrapper > input {background:transparent!important;border:0!important;box-shadow:none!important;outline:none!important;padding:0!important;height:auto!important;min-height:0!important;}
+
+/* Warcraft Logs encounter buttons: same hover treatment as equipment links. */
+:root body #root .app-shell .studio button.log-card:is(:hover,:focus-visible):not(:disabled) {
+  border-color:var(--accent,#b9a5df)!important;
+  background:rgba(160,145,205,.13)!important;
+  cursor:pointer;
+}
+:root body #root .app-shell .studio button.log-card:is(:hover,:focus-visible):not(:disabled) .log-card-heading b {
+  text-decoration:underline;
+  text-underline-offset:2px;
+}
+
+/* Unified profile and equipment, with faction-inspired heraldic watermark. */
+:root .app-shell .studio .armory-native .unified-profile {position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:stretch;overflow:visible;gap:12px;padding:14px;min-width:0;}
+.unified-profile::before {content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:-1;background-repeat:no-repeat;background-position:right 16px top 10px;background-size:150px;opacity:.16;mask-image:linear-gradient(to bottom,#000 0%,transparent 75%);}
+.unified-profile[data-faction=horde]::before {background-image:url('/faction-horde.svg');}
+.unified-profile[data-faction=alliance]::before {background-image:url('/faction-alliance.svg');}
+:root .app-shell .studio .unified-profile .armory-profile-info {align-self:stretch;padding:0;}
+.paper-doll {display:grid;grid-template-columns: minmax(0,1fr) minmax(100px,1.15fr) minmax(0,1fr);gap:8px;align-items:stretch;}
+.paper-side {display:grid;gap:5px;align-content:start;min-width:0;}
+.paper-model {position:relative;min-width:0;min-height:320px;display:flex;align-items:stretch;}
+:root .app-shell .studio .unified-profile .paper-model .arm-portrait {flex:1;width:100%;height:100%;min-height:320px;align-self:stretch;}
+:root .app-shell .studio .unified-profile .paper-model .arm-portrait :is(img,canvas) {transform:none!important;object-fit:contain;}
+.paper-doll .armory-entry {padding:5px;gap:5px;min-height:38px;}
+:root .app-shell .studio .paper-doll .armory-entry-icon {width:30px;height:30px;flex:0 0 30px;}
+:root .app-shell .studio .paper-doll .armory-entry-icon img {width:100%;height:100%;max-width:none;max-height:none;transform:none!important;}
+.paper-doll .armory-entry-text {font-size:11px;}
+.paper-doll .armory-entry-text small {font-size:10px;}
+.paper-empty {min-height:42px;border:1px dashed var(--pill-edge);border-radius:10px;display:grid;place-items:center;opacity:.35;}
+.paper-weapons,.paper-extra {grid-column:1/-1;display:grid;grid-template-columns:repeat(auto-fit,minmax(90px,1fr));gap:5px;}
+@media(max-width:700px){.paper-doll .armory-entry-text {display:none;}.paper-doll .armory-entry {justify-content:center;}.paper-doll .item-external-icon {display:none;}}
+
+/* Compact character sheet with independent detail column. */
+:root .app-shell .studio .armory-native .compact-character-layout {grid-template-columns:minmax(280px, 360px) minmax(0,1fr);align-items:start;}
+.character-detail-column {display:flex;flex-direction:column;gap:10px;min-width:0;}
+.character-roster-bottom {grid-column:1/-1;min-width:0;}
+:root .app-shell .studio .compact-character-layout .paper-doll {grid-template-columns:42px minmax(0,1fr) 42px;gap:5px;}
+:root .app-shell .studio .compact-character-layout .paper-doll .armory-entry {width:42px;height:42px;min-height:42px;padding:3px;justify-content:center;box-sizing:border-box;}
+:root .app-shell .studio .compact-character-layout .paper-doll :is(.armory-entry-text,.item-external-icon) {display:none!important;}
+:root .app-shell .studio .compact-character-layout .paper-doll .armory-entry-icon {width:34px;height:34px;flex:0 0 34px;}
+.compact-character-layout .paper-weapons,.compact-character-layout .paper-extra {display:flex;justify-content:center;flex-wrap:wrap;}
+.compact-character-layout .paper-empty {width:42px;height:42px;box-sizing:border-box;}
+.character-detail-column .armory-entry-text b {white-space:normal;overflow-wrap:anywhere;}
+.character-detail-column .character-snapshot-panel {min-width:0;}
+@media(max-width:850px){:root .app-shell .studio .armory-native .compact-character-layout {grid-template-columns:minmax(0,1fr);}}
+
+/* Keep the paper doll independent of the selected detail panel. */
+:root .app-shell .studio .armory-native .compact-character-layout > .unified-profile {align-self:start;height:auto;min-height:0;justify-content:flex-start;}
+:root .app-shell .studio .compact-character-layout .unified-profile .armory-profile-info {flex:0 0 auto;}
+:root .app-shell .studio .compact-character-layout .paper-model {height:371px;min-height:0;align-self:start;}
+:root .app-shell .studio .compact-character-layout .paper-model .arm-portrait {height:371px;min-height:0;flex:1 1 auto;}
+.character-detail-column .snapshot-nav-dropdown {margin-left:auto;}
+.character-detail-column .armory-gear {grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));}
+
+:root .app-shell .studio .paper-doll .armory-entry-icon img {object-fit:contain;aspect-ratio:1;display:block;}
+
+/* Character navigation icons inherit theme and selection colors. */
+.character-detail-column .armory-tabs > button, .snapshot-nav-dropdown .lotus-dropdown-trigger, .lotus-option-icon-label {display:inline-flex;align-items:center;gap:6px;}
+.character-detail-column .armory-tabs > button svg, .snapshot-nav-dropdown svg, .lotus-option-icon-label svg {flex-shrink:0;color:currentColor;}
+.character-roster-top{margin-bottom:10px;min-width:0}.character-roster-top .character-roster{min-height:0!important}.character-roster-top .character-roster-grid{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}.character-captured{color:var(--muted);font-size:11px;display:block;margin:4px 0}.character-detail-column .armory-tabs{align-items:center}.character-detail-column .snapshot-nav-dropdown{align-self:center;display:flex;align-items:center;margin-block:0}.character-detail-column .snapshot-nav-dropdown .lotus-dropdown-trigger{height:36px;min-height:36px;margin:0}.paper-empty{font-size:10px;color:var(--muted);display:grid;place-items:center;cursor:help}.paper-empty:focus-visible{outline:2px solid var(--pill-edge)}
+:root .app-shell .studio .compact-character-layout .paper-model .arm-portrait :is(img,canvas){transform:scale(1.16)!important;transform-origin:center center}.profession-fold{margin-bottom:8px}.profession-fold summary{cursor:pointer;list-style:none;display:flex;align-items:center;gap:10px}.profession-fold summary::after{content:'⌄';margin-left:auto}.profession-fold[open] summary::after{content:'⌃'}.profession-fold>.armory-gear{margin-top:8px}.page-grid-cell{min-width:0;display:flex}.page-grid-cell>*{width:100%;min-width:0}.page-grid-nav{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:8px}.page-grid-nav button{display:grid;place-items:center}.page-grid-nav span{font-variant-numeric:tabular-nums;color:var(--muted)}
+.character-roster-top .character-roster-list{grid-template-columns:repeat(auto-fill,minmax(min(100%,max(230px,calc((100% - 24px) / 4))),1fr))!important}.profession-fold summary progress{width:100%;height:5px;accent-color:var(--accent)}
+/* Compact character surfaces and shared interaction. */
+:root body #root .app-shell .studio .character-roster-list .character-roster-card{border-radius:12px!important}
+:root body #root .app-shell .studio details.profession-fold{border:0;padding:0;margin:0;gap:4px}
+:root body #root .app-shell .studio .profession-fold summary.armory-entry{border-radius:12px!important;padding:7px 10px;min-height:48px;gap:8px}
+.profession-fold summary .armory-entry-text{flex:1;min-width:0}.profession-fold summary .armory-entry-icon{width:34px;height:34px;flex:0 0 34px}.profession-fold summary progress{display:block;width:100%;height:5px;appearance:none;border:0;border-radius:4px;background:var(--pill-edge)}.profession-fold summary progress::-webkit-progress-bar{background:var(--pill-edge);border-radius:4px}.profession-fold summary progress::-webkit-progress-value{background:var(--accent);border-radius:4px}
+:root body #root .app-shell .studio .achievement-entry{border-radius:12px!important}
+:root body #root .app-shell .studio .achievement-entry:is(:hover,:focus-visible){border-color:var(--accent,#b9a5df)!important;background:rgba(160,145,205,.13)!important}
+:root .app-shell .studio .compact-character-layout .paper-model .arm-portrait :is(img,canvas){transform:scale(1.48)!important;transform-origin:center center}
+.compact-character-layout .paper-empty{opacity:1;border:1px solid var(--pill-edge);background:#15151a;overflow:hidden;padding:3px}.paper-empty img{width:100%;height:100%;object-fit:contain;opacity:.8}.paper-empty span{display:none}.paper-empty.slot-text-fallback span{display:block}.paper-empty.slot-text-fallback img{display:none}
+.page-grid-nav{gap:6px}.page-grid-nav select{max-width:115px;min-height:34px;border-radius:10px;background:var(--flat-dialog);color:var(--text);border:1px solid var(--pill-edge);padding:4px 8px}
+
+/* Compact page controls and larger paper doll */
+.page-grid-nav{flex-wrap:wrap;gap:4px}.page-number-wrap{display:inline-flex;align-items:center;gap:4px}.page-grid-nav .page-number{min-width:32px;padding:0 8px;height:34px}.page-grid-nav .page-number[aria-current=page]{border-color:var(--accent);background:var(--hover-surface);color:var(--text)}.page-jump{display:flex;align-items:center;gap:4px;font-size:12px}.page-jump input{width:44px;text-align:center;border:1px solid var(--pill-edge);border-radius:8px;background:var(--pill-surface);color:var(--text);height:32px}.achievement-card-meta{display:flex;gap:8px;align-items:center;white-space:nowrap}.achievement-card-meta span{display:inline-flex;align-items:center;gap:3px}.achievement-entry .armory-entry-text{flex:1}.achievement-entry{height:62px;box-sizing:border-box}.achievement-entry .armory-entry-text b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.inspect-trees .inspect-summary{margin:8px 0 0}.inspect-trees .inspect-summary b{color:var(--text)}
+:root:not([data-animations="false"]) .app-shell .page-in-right{animation:lotus-news-slide-right 220ms cubic-bezier(.2,.7,.2,1) both}:root:not([data-animations="false"]) .app-shell .page-in-left{animation:lotus-news-slide-left 220ms cubic-bezier(.2,.7,.2,1) both}@media(prefers-reduced-motion:reduce){.page-in-right,.page-in-left{animation:none!important}}
+:root .app-shell .studio .compact-character-layout .paper-model .arm-portrait :is(img,canvas){position:absolute;inset:0;width:100%;height:100%;max-width:none;max-height:none;object-fit:contain;transform:scale(1.95)!important;transform-origin:center center}
+.snapshot-search-toolbar{display:flex;align-items:center;gap:8px;margin-bottom:10px}.snapshot-search-toolbar .search-pill{flex:1;min-width:0}.snapshot-search-toolbar .lotus-dropdown{flex:0 0 auto}.wcl-dashboard .studio-toolbar label{display:flex;align-items:center;gap:8px}.wcl-dashboard .studio-toolbar .lotus-dropdown{min-width:120px}.wcl-dashboard .studio-toolbar .lotus-dropdown-trigger{width:100%}
+
+/* Stable compact pagination and paper doll sizing. */
+:root body #root .app-shell .studio .armory-native .compact-character-layout .unified-profile .paper-model .arm-portrait :is(canvas,img){position:absolute!important;inset:0!important;width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;object-fit:contain!important;transform:scale(1.48)!important;transform-origin:center!important;}
+:root body #root .app-shell .studio .armory-native .compact-character-layout .unified-profile .paper-model .arm-portrait{overflow:hidden;flex:1 1 100%;height:371px;min-height:371px;}
+:root body #root .app-shell .studio .snapshot-search-toolbar{display:flex;align-items:center!important;gap:8px;}
+:root body #root .app-shell .studio .snapshot-search-toolbar :is(.search-pill,.lotus-dropdown,.lotus-dropdown-trigger){margin-block:0!important;align-self:center!important;min-height:38px;height:38px;box-sizing:border-box;}
+:root body #root .app-shell .studio .snapshot-search-toolbar .lotus-dropdown{flex:0 0 170px;}
+.page-grid-nav{flex-wrap:nowrap;gap:5px;min-height:40px}.page-grid-nav .page-jump{width:120px;justify-content:center;flex:none}.page-grid-nav .page-jump input{width:52px!important;flex:none}.page-grid-nav>button{width:40px;min-width:40px;flex:none}.character-item progress{appearance:none;height:6px;border:0;border-radius:4px;background:var(--pill-edge)}.character-item progress::-webkit-progress-bar{background:var(--pill-edge);border-radius:4px}.character-item progress::-webkit-progress-value{background:var(--accent);border-radius:4px}
+
+/* Fixed-size page cells and portrait zoom independent of card layout. */
+:root body #root .app-shell .studio .fixed-page-grid{align-content:start!important;align-items:start!important;grid-auto-rows:62px;}
+:root body #root .app-shell .studio .fixed-page-grid.snapshot-compact{grid-auto-rows:44px!important;}
+.fixed-page-grid.snapshot-compact .page-grid-cell,.fixed-page-grid.snapshot-compact .snapshot-item{height:44px!important;min-height:44px!important;max-height:44px!important;box-sizing:border-box;}
+.page-grid-nav .page-jump span{white-space:nowrap;flex:none}.page-grid-nav .page-jump{gap:5px;width:120px}.page-grid-nav .page-jump input{max-width:52px!important;min-width:0!important}
+:root body #root .app-shell .studio .armory-native .compact-character-layout .unified-profile .paper-model .arm-portrait canvas:not([data-opaque]){inset:0!important;width:100%!important;height:100%!important;object-fit:contain!important;transform:scale(1.12)!important;}
+:root body #root .app-shell .studio .armory-native .compact-character-layout .unified-profile .paper-model .arm-portrait :is(img,canvas[data-opaque]){transform:scale(2.85)!important;object-position:center center!important;}
+.paper-empty img{display:block!important;opacity:1!important;object-fit:contain;}
+/* A cropped canvas is sized by height, not by the narrow middle column. */
+:root body #root .app-shell .studio .armory-native .compact-character-layout .unified-profile .paper-model .arm-portrait canvas:not([data-opaque]){left:50%!important;right:auto!important;top:3%!important;bottom:auto!important;width:auto!important;height:94%!important;max-width:none!important;max-height:none!important;transform:translateX(-50%)!important;}
+
+/* Encounter and dungeon cards share the equipment tile geometry. */
+:root body #root .app-shell .studio :is(button.log-card,button.mythic-run-click){border-radius:var(--tile-radius,18px)!important;min-height:60px;padding:8px 12px!important;text-align:start;}
+.raid-card-text{display:flex;flex-direction:column;gap:4px;flex:1;min-width:0}.raid-card-text small{display:flex;flex-wrap:wrap;gap:4px 10px;color:var(--muted);font-size:12px}.raid-card-text small span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}.log-card-heading>strong{flex-shrink:0}.wcl-dashboard>.studio-toolbar{flex-wrap:wrap}
+
+:root .app-shell .studio .talent-tree-frame {min-width:0;border-radius:20px;overflow:hidden;}
+:root .app-shell .studio .talent-tree-frame > .talent-tree-toolbar {margin:0!important;border-radius:20px 20px 0 0!important;}
+:root .app-shell .studio .talent-tree-frame > .tal-grid {border-radius:0 0 20px 20px;}
+:root .app-shell .studio .talent-grid-all {grid-template-columns:minmax(0,1fr) clamp(200px,23%,300px);gap:10px;align-items:start;}
+:root .app-shell .studio .talent-grid-all .tal-scroll {overflow:hidden;min-width:0;}
+:root .app-shell .studio .talent-grid-all .tal-fit {margin-inline:auto;}
+
+/* Retail planner uses the same branch surfaces and node treatment as Forever. */
+:root .app-shell .studio .talent-tree-frame > .tal-grid {background:transparent;overflow:visible;}
+:root .app-shell .studio .talent-tree-frame .tal-scroll {background:transparent;}
+:root .app-shell .studio .retail-planner-branch {position:absolute;top:0;box-sizing:border-box;pointer-events:none;}
+:root .app-shell .studio .retail-planner-branch header {display:flex;align-items:center;gap:8px;min-height:44px;box-sizing:border-box;}
+:root .app-shell .studio .retail-planner-branch header h3 {overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+:root .app-shell .studio .retail-planner-branch header strong {white-space:nowrap;font-size:14px;}
+:root .app-shell .studio .retail-planner-links {position:absolute;inset:0;pointer-events:none;}
+:root .app-shell .studio .talent-tree-frame .tal-grid button.tal-node {width:40px;height:40px;border-radius:5px;border:2px solid currentColor;color:#fff;background:#1a1a1e!important;box-shadow:0 0 0 2px #100f12,0 3px 6px #000a;}
+:root .app-shell .studio .talent-tree-frame .tal-grid button.tal-node.choice {width:56px;}
+:root .app-shell .studio .talent-tree-frame .tal-grid button.tal-node.locked {color:#979298;}
+:root .app-shell .studio .talent-tree-frame .tal-grid button.tal-node.partial {color:#74ee88;}
+:root .app-shell .studio .talent-tree-frame .tal-grid button.tal-node.maxed {color:#ffd05c;}
+:root .app-shell .studio .talent-tree-frame .tal-grid button.tal-node > small {font:600 11px/13px Roboto,sans-serif;background:#0b0b0e!important;border:1px solid #b1aa8a99;border-radius:4px;color:inherit!important;}
+:root .app-shell .studio .talent-tree-frame .tal-grid button.tal-node:is(:hover,:focus-visible) {outline:2px solid #fff;outline-offset:2px;z-index:3;}
+:root .app-shell .studio .talent-tree-frame .tal-grid button.tal-node:hover img {filter:none;}
+
+/* Match the square Forever nodes in both Retail views. */
+:root body #root .app-shell .studio :is(.tal-grid button.tal-node,.inspect-trees.retail .inspect-grid button.inspect-node),
+:root body #root .app-shell .studio :is(.tal-grid button.tal-node,.inspect-trees.retail .inspect-grid button.inspect-node) img {border-radius:5px!important;}
+:root body #root .app-shell .studio .inspect-trees.retail .inspect-grid button.inspect-node {width:40px;height:40px;margin:-20px 0 0 -20px;}
+
+:root .app-shell .studio .talent-grid-all > aside {min-width:0;margin:0;overflow-wrap:anywhere;align-self:start;}
+@media(max-width:720px){:root .app-shell .studio .talent-grid-all {grid-template-columns:minmax(0,1fr) minmax(150px,30%);gap:6px;}}
+:root body #root .app-shell .studio :is(.tal-grid button.tal-node,.inspect-trees .inspect-grid button.inspect-node),:root body #root .app-shell .studio :is(.tal-grid button.tal-node,.inspect-trees .inspect-grid button.inspect-node)>img{border-radius:28%!important}
+:root body #root .app-shell .studio .tal-node.choice .tal-choice-option img{border-radius:0!important}
+.lotus-event-calendar{padding:16px;min-width:0}.lotus-event-calendar .studio-toolbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px}.event-import-hint{opacity:.75;font-size:12px}.event-calendar-layout{display:grid;grid-template-columns:minmax(260px,1fr) minmax(300px,1.3fr);gap:16px}.event-month,.event-task-panel{min-width:0;background:var(--pill-surface);border:1px solid var(--pill-edge);border-radius:18px;padding:12px}.event-month-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;text-align:center}.event-month-grid button{position:relative;min-width:0;min-height:42px;border-radius:12px!important;padding:4px!important}.event-month-grid button.outside{opacity:.45}.event-month-grid button.selected,.event-month-grid button.today{border:1px solid var(--accent)!important}.event-month-grid small{position:absolute;right:4px;bottom:2px;color:var(--accent);font-size:10px}.event-task-row{display:flex;align-items:center;gap:8px;flex-wrap:wrap;padding:9px;margin-top:6px;border:1px solid var(--pill-edge);border-radius:12px}.event-task-row label{flex:1;display:flex;align-items:center;gap:8px;overflow-wrap:anywhere}.event-task-row small{opacity:.75}.event-task-panel form>input{min-width:120px;flex:1}@media(max-width:900px){.event-calendar-layout{grid-template-columns:1fr}}
+
+:root .app-shell .studio .talent-grid-all {grid-template-columns:minmax(0,1fr);}
+:root .app-shell .studio .achievement-search-toolbar {flex-wrap:wrap;overflow:visible;}
+:root .app-shell .studio .achievement-search-toolbar .news-calendar {flex:none;}
+/* Compact shared Studio surfaces. */
+:root .app-shell .studio .talent-tree-frame{overflow:visible;border-radius:0}
+:root .app-shell .studio .talent-grid-all .tal-scroll{width:100%;max-height:none;overflow:visible;padding:0}
+:root .app-shell .studio .talent-grid-all .tal-fit{margin-inline:auto;overflow:visible}
+:root .app-shell .studio .talent > .studio-toolbar,.forever-planner > .studio-toolbar{flex-wrap:wrap;gap:6px}
+.talent-edition-switch{display:inline-flex;gap:5px;padding-right:8px;border-right:1px solid var(--pill-edge)}
+.score-calculator{border-radius:18px!important;padding:0!important;overflow:visible;margin-block:8px}
+.score-calculator>summary{display:flex;align-items:center;gap:8px;padding:12px 16px;cursor:pointer;list-style:none;font-weight:600}
+.score-calculator>summary::-webkit-details-marker{display:none}.score-calculator>summary svg:last-child{margin-left:auto}.score-calculator[open]>summary svg:last-child{transform:rotate(180deg)}
+.score-calculator-body{display:grid;gap:10px;padding:0 16px 14px}.score-calculator-body p{margin:0;color:var(--muted);font-size:12px}.score-fields{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.score-fields label{display:flex;align-items:center;gap:6px}.score-fields input{width:100px}.score-exclusions{border:1px solid var(--pill-edge);border-radius:14px;padding:6px 10px;margin:0}.score-exclusions label{font-size:12px}
+:root body #root .app-shell .studio .character-roster{padding:8px 10px!important;border-radius:16px!important;margin-block:6px!important;min-height:0!important}
+:root body #root .app-shell .studio .character-roster-list{gap:6px;grid-template-columns:repeat(auto-fill,minmax(min(100%,max(220px,calc((100% - 18px)/4))),1fr))!important}
+:root body #root .app-shell .studio .character-roster-list .character-roster-card>button:first-child{padding:6px 8px!important;min-height:48px!important}
+:root body #root .app-shell .studio .character-roster-list .character-roster-card>button.character-remove{flex-basis:32px;width:32px!important}
+:root body #root .app-shell .studio .character-roster .roster-faction-filter>button{min-height:28px!important;padding:0 10px!important}
+/* Calendar: only the event list scrolls. */
+:root .app-shell .studio.studio-calendar-active{padding-bottom:0;display:flex;flex-direction:column;min-height:0;height:100%;overflow:hidden}
+.app-shell .main:has(.studio-calendar-active),.app-shell .content:has(.studio-calendar-active){overflow:hidden!important;min-height:0}
+.app-shell .content:has(.studio-calendar-active){height:100%;box-sizing:border-box}
+.studio-calendar-active>.studio-panel{flex:1;min-height:0;overflow:hidden;display:flex;flex-direction:column}
+.lotus-event-calendar{display:flex;flex-direction:column;flex:1;min-height:0;overflow:hidden;box-sizing:border-box}
+.lotus-event-calendar>.studio-toolbar,.event-import-hint{flex-shrink:0}
+.event-calendar-layout{grid-template-columns:minmax(230px, .75fr) minmax(0,1.65fr);flex:1;min-height:0;overflow:hidden;align-items:start}
+.event-month{align-self:start}.event-task-panel{height:100%;box-sizing:border-box;display:flex;flex-direction:column;min-height:0;overflow:hidden;gap:8px}
+.event-task-panel>.studio-toolbar{flex-shrink:0}.event-task-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable;padding-right:4px}
+.event-description-input{flex:1 0 100%;box-sizing:border-box;min-height:42px;max-height:70px;resize:vertical;border:1px solid var(--pill-edge);border-radius:12px;background:var(--pill-surface);color:inherit;padding:8px 12px;font:inherit}
+.event-task-row label>span{display:grid;gap:4px;min-width:0}.event-description{font-size:12px;opacity:.75;white-space:pre-wrap;overflow-wrap:anywhere}.event-task-row small{white-space:nowrap}.event-task-row .event-delete{display:inline-flex;align-items:center;gap:6px;color:#ff969e!important;border-color:#a9445066!important;background:#a52e4522!important}.event-task-row .event-delete:hover{background:#a52e4555!important}
+@media(max-width:900px){.event-calendar-layout{grid-template-columns:minmax(190px,.8fr) minmax(0,1.2fr);gap:8px}.event-month,.event-task-panel{padding:8px}.event-month-grid button{min-height:32px}}
+.studio .studio-page-heading{display:flex;align-items:center;justify-content:space-between;gap:8px}.studio-companion-reload{display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%}.companion-onboarding p{line-height:1.55;margin:8px 0}.companion-onboarding .lotus-confirm-actions button{width:100%}
+/* Studio navigation: compact groups, no redundant section heading. */
+:root .app-shell .studio .studio-navigation {gap:5px;margin-bottom:10px;}
+:root .app-shell .studio .studio-navigation > button {min-height:36px;padding:0 12px;}
+:root .app-shell .studio .studio-navigation > .studio-nav-group-start {margin-left:10px;position:relative;}
+.studio-nav-group-start::before {content:"";position:absolute;left:-9px;top:7px;bottom:7px;width:1px;background:var(--pill-edge);pointer-events:none;}
+.studio-section-status:empty {display:none;}
+.studio-section-status {font-size:12px;opacity:.8;}
+:root .app-shell .studio .studio-panel > .studio-toolbar {margin-top:0;}
+.studio-search-content[hidden],.studio-guild-view[hidden] {display:none!important;}
+.studio-search-content,.studio-guild-view {min-width:0;display:grid;gap:8px;align-content:start;}
+.studio-logs-switch button[aria-pressed=true] {border-color:var(--pill-edge);background:color-mix(in srgb,#a895d5 20%,transparent);}
+.studio-guild-view .guild-overview > h3 {margin:0 0 10px;}
+.studio-guild-view .guild-overview > p:empty {display:none;}
+/* Studio layout repair: keep each module in its own full-width flow. */
+:root .app-shell .studio fieldset.studio-panel > :is(.studio-search-content,.studio-guild-view):not([hidden]){display:grid;grid-template-columns:minmax(0,1fr);align-items:stretch;justify-items:stretch;width:100%;gap:10px;}
+:root .app-shell .studio .studio-search-content > :is(.market-bar,.character-roster,.mythic-results,.wcl-dashboard){width:100%;min-width:0;max-width:none;margin-inline:0;}
+:root .app-shell .studio .studio-search-content > .character-roster{align-self:start;}
+:root .app-shell .studio .studio-search-content .mythic-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:10px;}
+:root .app-shell .studio .talent,:root .app-shell .studio .talent-tree-frame,:root .app-shell .studio .talent-grid-all{width:100%;max-width:none;min-width:0;}
+:root .app-shell .studio .talent-grid-all .tal-fit{margin-inline:0;}
+/* A definite viewport height is necessary for the inner event scroller. */
+.app-shell > .main:has(.studio-calendar-active) > .content{display:flex;flex-direction:column;height:100%;min-height:0;overflow:hidden;}
+.app-shell > .main:has(.studio-calendar-active) > .content > .footer{display:none;}
+:root .app-shell .studio.studio-calendar-active{flex:1 1 0;height:auto;min-height:0;gap:8px;}
+.studio-calendar-active > :is(.studio-page-heading,.studio-navigation){flex:none;}
+:root .app-shell .studio.studio-calendar-active > fieldset.studio-panel{flex:1 1 0;min-height:0;display:flex;flex-direction:column;overflow:hidden;}
+:root .app-shell .studio .lotus-event-calendar{flex:1 1 0;min-height:0;padding:0;border:0;background:transparent;box-shadow:none;backdrop-filter:none;gap:8px;}
+:root .app-shell .studio .lotus-event-calendar > .studio-toolbar{margin:0;min-height:0;padding:8px 10px;}
+:root .app-shell .studio .event-import-hint{margin:0 4px;}
+:root .app-shell .studio .event-calendar-layout{flex:1 1 0;min-height:0;grid-template-columns:minmax(220px,30%) minmax(0,1fr);align-items:stretch;gap:10px;}
+:root .app-shell .studio .event-task-panel{height:auto;min-height:0;padding:8px;gap:8px;}
+:root .app-shell .studio .event-task-panel > .studio-toolbar{margin:0;padding:6px;}
+:root .app-shell .studio .event-task-scroll{flex:1 1 0;min-height:0;overflow-y:auto;}
+:root .app-shell .studio .event-description-input{min-height:42px;max-height:64px;border-radius:12px!important;}
+:root .app-shell .studio .event-task-row{margin:0 0 6px;}
+/* Guild reports follow the full-width character search layout. */
+:root .app-shell .studio .studio-guild-view,:root .app-shell .studio .guild-overview{display:grid;grid-template-columns:minmax(0,1fr);width:100%;max-width:none;min-width:0;gap:10px;box-sizing:border-box;align-items:start}
+:root .app-shell .studio .studio-guild-view[hidden]{display:none!important}
+:root .app-shell .studio .guild-search{display:flex;align-items:center;flex-wrap:wrap;margin:0;gap:8px;width:100%;box-sizing:border-box}
+.guild-name-search,.guild-filter .search-pill{flex:1;min-width:140px}.guild-name-search input,.guild-filter input{width:100%;min-width:0}.guild-summary h3{display:flex;align-items:center;gap:10px}.guild-summary .wcl-metrics{grid-template-columns:repeat(2,minmax(0,1fr))}.guild-report-list{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr))}.guild-report-card{display:flex;align-items:center;gap:12px;min-width:0;margin:0}.guild-report-info{flex:1;min-width:0;overflow-wrap:anywhere}.guild-report-info>div,.guild-report-info span{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.guild-report-info>div{margin-top:5px;font-size:12px;opacity:.8;gap:14px}.guild-report-card button{flex-shrink:0}.guild-filter{margin:0}
+
+/* Shared Studio polish: use existing theme tokens and motion preferences. */
+:root .app-shell .studio .studio-navigation > .studio-companion-reload{margin-left:auto;width:auto;height:auto;min-height:36px;border-radius:999px;padding-inline:12px;white-space:nowrap;flex-shrink:0;}
+:root .app-shell .studio .studio-page-heading{margin-bottom:8px;}
+:root .app-shell .studio .studio-page-heading h1{margin:0;}
+:root .app-shell .studio :is(.guild-report-card,.event-task-row,.event-month,.event-task-panel,.score-calculator){border-radius:var(--tile-radius,18px)!important;border-color:var(--pill-edge);box-sizing:border-box;min-width:0;}
+:root .app-shell .studio :is(.guild-report-card,.event-task-row,.event-month,.event-task-panel){background:color-mix(in srgb,var(--flat-dialog,#242430) 48%,transparent);}
+:root .app-shell .studio .event-task-row{padding:10px 12px;}
+:root .app-shell .studio .score-calculator>summary{min-height:40px;box-sizing:border-box;}
+:root .app-shell .studio .roster-faction-filter{display:flex;flex-wrap:wrap;gap:6px;}
+:root .app-shell .studio .studio-navigation>button:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+:root:not([data-animations="false"]) .app-shell .studio :is(.studio-navigation button,.studio-logs-switch button,.roster-faction-filter button,.event-month-grid button,.event-delete,.score-calculator>summary,.guild-report-card button){transition:background-color 160ms ease,border-color 160ms ease,color 160ms ease,opacity 160ms ease;}
+:root:not([data-animations="false"]) .app-shell .studio .score-calculator>summary svg:last-child{transition:transform 220ms cubic-bezier(.2,.7,.2,1);}
+:root:not([data-animations="false"]) .app-shell .studio .companion-refresh-spin{animation:lotus-companion-spin 900ms linear infinite;}
+@keyframes lotus-companion-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.app-shell .studio .companion-refresh-spin{animation:none!important}.app-shell .studio .score-calculator>summary svg{transition:none!important}}
+@media(max-width:900px){:root .app-shell .studio .studio-navigation>.studio-companion-reload{margin-left:0;}}
+
+/* Keep edition and faction filters in one responsive toolbar. */
+:root body #root .app-shell .studio .character-roster .roster-filter-bar{display:flex;align-items:center;flex-wrap:wrap;gap:8px 12px;min-width:0;}
+:root body #root .app-shell .studio .character-roster .roster-filter-bar > .roster-faction-filter{display:flex;flex:0 0 auto;flex-wrap:nowrap;align-items:center;gap:6px;margin:0!important;padding:0!important;width:auto!important;}
+:root body #root .app-shell .studio .character-roster .roster-filter-bar > .roster-faction-filter + .roster-faction-filter{border-inline-start:1px solid var(--pill-edge);padding-inline-start:12px!important;}
+/* Compact shared talent nodes and calendar controls. */
+:root body #root .app-shell .studio .talent-tree-frame .tal-grid button.tal-node{width:32px;height:32px;border-radius:28%!important;min-height:0;padding:0}
+:root body #root .app-shell .studio .talent-tree-frame .tal-grid button.tal-node.choice{width:44px}
+:root body #root .app-shell .studio .inspect-trees.retail .inspect-grid button.inspect-node{width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:28%!important}
+:root body #root .app-shell .studio .inspect-trees.retail .inspect-grid button.inspect-node img{border-radius:inherit!important}
+:root body #root .app-shell .studio .event-task-scroll{scrollbar-width:thin;scrollbar-color:var(--dialog-scroll-thumb,#777386) transparent}
+.event-task-scroll::-webkit-scrollbar{width:7px}.event-task-scroll::-webkit-scrollbar-track{background:transparent}.event-task-scroll::-webkit-scrollbar-thumb{background:var(--dialog-scroll-thumb,#777386);border-radius:999px}.event-task-scroll::-webkit-scrollbar-button{display:none}
+:root body #root .app-shell .studio textarea.event-description-input{border-radius:12px!important;min-height:64px;max-height:240px;resize:vertical;flex:0 0 100%;width:100%;overflow:auto}
+:root body #root .app-shell .studio .event-task-row label{flex:0 0 auto}
+:root body #root .app-shell .studio button.event-expand{display:grid;flex:1;min-width:0;text-align:left;justify-content:stretch;gap:4px;background:transparent!important;border:0!important;box-shadow:none!important;border-radius:10px;padding:4px;white-space:normal}
+.event-preview{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:100%}
+:root body #root .addon-card .bulk-check{width:20px;height:20px}
+:root body #root .addon-card .bulk-check input{position:absolute;inset:0;opacity:0;margin:0;width:100%;height:100%;z-index:2;cursor:pointer}
+.bulk-check-visual{display:grid;place-items:center;width:20px;height:20px;border:1px solid var(--pill-edge);border-radius:6px;pointer-events:none;box-sizing:border-box}
+.bulk-check input:checked + .bulk-check-visual{background:var(--accent,#a78bfa);color:white;border-color:transparent}
+.bulk-check input:focus-visible + .bulk-check-visual{outline:2px solid var(--accent,#a78bfa)}
+.guild-log-grid .page-grid-cell{min-width:0;display:flex}.guild-log-grid .log-card{width:100%;height:100%;min-width:0}.guild-log-grid{grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));align-content:start}
+
+/* Keep the roster header and filter geometry identical in empty and populated states. */
+:root body #root .app-shell .studio .character-roster[aria-label] .roster-collapse-inner:has(> .roster-filter-bar){grid-template-rows:auto auto;align-content:start;align-items:start;gap:6px!important;}
+:root body #root .app-shell .studio .character-roster .roster-filter-bar{min-height:36px;align-self:start;margin:0!important;padding:0!important;}
+:root body #root .app-shell .studio .character-roster .character-roster-list:has(> .roster-empty-state){min-height:50px;align-content:start;}
+.roster-empty-state{grid-column:1/-1;display:flex;flex-direction:column;justify-content:center;gap:4px;min-height:50px;padding:6px 0;box-sizing:border-box;font-size:13px;}
+.roster-empty-state small{color:var(--muted);font-size:12px;line-height:1.45;}
+/* Shared fixed-size talent tiles: resize spacing, never the icons. */
+:root body #root .app-shell .studio .talent-tree-frame .tal-grid button.tal-node,
+:root body #root .app-shell .studio .talent-tree-frame .tal-grid button.tal-node.choice,
+:root body #root .app-shell .studio .inspect-trees:is(.retail,.forever) .inspect-grid button.inspect-node{width:32px!important;height:32px!important;min-width:32px!important;max-width:32px!important;min-height:32px!important;max-height:32px!important;box-sizing:border-box;border-radius:28%!important;}
+:root body #root .app-shell .studio .inspect-trees:is(.retail,.forever) .inspect-grid button.inspect-node{margin:-16px 0 0 -16px!important;}
+:root body #root .app-shell .studio .talent-grid-all .tal-scroll{width:100%;max-width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;box-sizing:border-box;}
+:root body #root .app-shell .studio .talent-grid-all .tal-fit{margin:0;max-width:none;}
+:root body #root .app-shell .studio :is(.inspect-trees,.inspect-row,.forever-planner,.forever-planner-body){width:100%;max-width:100%;min-width:0;box-sizing:border-box;}
+:root body #root .app-shell .studio .inspect-row{overflow:hidden;}
+:root body #root .app-shell .studio .inspect-grid-scroll{width:100%;min-width:0;overflow-x:auto;overflow-y:hidden;}
+:root body #root .app-shell .studio .inspect-grid-scroll .inspect-grid{margin-inline:auto;}
+:root body #root .app-shell .studio .inspect-grid-scroll .inspect-grid{min-width:max-content;}
+/* Calendar bulk selection uses the addon library controls. */
+.event-task-row .event-bulk-check{flex:0 0 20px;align-self:center;cursor:pointer;}
+.event-task-row .event-bulk-check input{position:absolute;opacity:0;width:20px;height:20px;cursor:pointer;}
+.event-task-row.bulk-marked{outline:2px solid var(--accent,#a78bfa);outline-offset:-2px;}
+.event-selection-active .event-task-row:not(.bulk-marked){opacity:.65;}
+.event-selection-active .event-task-row{cursor:pointer;}
+.event-selection-active .event-task-row > :not(.event-bulk-check){pointer-events:none;}
+.event-bulk-toolbar{margin:5px 0;gap:5px;}
+/* Compact talent order and calendar selection */
+:root .app-shell .studio .talent-order{padding:0!important;}
+:root .app-shell .studio .talent-order>summary{margin:0!important;padding:7px 9px!important;}
+:root .app-shell .studio .talent-order[open] .talent-order-list{margin:8px;}
+.wow-tip{max-height:calc(100vh - 16px);overflow-y:auto;overflow-wrap:anywhere;pointer-events:none;}
+.event-task-row .event-bulk-check{position:relative;inset:auto;margin:0;}
+
+.character-item .reputation-progress{display:block;width:100%;height:6px;min-height:6px;border-radius:999px;background:rgba(160,160,180,.25);overflow:hidden;margin-top:3px}.character-item .reputation-progress>span{display:block;height:100%;border-radius:inherit;transition:width .2s ease}@media(prefers-reduced-motion:reduce){.character-item .reputation-progress>span{transition:none}}
+/* Calendar selection uses the same bulk toolbar and checkbox as the library. */
+.event-task-panel > .bulk-toolbar{flex-shrink:0;display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin:0;}
+.event-task-row .event-bulk-check{order:10;flex:0 0 20px;}
+:root body .event-task-row .event-bulk-check{order:-1;flex:0 0 20px;}
+:root body .event-task-row :is(.event-delete,.event-complete),.event-completed-row .event-delete{flex:0 0 34px;width:34px;min-width:34px;padding:0!important;justify-content:center;}
+.event-calendar-left{display:flex;flex-direction:column;min-height:0;gap:10px;overflow:hidden;}
+.event-calendar-left .event-month{width:100%;box-sizing:border-box;flex:none;}
+.event-completed{min-height:0;display:flex;flex-direction:column;gap:6px;overflow:hidden;}
+.event-completed-scroll{overflow:auto;min-height:0;}
+.event-completed-row{display:flex;align-items:center;gap:8px;padding:8px;border:1px solid var(--pill-edge);border-radius:12px;margin-bottom:6px;}
+.event-completed-row>span{flex:1;min-width:0;opacity:.55;overflow-wrap:anywhere;}
+.event-completed-row small{display:block;}
+.event-completed-row .event-bulk-check{position:relative;inset:auto;margin:0;flex:0 0 20px;cursor:pointer;opacity:1;}
+.event-completed-row.bulk-marked{border-color:var(--accent,#a99be8);outline:1px solid var(--accent,#a99be8);}
+.event-completed-row:has(button:disabled){cursor:pointer;}
+.lotus-event-calendar .bulk-toolbar{flex-wrap:wrap;}
+/* Calendar: library bulk action and compact completed cards. */
+:root body #root .app-shell .studio .event-bulk-toolbar > button.manage-pill.danger{color:#ffb8b8;border-color:rgba(255,130,130,.2);background:rgba(255,130,130,.05);height:36px!important;min-height:36px!important;padding:0 12px!important;gap:6px;white-space:nowrap;}
+:root body #root .app-shell .studio .event-bulk-toolbar > button.manage-pill.danger:not(:disabled):hover{background:rgba(255,130,130,.15);border-color:rgba(255,130,130,.45);}
+:root body #root .app-shell .studio .event-completed{flex:1 1 0;min-height:0;padding:10px;background:var(--pill-surface);border:1px solid var(--pill-edge);border-radius:var(--tile-radius,18px);}
+.event-completed>h3{margin:0 0 4px;font-size:13px;flex:none;}
+:root body #root .app-shell .studio .event-completed-scroll{flex:1 1 0;min-height:0;overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--dialog-scroll-thumb,#777386) transparent;scrollbar-gutter:stable;padding-right:4px;}
+.event-completed-scroll::-webkit-scrollbar{width:7px}.event-completed-scroll::-webkit-scrollbar-track{background:transparent}.event-completed-scroll::-webkit-scrollbar-thumb{background:var(--dialog-scroll-thumb,#777386);border-radius:999px}.event-completed-scroll::-webkit-scrollbar-button{display:none;width:0;height:0}
+:root body #root .app-shell .studio .event-completed-row{display:flex;flex-wrap:nowrap;align-items:center;gap:7px;padding:8px;margin:0 0 6px;border-radius:var(--tile-radius,18px);background:color-mix(in srgb,var(--flat-dialog,#242430) 48%,transparent);min-width:0;}
+.event-completed-row .event-completed-copy{order:0;display:grid;gap:3px;flex:1;min-width:0;opacity:.65;font-size:12px;line-height:1.35;}
+.event-completed-copy b{overflow-wrap:anywhere}.event-completed-copy small{white-space:normal;font-size:11px;font-weight:400;}
+.event-completed-row .event-bulk-check{order:-1;flex:none;}.event-completed-row .event-complete{order:1;}.event-completed-row .event-delete{order:2;}
+:root body #root .app-shell .studio .event-completed-row :is(.event-complete,.event-delete){flex:0 0 32px;width:32px!important;min-width:32px!important;max-width:32px!important;height:32px!important;min-height:32px!important;padding:0!important;justify-content:center;}
+
+/* Completed events: one control per mode, no native duplicate checkbox. */
+.event-completed-row .event-bulk-check{display:grid;place-items:center;width:20px;height:20px;position:relative;}
+:root body .event-completed-row .event-bulk-check input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer;}
+.event-completed-row .event-complete{order:-1;}
+
+.event-source-group{display:flex;flex-direction:column;gap:6px;min-width:0;margin-bottom:12px}.event-source-group>h3{font-size:13px;margin:4px 8px;color:var(--text);font-weight:600}.event-completed-row .event-bulk-check{display:grid!important;flex:0 0 20px;opacity:1}.event-completed-row .event-delete{color:var(--danger,#ef9aa2)}

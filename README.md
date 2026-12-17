@@ -27,4 +27,5 @@ The application also requests clarification on automatic updates, server-side AP
 
 ## Project status
 
-Lotus Client is in development and is designed to remain free and ad-free. This repository contains project documentation only.
+Lotus Client is in development and is designed to remain free and ad-free. See [build instructions](BUILD.md), [known issues](KNOWN_ISSUES.md) and the [changelog](CHANGELOG.md).
+

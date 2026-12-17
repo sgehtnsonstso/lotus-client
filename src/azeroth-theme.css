@@ -1,0 +1,24 @@
+/* Optional Azeroth theme: original CSS, inspired by the game's bronze frames and dark panels. */
+:root[data-theme=azeroth]{
+ color-scheme:dark;color:#f4e8d0;background:#100e0b;accent-color:#d6aa59;
+ --text:#f4e8d0;--muted:#b9a98e;--accent:#e9c477;
+ --ui-dialog:#211a12;--ui-menu:#241c13;--ui-edge:#80633b;--ui-control:#33271b;--ui-hover:#50391f;--ui-selected:#d6aa59;--ui-selected-text:#21170c;--ui-focus:#f7d88e;
+ --ui-dialog-radius:10px;--ui-menu-radius:7px;--ui-control-radius:5px;--ui-shadow:0 12px 35px #000b;
+ --tile-radius:9px;--tile-surface:#211a13e8;--pill-surface:#33271b;--pill-edge:#80633b;--pill-hover:#50391f;--flat-active:#6a4928;--hover-surface:#50391f;--dropdown-hover:#50391f;--dropdown-surface:#241c13;--dropdown-text:#f4e8d0;
+ --card-shade:#211a13e8;--page-art-shade:#1c160fc9;--page-art-end:#100e0b;--sidebar-glass:#18130e;--hover-accent:#a67a3e;--popup-header-bg:#302318;--polish-focus:#f7d88e;--polish-edge:#80633b;--nav-surface:#33271b;--nav-edge:#a67a3e;--dialog-scroll-thumb:#80633b;--dialog-scroll-hover:#d6aa59;--article-link-color:#e9c477;--article-link-hover:#ffe4a0;
+}
+:root[data-theme=azeroth] body{background:radial-gradient(ellipse at 70% 0%,#48331c 0%,transparent 55%),#100e0b;}
+:root[data-theme=azeroth] .app-shell :is(.sidebar,.topbar){background:#18130eee!important;border-color:#80633b!important;}
+:root[data-theme=azeroth] .app-shell :is(.glass,.addon-card,.wowhead-card,.unified-toolbar,.sidebar-profile-info,.profile-row,.empty-state,.news-filters){border-color:#80633b!important;border-radius:9px!important;box-shadow:inset 0 1px #e9c47722,0 3px 12px #0005!important;}
+:root[data-theme=azeroth] .app-shell :is(.nav-item,.brand-mark,.profile-symbol,.search-pill,.key-input,.view-toggle,.lotus-dropdown-trigger){border-radius:5px!important;}
+:root[data-theme=azeroth] .app-shell :is(.nav-item.active,.nav-item.active svg){color:#ffe0a0!important;}
+:root[data-theme=azeroth] .app-shell .nav-item.active{background:#50391f!important;border-color:#b88a49!important;}
+:root[data-theme=azeroth] .app-shell :is(.brand-mark,.profile-symbol){color:#e9c477!important;border-color:#a67a3e!important;}
+:root[data-theme=azeroth] .app-shell :is(button.primary-pill,button.round-action):not(.update-pill){background:#57251b!important;color:#ffe0a0!important;border-color:#b88a49!important;}
+:root[data-theme=azeroth] .app-shell :is(button.primary-pill,button.round-action):not(.update-pill):hover:not(:disabled){background:#743627!important;}
+:root[data-theme=azeroth] .app-shell :is(button.icon-pill,button.popup-close){border-radius:5px!important;border-color:#80633b!important;}
+:root[data-theme=azeroth] .app-shell :is(.category-options,.lotus-options,.profile-picker-menu) button{border-radius:4px!important;}
+:root[data-theme=azeroth] .app-shell :is(.modal-head,.lotus-confirm-head){border-bottom-color:#80633b;}
+:root[data-theme=azeroth] .app-shell :is(.modal-head h3,.lotus-confirm-head h2,.welcome-row h1){color:#e9c477;}
+:root[data-theme=azeroth] .lotus-confirm-actions button{border-radius:5px;}
+:root[data-theme=azeroth] :is(.armory-tooltip,.wow-tip){background:#10131e;border-color:#a68b56;border-radius:5px;}

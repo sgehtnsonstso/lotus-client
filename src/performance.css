@@ -1,0 +1,15 @@
+/* Avoid expensive viewport-wide repaint effects in desktop WebViews. */
+.app-shell { background-attachment: scroll !important; }
+.app-shell *, .app-shell *::before, .app-shell *::after { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; scroll-behavior: auto !important; }
+.app-shell :is(.sticky-addon-controls,.news-filters) { background: var(--flat-dialog,#242430) !important; }
+
+/* Keep profession headers compact, independent of global pill sizing. */
+:root body #root .app-shell .studio .armory-section-groups:has(> .profession-fold){gap:6px;}
+:root body #root .app-shell .studio details.profession-fold{display:block;border:0!important;padding:0!important;margin:0!important;}
+:root body #root .app-shell .studio .profession-fold > summary.armory-entry{display:flex!important;align-items:center;min-height:44px!important;height:auto!important;padding:5px 8px!important;gap:8px!important;border-radius:10px!important;}
+:root body #root .app-shell .studio .profession-fold > summary .armory-entry-icon{width:30px!important;height:30px!important;flex:0 0 30px!important;}
+:root body #root .app-shell .studio .profession-fold > summary .armory-entry-text{display:grid;gap:2px;flex:1;}
+:root body #root .app-shell .studio .profession-fold > summary progress{width:100%;height:4px;}
+:root body #root .app-shell .studio .profession-fold:not([open]) > .armory-gear{display:none!important;}
+:root body #root .app-shell .studio .profession-fold > .armory-gear{margin:5px 0 0;gap:5px;}
+.app-shell :is(.armory-entry,.character-item,.addon-card,.character-roster-card){transition-property:background-color,border-color,color!important;transition-duration:100ms!important;}

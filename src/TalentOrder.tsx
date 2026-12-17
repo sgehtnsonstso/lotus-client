@@ -1,0 +1,6 @@
+import type {CSSProperties} from "react";
+import {translate} from './i18n';
+import {LearnedTalent, type PlannerEffect} from './PlannerStats';
+export type OrderStep={id:number;rank:number};
+export function updateOrder(order:OrderStep[],id:number,rank:number){const kept=order.filter(s=>s.id!==id||s.rank<=rank);const old=kept.filter(s=>s.id===id).length;for(let r=old+1;r<=rank;r++)kept.push({id,rank:r});return kept;}
+export function TalentOrder({language,steps,unknown=false}:{language:string;steps:{effect:PlannerEffect;level:number}[];unknown?:boolean}){const t=(s:string)=>translate(language,s);return <details className="planner-learned talent-order"><summary>{t('Talent-Reihenfolge')} <span>{steps.length}</span></summary>{unknown&&<small>{t('Importierte Punkte: ursprüngliche Reihenfolge unbekannt.')}</small>}{!steps.length&&<p>{t('Noch keine Talentpunkte vergeben.')}</p>}<div className="talent-order-list" style={{"--order-columns":Math.min(2,Math.max(1,steps.length)),"--order-rows":Math.max(1,Math.ceil(steps.length/2))} as CSSProperties}>{steps.map(({effect,level})=><div className="talent-order-row" key={`${effect.id}-${effect.rank}`}><span className="talent-order-level">{t('Stufe')} {level}</span><LearnedTalent effect={effect} language={language}/></div>)}</div></details>}

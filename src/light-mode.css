@@ -1,0 +1,27 @@
+/* Light surfaces use dark semantic foregrounds. Game tooltips and talent canvases stay dark. */
+:root[data-theme=light] {
+ color-scheme:light; color:#29243b; background:#e8e8f2;
+ --text:#29243b; --muted:#595366; --accent:#60439b; --hover-accent:#60439b;
+ --border:#39304438; --ui-focus:#7055a3; --polish-focus:#7055a3;
+ --page-art-shade:#f9f8ffe8; --sidebar-glass:#f9f8fff0;
+ --lotus-dialog-surface:#faf8ff; --dropdown-text:#29243b;
+}
+:root[data-theme=light] body {color:var(--text);}
+:root[data-theme=light] :is(.app-shell,.settings-modal,.detail-bubble,.achievement-dialog,.lotus-confirm-dialog) :is(.brand-mark,.brand span,.side-label,.eyebrow,.nav-item,.nav-item.active svg,.nav-item small,.profile-symbol,.profile-title p,.profile-row-copy span,.profile-open,.add-profile,.side-stat span,.side-stat small,.stat-card span,.stat-card small,.addon-card p,.addon-card-bottom>span,.addon-title,.addon-avatar,.empty-state,.empty-state b,.empty-state span,.search-pill,.select-profile,.manage-pill,.install-pill,.state-available,.character-roster-check) {color:var(--text)!important;}
+:root[data-theme=light] :is(input,textarea,select,option) {color:var(--text);}
+:root[data-theme=light] :is(input,textarea)::placeholder {color:var(--muted)!important;opacity:1;}
+:root[data-theme=light] :is(.search-pill input,.key-input,.lotus-options input,.achievement-search-pill input) {color:var(--text)!important;}
+:root[data-theme=light] :is(.cf-description,.news-detail-modal,.detail-body,.settings-modal,.achievement-dialog) {color:var(--text);}
+:root[data-theme=light] :is(.cf-description,.news-detail-modal,.detail-body) a {color:#60439b!important;}
+:root[data-theme=light] :is(.state-installed,.installed-label,.update-pill,.download-job-status.history-success,.download-resume) {color:#17643c!important;}
+:root[data-theme=light] :is(.state-update,.sidebar-stats .update-count) {color:#805000!important;}
+:root[data-theme=light] :is(.uninstall-pill,.download-cancel,.download-job-status.history-failed,.character-remove:hover) {color:#a12740!important;}
+:root[data-theme=light] :is(.tal-grid,.inspect-trees,.armory-tooltip,.wow-tip) {color-scheme:dark;--text:#faf6ff;--muted:#d2cce2;--accent:#d6c6ff;}
+:root[data-theme=light] :is(.armory-tooltip,.wow-tip) {color:#fff;}
+:root[data-theme=light] .armory-entry-text b {color:var(--item-light-color,var(--text))!important;}
+:root[data-theme=light] .armory-profile :is(h1,strong) {color:var(--class-light-color,inherit)!important;}
+:root[data-theme=light] .app-shell button.play-button.running {color:#fff!important;}
+
+:root[data-theme=light] :is(.settings-modal,.detail-bubble,.app-shell) :is(.preferences-section,.character-roster,.character-dashboard,.planner-stats,.unified-toolbar,.news-filters) {color:var(--text);}
+:root[data-theme=light] :is(.tal-grid,.inspect-trees) :is(button,small) {--text:#faf6ff;}
+:root[data-theme=light] .app-shell button.play-button.running:hover:not(:disabled) {color:#fff!important;}

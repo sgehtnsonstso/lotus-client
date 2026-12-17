@@ -1,0 +1,78 @@
+/* One dialog skin, based on addon details. Keep component-specific sizes and behavior. */
+:root { --lotus-dialog-surface:var(--ui-dialog); --lotus-dialog-edge:var(--pill-edge,var(--ui-edge)); }
+:root[data-theme=amoled] { --lotus-dialog-surface:#17171b; }
+:root[data-theme=sgehtnso] { --lotus-dialog-surface:#241a35; }
+:root body :is(.settings-modal,.detail-bubble,.achievement-dialog,.lotus-confirm-dialog,.logs-modal,.updates-modal) {
+ background:var(--lotus-dialog-surface)!important; border:1px solid var(--lotus-dialog-edge)!important;
+ border-radius:var(--ui-dialog-radius)!important; box-shadow:none!important; backdrop-filter:none!important;
+ color:var(--text); box-sizing:border-box; padding:20px!important; gap:12px; max-height:calc(100vh - 48px);
+}
+:root body :is(.modal-backdrop,.detail-backdrop), :root body dialog::backdrop {background:#08081099;backdrop-filter:blur(5px);}
+:root body :is(.settings-modal,.detail-bubble,.achievement-dialog,.lotus-confirm-dialog,.logs-modal,.updates-modal) :is(.modal-head,.detail-header,.achievement-dialog-body>header,.lotus-confirm-head) {
+ background:transparent!important; box-shadow:none!important; border:0!important; border-bottom:1px solid var(--lotus-dialog-edge)!important;
+ border-radius:0!important; padding:0 6px 12px!important; margin:0!important; gap:12px; flex-shrink:0;
+}
+:root body :is(.modal-head h3,.achievement-dialog-body h2,.lotus-confirm-head h2,.news-popup-title) {font-size:clamp(20px,2.4vw,30px);line-height:1.2;font-weight:700;margin:0;min-width:0;overflow-wrap:anywhere;}
+:root body .achievement-dialog-body {padding:0;gap:12px;}
+:root body .news-detail-modal .detail-header {display:flex;align-items:flex-start;justify-content:space-between;}
+:root body .news-detail-modal {width:min(820px,100%);height:min(90vh,100%);}
+:root body :is(.settings-modal,.detail-bubble,.achievement-dialog,.lotus-confirm-dialog,.logs-modal,.updates-modal) button.popup-close {
+ width:38px;height:38px;min-height:38px;padding:0!important;display:inline-flex;align-items:center;justify-content:center;flex:0 0 38px;
+ border:1px solid var(--lotus-dialog-edge)!important;border-radius:var(--ui-control-radius)!important;background:var(--ui-control)!important;
+ color:var(--text)!important;box-shadow:none!important;cursor:pointer;transition:background .15s,border-color .15s,transform .12s;
+}
+:root body :is(.settings-modal,.detail-bubble,.achievement-dialog,.lotus-confirm-dialog,.logs-modal,.updates-modal) button.popup-close:hover:not(:disabled) {background:var(--pill-hover,var(--ui-hover))!important;border-color:var(--ui-focus)!important;}
+:root body :is(.settings-modal,.detail-bubble,.achievement-dialog,.lotus-confirm-dialog,.logs-modal,.updates-modal) button.popup-close:active:not(:disabled) {transform:scale(.94);}
+:root body :is(.settings-modal,.detail-bubble,.achievement-dialog,.lotus-confirm-dialog,.logs-modal,.updates-modal) :is(.settings-scroll,.detail-body,.detail-creators,.news-detail-scroll,.duplicate-groups,.error-log-entries,.achievement-criteria-list) {min-height:0;scrollbar-width:thin;scrollbar-color:var(--dialog-scroll-thumb,#777386) transparent;overscroll-behavior:contain;}
+:root body .news-detail-modal .detail-body {background:transparent!important;border:0!important;box-shadow:none!important;padding:0 12px 0 6px;overflow:auto;}
+@media(max-width:700px){:root body :is(.settings-modal,.detail-bubble,.achievement-dialog,.lotus-confirm-dialog,.logs-modal,.updates-modal){padding:14px!important;gap:9px;}}
+
+/* Content-sized dialogs; the viewport is a ceiling, not a target height. */
+:root[data-theme=ocean]{--ui-dialog:#102637;}
+:root[data-theme=forest]{--ui-dialog:#14291f;}
+:root[data-theme=rose]{--ui-dialog:#301b2c;}
+:root[data-theme=amber]{--ui-dialog:#30251a;}
+:root[data-theme=slate]{--ui-dialog:#202a34;}
+:root[data-theme=plum]{--ui-dialog:#292039;}
+:root[data-theme=amoled]{--ui-dialog:#17171b;}
+:root[data-theme=sgehtnso]{--ui-dialog:#241a35;}
+:root body :is(.modal-backdrop,.detail-backdrop) :is(.settings-modal,.detail-bubble) {
+ height:auto!important; min-height:0!important; max-height:min(90vh,calc(var(--scaled-height,100vh) - 48px))!important;
+ display:flex;flex-direction:column;overflow:hidden;
+ background:var(--lotus-dialog-surface)!important;
+}
+:root body :is(.modal-backdrop,.detail-backdrop) :is(.settings-modal,.detail-bubble) > :is(.settings-scroll,.settings-results,.updates-scroll,.error-log-entries,.detail-body,.detail-creators,.duplicate-groups,.release-scroll) {
+ flex:0 1 auto!important;min-height:0!important;overflow-y:auto;
+}
+:root body .news-detail-modal > .detail-header {
+ display:grid!important;grid-template-columns:minmax(0,1fr) 38px;align-items:start;gap:12px;flex-wrap:nowrap!important;
+}
+:root body .news-detail-modal .news-popup-title {width:auto!important;max-width:100%;margin:0;}
+:root body .news-detail-modal .popup-close {grid-column:2;grid-row:1;justify-self:end;margin:0!important;}
+:root body .news-detail-modal .news-detail-footer {flex:0 0 auto;}
+:root body .app-shell .studio .character-roster-card.roster-dragging {opacity:.72!important;cursor:grabbing;}
+:root body .app-shell .studio .character-roster-card.roster-dragging button {cursor:grabbing;}
+:root body .app-shell :is(.modal-backdrop,.detail-backdrop) :is(.settings-modal,.detail-bubble) {background:var(--lotus-dialog-surface)!important;}
+
+:root body dialog.cast-timeline-dialog {width:min(1100px,94vw)!important;max-width:94vw!important;max-height:85vh!important;height:auto!important;display:flex;flex-direction:column;gap:12px;overflow:hidden;background:var(--lotus-dialog-surface)!important;}
+.cast-timeline-dialog::backdrop{background:#0009;backdrop-filter:blur(5px)}
+.cast-timeline-dialog .studio-toolbar{flex:0 0 auto;display:flex;gap:8px;align-items:center}
+.cast-timeline-dialog .search-pill{flex:1;min-width:0}
+.cast-timeline-body{min-height:0;overflow:auto;display:flex;flex-direction:column;gap:9px;scrollbar-width:thin;scrollbar-color:var(--dialog-scroll-thumb,#777386) transparent}
+.cast-timeline-row{display:grid;grid-template-columns:minmax(110px,25%) minmax(0,1fr);align-items:center;gap:12px;min-height:24px}
+.cast-timeline-row>span{overflow-wrap:anywhere;font-size:12px}
+.cast-timeline-track{position:relative;height:18px;border-radius:6px;background:var(--ui-control,#8882);overflow:hidden}
+.cast-timeline-track>span{position:absolute;top:2px;bottom:2px;width:3px;border-radius:2px;background:var(--ui-focus,#b6a0df)}
+.cast-timeline-axis>div{display:flex;justify-content:space-between;opacity:.7}
+.news-source-filters{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+
+.cast-timeline-dialog .cast-spell-label{display:flex;align-items:center;gap:8px;color:inherit;font-weight:600;min-width:0}
+.cast-spell-icon{position:relative;display:grid;place-items:center;flex:0 0 26px;width:26px;height:26px;border-radius:6px;overflow:hidden;background:var(--ui-control,#8882)}
+.cast-spell-icon img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+
+/* Timeline dropdown lives in a native dialog, outside the app-shell skin. */
+:root body .cast-timeline-dialog .lotus-dropdown-trigger{appearance:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:40px;height:40px;min-width:215px;max-width:100%;padding:0 14px!important;font:inherit;font-size:13px;font-weight:600;color:var(--text,#eee)!important;background:var(--ui-control,#292830)!important;border:1px solid var(--lotus-dialog-edge,#8885)!important;border-radius:999px!important;cursor:pointer;box-shadow:none!important;}
+:root body .cast-timeline-dialog .lotus-dropdown-trigger:is(:hover,[aria-expanded=true],:focus-visible){background:var(--pill-hover,var(--ui-hover,#393543))!important;border-color:var(--ui-focus,#aa94dd)!important;}
+:root body .cast-timeline-dialog .lotus-options{background:var(--menu-surface,var(--lotus-dialog-surface))!important;color:var(--text,#eee);border:1px solid var(--lotus-dialog-edge,#8885);border-radius:12px;overflow:auto;scrollbar-width:thin;scrollbar-color:var(--dialog-scroll-thumb,#777386) transparent;overscroll-behavior:contain;}
+:root body .cast-timeline-dialog .lotus-options button{color:inherit!important;border:1px solid transparent;cursor:pointer;font:inherit;font-size:13px;}
+:root body .cast-timeline-dialog .lotus-options button.selected{border-color:var(--ui-focus,#aa94dd);background:var(--pill-hover,#8883)!important;}

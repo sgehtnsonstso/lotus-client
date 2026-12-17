@@ -2,6 +2,12 @@
 
 Lotus Client is an independent desktop companion for World of Warcraft. It brings addon management, character information and raid planning together for players who switch between Retail and Classic.
 
+## New in 1.8.17 · Per-profile update locks
+
+Click the lock next to an addon in the library to keep its current version. A closed purple lock excludes the addon and its grouped modules from automatic updates, **Update all** and **Update selected**. You can still see available versions and update the addon individually.
+
+For example, lock ElvUI in Retail before a raid, then update the rest of your library. Your Classic profile stays independent. The lock persists across restarts. Click it again to resume automatic and bulk updates.
+
 ## How it works
 
 Each game profile points to a specific WoW installation. A player can update addons for a Classic raid without changing the addons in their Retail folder.
@@ -15,10 +21,10 @@ Each game profile points to a specific WoW installation. A player can update add
 
 ## Proposed CurseForge integration
 
-The project seeks permission to use the CurseForge API for addon discovery, version matching and author-approved downloads. Where authors disable third-party distribution, the proposed workflow directs players to the original CurseForge project page.
+The project has applied for permission to use the CurseForge API for addon discovery, version matching and author-approved downloads. Where authors disable third-party distribution, the proposed workflow directs players to the original CurseForge project page.
 
 The application also requests clarification on automatic updates, server-side API requests through Lotus Connect and temporary metadata caching. This description does not imply approval or endorsement by CurseForge or Overwolf.
 
 ## Project status
 
-Lotus Client is in development. This repository currently contains the project overview only.
+Lotus Client is in development and is designed to remain free and ad-free. This repository contains project documentation only.

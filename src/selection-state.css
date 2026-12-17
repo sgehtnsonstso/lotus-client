@@ -83,3 +83,24 @@
 :root body .app-shell .studio .roster-pointer-preview * {pointer-events:none!important;}
 
 .app-shell .studio .character-roster-card.roster-dragging > button.roster-sortable, .app-shell .studio .character-roster-card.roster-dragging > button.roster-sortable:active {cursor:grabbing!important;}
+
+/* Library controls share the 20px checkbox centerline and a 6px gap. */
+.app-shell .addon-grid:not(.list-view) .addon-card-top:has(>.lotus-update-lock) {
+  padding-right: 56px;
+}
+.app-shell .addon-grid .addon-card-top > button.lotus-update-lock {
+  position: absolute;
+  top: -2px;
+  right: 26px;
+  width: 24px;
+  height: 24px;
+  min-height: 24px;
+  min-width: 24px;
+  margin: 0;
+  z-index: 3;
+}
+.app-shell .addon-grid.list-view .addon-card-top > button.lotus-update-lock {
+  top: 8px;
+  right: 40px;
+  z-index: 5;
+}

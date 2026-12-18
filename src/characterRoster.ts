@@ -13,9 +13,19 @@ export function mergeRoster(previous: string[][], incoming: string[][]): string[
         if (snapshot && Array.isArray(snapshot.rows) && (!details[kind] || Number(snapshot.time) >= Number(details[kind].time))) details[kind] = snapshot;
       } } catch {}
     }
-    map.set(key,[...latest.slice(0,10),JSON.stringify(details),latest[11] || old[11] || row[11] || ""]);
+    map.set(key,[...latest.slice(0,10),JSON.stringify(details),latest[11] || old[11] || row[11] || "",latest[12] || old[12] || row[12] || ""]);
   }
-  return [...map.values()];
+  // Match a legacy row only to an exact and unique migration marker from the
+  // companion. Never infer identity from a first name alone.
+  const aliases = new Map<string, number>();
+  const alias = (name:string, realm:string, stamp:string) => JSON.stringify([name.toLowerCase(), realm.toLowerCase(), stamp]);
+  for (const row of map.values()) {
+    const first = row[1].match(/^(\S+)\s+\S/);
+    if (!first || !row[12] || !/^\d+$/.test(row[12])) continue;
+    const key = alias(first[1],row[2],row[12]);
+    aliases.set(key,(aliases.get(key)||0)+1);
+  }
+  return [...map.values()].filter(row => aliases.get(alias(row[1],row[2],row[8])) !== 1);
 }
 export function readRoster(key:string):string[][] { try { const rows=JSON.parse(localStorage.getItem(key)||'[]'); return Array.isArray(rows)?mergeRoster([],rows):[]; } catch { return []; } }
 

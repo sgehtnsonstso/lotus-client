@@ -101,7 +101,7 @@ fn studio_disk(app: AppHandle, path: String, action: String, value: String) -> S
                         }
                         for row in String::from_utf8_lossy(&data).split('"').filter(|x|x.starts_with("LC1|") || x.starts_with("LC3|")) {
                             let fields: Vec<String> = row.split('|').map(str::to_string).collect();
-                            if (fields.len()!=10 && fields.len()!=11) || fields[1].is_empty() || fields[8].parse::<u64>().is_err() { continue; }
+                            if !(fields.len()==10 || fields.len()==11 || (fields.len()==12 && fields[0]=="LC3" && fields[11].parse::<u64>().is_ok())) || fields[1].is_empty() || fields[8].parse::<u64>().is_err() { continue; }
                             let key = (fields[1].to_lowercase(), fields[2].to_lowercase());
                             if rows.get(&key).map(|old|old[8].parse::<u64>().unwrap_or(0) >= fields[8].parse::<u64>().unwrap_or(0)).unwrap_or(false) { continue; }
                             rows.insert(key, fields);
@@ -110,6 +110,21 @@ fn studio_disk(app: AppHandle, path: String, action: String, value: String) -> S
                 }
             }
         }
+        // A migrated full-name row identifies its previous first-name row by
+        // exact capture timestamp. Ignore that legacy row from .bak only when
+        // the correspondence is unambiguous (two players can share a first name).
+        let mut aliases = std::collections::BTreeMap::<(String,String,u64),usize>::new();
+        for ((name,realm), fields) in rows.iter() {
+            if fields.len()==12 {
+                if let (Some((first,_)), Ok(stamp)) = (name.split_once(' '), fields[11].parse::<u64>()) {
+                    *aliases.entry((first.to_string(),realm.clone(),stamp)).or_default() += 1;
+                }
+            }
+        }
+        rows.retain(|(name,realm), fields| {
+            let stamp=fields[8].parse::<u64>().unwrap_or(0);
+            aliases.get(&(name.clone(),realm.clone(),stamp)) != Some(&1)
+        });
         for ((name,realm), fields) in rows.iter_mut() {
             let mut extra = serde_json::Map::new();
             for kind in ["inventory","bank","reputation","currency","calendar","durability"] {
@@ -117,9 +132,11 @@ fn studio_disk(app: AppHandle, path: String, action: String, value: String) -> S
                     extra.insert(kind.to_string(),sj!({"time":f[4],"rows":f[5..].iter().map(|r|r.split(';').collect::<Vec<_>>()).collect::<Vec<_>>()}));
                 }
             }
+            let migrated_at = if fields.len() == 12 { fields.pop() } else { None };
             let faction = if fields.len() == 11 { fields.pop().unwrap_or_default() } else { String::new() };
             fields.push(StudioValue::Object(extra).to_string());
             fields.push(faction);
+            if let Some(stamp) = migrated_at { fields.push(stamp); }
         }
         return Ok(sj!(rows.into_values().collect::<Vec<_>>()));
     }

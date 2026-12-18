@@ -1,0 +1,21 @@
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {stripTypeScriptTypes} from 'node:module';
+// Stub only the native bridge import; these tests exercise pure roster merging.
+const source=readFileSync('src/characterRoster.ts','utf8').replace('import { invoke } from "./apiCache";','');
+const {mergeRoster,characterKey}=await import('data:text/javascript;base64,'+Buffer.from(stripTypeScriptTypes(source)).toString('base64'));
+const row=(name,stamp,alias='',details={})=>['LC3',name,'PvE','Paladin','12','3','12345','0',String(stamp),'PvE',JSON.stringify(details),'Alliance',String(alias)];
+const old=row('Yetanother',100);
+const full=row('Yetanother Example',200,100,{bank:{time:90,rows:[['Bag','1']]}});
+assert.deepEqual(mergeRoster([old],[full]),[full]);
+assert.deepEqual(mergeRoster([old],[row('Yetanother Different',200)]).length,2);
+assert.equal(mergeRoster([row('Yetanother',101)],[full]).length,2);
+assert.equal(mergeRoster([old],[full,row('Yetanother Different',201,100)]).length,3);
+assert.notEqual(characterKey(full),characterKey(row('Yetanother Different',201)));
+const later=row('Yetanother Example',202,'',{inventory:{time:202,rows:[]}});
+const merged=mergeRoster([old,full],[later]);
+assert.equal(merged.length,1);
+assert.equal(merged[0][12],'100');
+assert.equal(JSON.parse(merged[0][10]).bank.time,90);
+assert.equal(JSON.parse(merged[0][10]).inventory.time,202);
+console.log('Forever roster identity and migration tests passed');

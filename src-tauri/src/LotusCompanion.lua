@@ -2,9 +2,44 @@ local frame = CreateFrame("Frame")
 local function clean(v)
   return tostring(v or ""):gsub('[|"\\%c]', " ")
 end
+-- Forever uses region-wide first/surname identities; other clients use realms.
+local function playerName()
+  local first, secondary = UnitName("player")
+  if not first then return nil end
+  local regional = type(RegionalUniqueNamesEnabled) == "function" and RegionalUniqueNamesEnabled()
+  if not regional and WOW_PROJECT_CAMELOT then regional = WOW_PROJECT_ID == WOW_PROJECT_CAMELOT end
+  if not regional then return first end
+  if type(GetUnitName) == "function" then
+    local full = GetUnitName("player", false)
+    if type(full) == "string" and full:match("^%S+%s+%S") then return full end
+  end
+  if type(secondary) == "string" and secondary ~= "" and not first:find("%s") then
+    return first .. " " .. secondary
+  end
+  return first
+end
+
+-- Existing snapshots are keyed by the character GUID, so rename only that
+-- character's old first-name snapshots, including a bank that is not open.
+local function migrateSnapshots(guid, name, realm)
+  local first = name:match("^(%S+)%s+%S")
+  if not first or type(LotusDetails) ~= "table" then return end
+  for _, kind in ipairs({"inventory", "bank", "reputation", "currency", "calendar", "durability"}) do
+    local key = guid .. kind
+    local old = LotusDetails[key]
+    if type(old) == "string" then
+      local oldName, oldRealm, rest = old:match("^LC2|([^|]*)|([^|]*)|(.*)$")
+      if oldName == first and oldRealm == realm then
+        LotusDetails[key] = "LC2|" .. name .. "|" .. realm .. "|" .. rest
+      end
+    end
+  end
+end
+
 local function capture()
   local guid = UnitGUID("player")
-  if not guid or not UnitName("player") then return end
+  local name = playerName()
+  if not guid or not name then return end
   if type(LotusRoster) ~= "table" then LotusRoster = {} end
   local class = UnitClass("player")
   local equipped = 0
@@ -18,9 +53,24 @@ local function capture()
     if ok then score = tonumber(value) or 0 end
   end
   local realm = GetRealmName() or ""
-  local fields = {"LC3", UnitName("player"), realm, class, UnitLevel("player"), math.floor(equipped), math.floor(GetMoney() or 0), score, time(), GetNormalizedRealmName and GetNormalizedRealmName() or realm}
+  local fields = {"LC3", name, realm, class, UnitLevel("player"), math.floor(equipped), math.floor(GetMoney() or 0), score, time(), GetNormalizedRealmName and GetNormalizedRealmName() or realm}
   fields[11] = UnitFactionGroup("player") or ""
   for i = 1, 11 do fields[i] = clean(fields[i]) end
+  migrateSnapshots(guid, fields[2], fields[3])
+  -- Preserve the exact old capture timestamp as proof for desktop cache migration.
+  local first = fields[2]:match("^(%S+)%s+%S")
+  local previous = LotusRoster[guid]
+  if first and type(previous) == "string" then
+    local old = {}
+    for value in (previous .. "|"):gmatch("(.-)|") do old[#old+1] = value end
+    if old[1] == "LC3" and old[3] == fields[3] then
+      if old[2] == first and tonumber(old[9]) then
+        fields[12] = old[9]
+      elseif old[2] == fields[2] and tonumber(old[12]) then
+        fields[12] = old[12]
+      end
+    end
+  end
   LotusRoster[guid] = table.concat(fields, "|")
 end
 for _, event in ipairs({"PLAYER_LOGIN", "PLAYER_ENTERING_WORLD", "PLAYER_LOGOUT", "PLAYER_EQUIPMENT_CHANGED", "PLAYER_MONEY", "PLAYER_LEVEL_UP"}) do
@@ -33,9 +83,13 @@ SlashCmdList["LOTUSCOMPANION"] = function() capture(); print("Lotus Companion: /
 -- Separate snapshots preserve bank data when the bank is closed.
 local function snapshot(kind, values)
   local guid = UnitGUID('player')
-  if not guid or not UnitName('player') then return end
+  local name = playerName()
+  if not guid or not name then return end
   LotusDetails = type(LotusDetails) == 'table' and LotusDetails or {}
-  local rows = {'LC2', clean(UnitName('player')), clean(GetRealmName()), kind, tostring(time())}
+  local realm = clean(GetRealmName())
+  name = clean(name)
+  migrateSnapshots(guid, name, realm)
+  local rows = {'LC2', name, realm, kind, tostring(time())}
   for _, value in ipairs(values) do rows[#rows+1] = value end
   LotusDetails[guid .. kind] = table.concat(rows, '|')
 end
